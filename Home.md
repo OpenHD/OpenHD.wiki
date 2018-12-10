@@ -15,7 +15,7 @@
 
 
 ### Quick Start
-- _**IMPORTANT: Read and follow the [wiring instructions](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Propper-Wiring)**_
+- _**IMPORTANT: Read and follow the [wiring instructions](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Propper-Wiring)**_
 
 * Download the sdcard image and unzip it
 
@@ -29,4 +29,4 @@
 
 * If everything runs as intended, put each SD Card in Windows computer or anything that has a text editor (Tablet, Smartphone),and edit wifibroadcast-1.txt configuration options. Other options are available osdconfig.txt and apconfig.txt. **NOTE:** it is good practice to have all settings identical in both sd cards
 
-* See under [configuration options](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Basic-configuration-options) and the "Setup Sections" in the sidebar for more info
+* See under [configuration options](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Basic-configuration-options) and the "Setup Sections" in the sidebar for more info
