@@ -15,6 +15,7 @@ https://github.com/svpcom/wifibroadcast
 Image (V2.6.1) +  modified VR_AP APK and Android app source code. : https://drive.google.com/folderview?id=1QxO2YnHPiNbGn1oQLbHBoOF2gQ2fGPEu
 
 * **"Russian" Image** from @lelik :
+
 _EZ-WBC 1.6RC6 + rtl8812au (v5.2.20) support._
 
 http://my.korchagins.ru/WifiBroadcast/EZ-Wifibroadcast-1.6RC6+8812au.zip
