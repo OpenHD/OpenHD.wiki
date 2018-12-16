@@ -25,7 +25,7 @@ The received telemetry data stream will also be saved in text and raw form to an
 
 ### 3. Wiring
 - Connect the serial port TX pin of your flight controller to the serial port RX pin on the Pi. _**WARNING:**_ The Pi uses 3.3V logic level on the serial ports, make sure your flight control also uses 3.3V. 5V might destroy the Pi serial port! So don't connect the + 5V ! (See [https://pinout.xyz/](https://pinout.xyz/) for pinout).
-![RaspberryPi_Pixhawk_wiring1.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Software_Advanced_Bidirectional%20telemetry/EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg)
+![RaspberryPi_Pixhawk_wiring1.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Software_Advanced_Bidirectional%20telemetry/EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg)
 
 - For a Pixhawk follow this link ([http://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html](http://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html)).
 
@@ -33,7 +33,7 @@ The received telemetry data stream will also be saved in text and raw form to an
 
 Example of a Pi zero W H (H for already soldered hat) connected with a PixHawk 3 Pro :
 
-![Yes21_airPi_Pixhawk_wiring.jpg](https://github.com/bortek/EZ-WifiBroadcast/blob/develop/wiki-content/Software_Advanced_Telemetry%20and%20OSD/Yes21_airPi_Pixhawk_wiring.jpg
+![Yes21_airPi_Pixhawk_wiring.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Software_Advanced_Telemetry%20and%20OSD/Yes21_airPi_Pixhawk_wiring.jpg
 )
 - For Cleanflight/Betaflight/Inav/etc.: Do not send an inverted serial signal, the Pi doesn't support this. When using a Naze32 clone with softserial, disable this on the CLI with e.g. `set telemetry_inversion = OFF` (may differ depending on firmware used)
 
@@ -44,7 +44,7 @@ Example of a Pi zero W H (H for already soldered hat) connected with a PixHawk 3
 
 # OSD RSSI and packet display
 
-![OSD](https://github.com/bortek/EZ-WifiBroadcast/blob/develop/wiki-content/Software_Advanced_Telemetry%20and%20OSD/WBC_OSD.png)
+![OSD](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Software_Advanced_Telemetry%20and%20OSD/WBC_OSD.png)
 
 | Number | Desciption|
 |:------:|:----------|
