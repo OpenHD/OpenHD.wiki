@@ -105,7 +105,7 @@ Maximum supported resolutions/FPS for V2 cam: 1280x720: 30fps, 48fps, 59.9fps. 1
 Lower values mean faster glitch-recovery, but also lower video quality. With fps=48 and keyframerate=5, glitches will stay visible for around 100ms in worst case. Set this higher or lower according to your needs, for fast and low flying you may want a lower value to get faster glitch-recovery (minimum value is 2). For high and slow flying you can set higher values like 10 or 20 to get better video quality.
 
 ### EXTRAPARAMS=
-Set additional raspivid parameters here, see the [Expert : Raspivid camera settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-~-Raspivid-camera-settings) Section for more info.
+Set additional raspivid parameters here, see the [Expert : Raspivid camera settings](https://github.com/HD-Fpv/Open.HD/wiki/Expert-~-Raspivid-camera-settings) Section for more info.
 
 
 ### FC_RC_SERIALPORT=
