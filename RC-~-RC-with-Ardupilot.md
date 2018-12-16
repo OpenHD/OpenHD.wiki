@@ -27,8 +27,8 @@ MAVLink defines certain message types one of which is "[RC_CHANNELS_OVERRIDE](ht
 
 5.  Unplug your regular RC-Receiver from PixHawk and(!) cut power 
 6.  Connect your AirPi serial to Telem1 of your PixHawk (you may also use Telem2, following settings need to modified accordingly) 
-    ![EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Software_Advanced_Bidirectional%20telemetry/EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg)
-7.  Connect to your PixHawk via Mission Planner (USB) and open the Full-Parameter-Tree. Configure the following Parameters as decrsibed [here](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-RC-with-Ardupilot#flight-controller-serial-port-setup-via-mission-planner)
+    ![EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Software_Advanced_Bidirectional%20telemetry/EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg)
+7.  Connect to your PixHawk via Mission Planner (USB) and open the Full-Parameter-Tree. Configure the following Parameters as decrsibed [here](https://github.com/HD-Fpv/Open.HD/wiki/RC-~-RC-with-Ardupilot#flight-controller-serial-port-setup-via-mission-planner)
 8.  Save the parameters and power off your Pixhawk (also cut USB connection to PC as it powers your PixHawk as well)
 
 9.  Now power everything up again: Pixhawk + AirPi and your GroundPi
@@ -37,7 +37,7 @@ MAVLink defines certain message types one of which is "[RC_CHANNELS_OVERRIDE](ht
      
      You will notice a small "USB icon" showing on the Taranis Display. It is now in USB-Joystick Mode / Depending on your OpenTX version it might even prompt you to choose the mode
 
-     ![Taranis USB Icon](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_RC%20via%20MAVlink/TaranisUSB_Joystick.JPG)
+     ![Taranis USB Icon](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_RC%20via%20MAVlink/TaranisUSB_Joystick.JPG)
 
 11. Connect your PixHawk via USB to PC and connect via Mission Planner
 12. Go the the RC-Calibration dialog and happily see the RC Channels moving :-)
@@ -64,7 +64,7 @@ Set:
 `SERIAL1_BAUD=57`  
 `SERIAL1_PROTOCOL=1` (for EZ-WifiBroacast >= v1.6 final choose `=2` for MAVlink 2)
 
-![ArduPilot_Serial_Config_01.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_FC%20Parameters/ArduPilot_Serial_Config_01.JPG)
+![ArduPilot_Serial_Config_01.JPG](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_FC%20Parameters/ArduPilot_Serial_Config_01.JPG)
 
 ### Stream Rates Setup
 Arducopter supports so called "telemetry streaming". You can choose from different subsets of telemetry information and how often you want the Flight Controller (FC) to stream that particular set of data per second (defined in Hz). These parameters are the so called `SRx_Parameters` where x represents the serial port number. In this walk-through we are using `Telem1` (aka Serial1) - hence X=1.
@@ -83,7 +83,7 @@ The following parameters have to be found working very reliably:
 `SR1_RAW_SENS=2`  
 `SR1_RC_CHAN=2`  
 
-![ArduPilot_Serial_Config_02.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_FC%20Parameters/ArduPilot_Serial_Config_02.JPG)
+![ArduPilot_Serial_Config_02.JPG](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_FC%20Parameters/ArduPilot_Serial_Config_02.JPG)
 
 Now we are finished. After saving the parameters to the FC (Save Parameters Button), power cycle your FC and you should see all your OSD elements happily populated with the correct telemetry informations.
 
