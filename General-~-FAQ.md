@@ -28,17 +28,17 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 
 * **Why am I getting artifacts in my video?** There are many possibilities. You might be experiencing interference from other WiFi users- find a better frequency or “quieter” location, AirPi and GroundPi are too close together, RC transmitter interference, poor wiring, low amp/voltage power, bought a fake/wrong/faulty WiFi dongle, incorrectly changed a setting, overheating issues, signal blocked by obstacles. For the best experience use more than one WiFi dongle on GroundPi.
 
-* **Why do I get a low power warning?** Most likely your are using a unsuitable Power Supply that lacks either voltage or amperage or you have deficiencies in your wiring (too thin wire gauge). Please refer to the [Proper Wiring](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Propper-Wiring) and Power Supply (BECs) sections.
+* **Why do I get a low power warning?** Most likely your are using a unsuitable Power Supply that lacks either voltage or amperage or you have deficiencies in your wiring (too thin wire gauge). Please refer to the [Proper Wiring](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Propper-Wiring) and Power Supply (BECs) sections.
 
 * **How many WiFi dongles can I use?** Maximum of 2 WiFi dongles for the AirPi. For the GroundPi a maximum of 3 Atheros WiFi dongles or 5 Ralink (or combination of 2 Atheros and 2 Ralink)
 
-* **Where are you buying this hardware?** All hardware used in this project is readily available standard equipment. It can be found at the common suspects: ebay, Amazon, banggood.com, AliExpress, ... - you name it! The only challenge is to chose components which are compatible with the project so checkout out the [Supported SOCs](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-SOCs) and [Supported WiFi Adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-WiFi-adapters) section first. 
+* **Where are you buying this hardware?** All hardware used in this project is readily available standard equipment. It can be found at the common suspects: ebay, Amazon, banggood.com, AliExpress, ... - you name it! The only challenge is to chose components which are compatible with the project so checkout out the [Supported SOCs](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-SOCs) and [Supported WiFi Adapters](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-WiFi-adapters) section first. 
 
 * **Is this legal?** Yes! WBC fully complies with the IEEE 802.11 standard. However some frequencies such as 2.3ghz and high power settings might not be legal in your geographic area. Do your own research before you power on, as we are not responsible for misuse!
 
 * **Can someone else watch my video stream?** Yes! This is due to the Broadcast nature (hence the name: WiFi-Broadcast) of the system. You can receive the stream with any GroundPi that is configured to the same frequency as your AirPi. This way you can basically broadcast your signal to an infinite number of viewing devices. The only way to overcome privacy concerns is to use encryption which has not been implemented yet due to possible drawbacks with latency. Maybe it will be added in a later version.
 
-* **Where did my recorded video go?** See [Ground Recording](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Ground-Recording) section.
+* **Where did my recorded video go?** See [Ground Recording](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Advanced-~-Ground-Recording) section.
 
 * **Why is the OSD not on the video recording?** EZ-Wifibroadcast uses multiple/separate screen layers to render video and OSD. This is a necessity to keep latency low. The Raspberry camera directly delivers its output to the hardware H.264 encoder where it is compressed in real time and transmitted to the GroundPi. In parallel telemetry data is send alongside this video information. The GroundPi then decodes the video and renders the OSD on top of the video. Embedding the OSD information would requite additonal frame-buffers and re-encoding the enriched video, hence inducing additional lag and latency.
 
@@ -46,11 +46,11 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 
 * **What is FEC?** Forward error correction. In addition to diversity, FEC improves the reliability of the data received by encoding the video frames using an error correcting method. It works at the expense of bandwidth. More FEC can also influence how quickly a corrupt image can recover, more FEC can increase latency, and decrease quality. FEC is part of a balance between number of data blocks and length.
 
-* **Is latency going to improve in future updates?** Hopefully. There are still some things to be optimized, if you are a developer and interested in lowering latency, please have a look here: https://github.com/bortek/EZ-WifiBroadcast/wiki/Development-~-Room-for-Improvement
+* **Is latency going to improve in future updates?** Hopefully. There are still some things to be optimized, if you are a developer and interested in lowering latency, please have a look here: https://github.com/HD-Fpv/Open.HD/wiki/Development-~-Room-for-Improvement
 
-* **How much transmission power is being output?** This depends heavily from the Wifi adapters used [(see supported WiFi adapters)](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-WiFi-adapters) and [Transmit power settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-~-Transmit-power-settings) configured in software. Generally speaking this can range from 10mW to several Watt. Most cards are set to maximum power by default.
+* **How much transmission power is being output?** This depends heavily from the Wifi adapters used [(see supported WiFi adapters)](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-WiFi-adapters) and [Transmit power settings](https://github.com/HD-Fpv/Open.HD/wiki/Expert-~-Transmit-power-settings) configured in software. Generally speaking this can range from 10mW to several Watt. Most cards are set to maximum power by default.
 
-* **What do these numbers mean on the OSD display?** See the "OSD RSSI and packet display" section in [Telemetry and OSD](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Telemetry-&-OSD) chapter.
+* **What do these numbers mean on the OSD display?** See the "OSD RSSI and packet display" section in [Telemetry and OSD](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Advanced-~-Telemetry-&-OSD) chapter.
 
 * **Which rc protocols are supported?** The AirPi can output MSP (Multiwii), SUMD (Graupner), IBUS (FlySky), or SRXL (Multiplex), and Mavlink. Note that Mavlink is sending RC control override messages directly to the flight controller. Currently this is the most elegant way to have RC control and bi-directional telemetry combined using a single serial port. NOTE: We are referencing the protocol your flight controller understands, your transmitter or joystick will plug into the GroundPi with a usb connection.
 
