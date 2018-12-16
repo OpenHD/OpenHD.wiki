@@ -16,7 +16,7 @@ YOU NEED TO SUPPLY BOTH THE RASPBERRY PI AND THE WIFI CARDS WITH STABLE 5 VOLTS!
 - Keep the antenna away from the camera and camera cable
 - The Raspberry (and/or maybe the cam and it's cable, needs to be further investigated) seem to affect both 433Mhz,868Mhz LRS and also GPS reception, consider some seperation or shielding of the components
 
-![Wiring-Pi0_sm.jpg](https://raw.githubusercontent.com/HD-Fpv/Open.HD/wiki-content/Hardware_Propper%20Wiring/Wiring-Pi0_sm.jpg)
+![Wiring-Pi0_sm.jpg](https://raw.githubusercontent.com/HD-Fpv/Open.HD/blob/master/wiki-content/Hardware_Propper%20Wiring/Wiring-Pi0_sm.jpg)
 ![Wiring-Pi3_sm.jpg](https://raw.githubusercontent.com/HD-Fpv/Open.HD/wiki-content/Hardware_Propper%20Wiring/Wiring-Pi3_sm.jpg)
 ![Wiring-052nh.jpg](https://raw.githubusercontent.com/HD-Fpv/Open.HD/wiki-content/Hardware_Propper%20Wiring/Wiring-052nh.jpg)
 ![Wiring-Pi1B.jpg](https://raw.githubusercontent.com/HD-Fpv/Open.HD/wiki-content/Hardware_Propper%20Wiring/Wiring-Pi1B.jpg)
