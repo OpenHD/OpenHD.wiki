@@ -17,14 +17,14 @@ For Pi Zero and TPLink WN722N wifi stick.
 
 There are more cases on the thingiverse.com if you search for wifibroadcast you will get a few results.
 
-![case3.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Community_3D%20Printed%20accessories/case3.jpg)
+![case3.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Community_3D%20Printed%20accessories/case3.jpg)
 
 
 For Pi Zero and TPLink 722N.
 
 [STL file download](http://www.unmanned-technologies.de/wp-content/uploads/2017/03/EZ-Wifi_Case_FinGadar.zip)
 
-![EZ-Wifibroadcast-Cam.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Community_3D%20Printed%20accessories/EZ-Wifibroadcast-Cam.jpg)
+![EZ-Wifibroadcast-Cam.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Community_3D%20Printed%20accessories/EZ-Wifibroadcast-Cam.jpg)
 
 
 
