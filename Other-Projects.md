@@ -12,9 +12,7 @@ https://github.com/svpcom/wifibroadcast
 
 * **OpenHD** image from @user1321 / @htcohio :
 
-Image (V2.5.6) : https://drive.google.com/open?id=1F4YalKqHOAilYhFtKubJ0HDORLxaE7qH
-
-New VR app : https://drive.google.com/open?id=1PwdmTqWoGrYM8UmV0G_YGfAR0omhdCr_
+Image (V2.6.1) +  modified VR_AP APK and Android app source code. : https://drive.google.com/folderview?id=1QxO2YnHPiNbGn1oQLbHBoOF2gQ2fGPEu
 
 * **"Russian" Image** from @lelik :
 
