@@ -16,7 +16,9 @@ Image (V2.6.1) +  modified VR_AP APK and Android app source code. : https://driv
 
 * **"Russian" Image** from @lelik :
 
-_EZ-WBC 1.6RC6 + rtl8812au (v5.2.20) support._
+- _EZ-WBC 1.6RC6 + rtl8812au (v5.2.20) support._
+- _this image did help us to make rtl8812au work in Open.HD _
+- _last image : 2018-10-08_
 
 http://my.korchagins.ru/WifiBroadcast/EZ-Wifibroadcast-1.6RC6+8812au.zip
 
