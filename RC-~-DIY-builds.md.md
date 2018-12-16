@@ -17,19 +17,19 @@ Hardware used:
 * lots of small parts (SMA and JST connectors, etc...)
 
 Pictures:  
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_01_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_01_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_02_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_02_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS1_01_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS1_01_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS1_02_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS1_02_sm.JPG)
 
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_03_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_03_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_04_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_04_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS1_03_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS1_03_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS1_04_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS1_04_sm.JPG)
 
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_05_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_05_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_06_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_06_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS1_05_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS1_05_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS1_06_sm.JPG" width=320>](hhttps://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS1_06_sm.JPG)
 
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_07_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_07_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_08_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_08_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS1_07_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS1_07_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS1_08_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS1_08_sm.JPG)
 
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_09_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_09_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS1_09_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS1_09_sm.JPG)
 
 
 
@@ -51,31 +51,31 @@ Hardware used:
 * lots of small parts (SMA and JST connectors, etc...)
 
 Pictures:  
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_02_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_02_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_01_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_01_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_02_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_02_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_01_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_01_sm.JPG)
 
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_03_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_03_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_07_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_07_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/masterwiki-content/RC_DIY_builds/FS2_03_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_03_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_07_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_07_sm.JPG)
 
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_05_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_05_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_06_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_06_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_05_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_05_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_06_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_06_sm.JPG)
 
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_04_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_04_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_08_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_08_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_04_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_04_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_08_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_08_sm.JPG)
 
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_09_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_09_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_10_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_10_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_09_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_09_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_10_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_10_sm.JPG)
 
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_11_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_11_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_12_sm.JPG" width=320 height=214>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_12_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_11_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_11_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_12_sm.JPG" width=320 height=214>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_12_sm.JPG)
 
 **Sidenote:**  
 I ran into some problems during the build that i want to share with you:
 1. The GeeekPi USB Joystick controller turned out to be very sensitive to RF-interference. While the 6 analogue inputs  (AXIS) are protected with pull-down resistors the digital inputs (BUTTONS) are not. `#cheap chinese manufacturing`. This caused all sorts of issues because an aweful lot of jitter was introduced into the system. Having a high-power WiFi-adapter nearby did certainly not help either. This issue was solved by adding 2,2kOhm pull-down resistors to each and every digital input as well.  
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/GeeekPiMod_01.JPG" width=240>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/GeeekPiMod_01.JPG)  
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/GeeekPiMod_01.JPG" width=240>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/GeeekPiMod_01.JPG)  
 
 2. While [1] helped a lot to get rid of the jitter this mitigation somehow did not work for the 4 digital input channels `SE` `ST` `K11` `K12`. Since I don't use them anyway i deceided to short them out with a jumper on each input. This way I completely got rid of the jitter problem.  
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/GeeekPiMod_02.JPG" width=240>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/GeeekPiMod_02.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/GeeekPiMod_02.JPG" width=240>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/GeeekPiMod_02.JPG)
 
 3. Additional to the jitter issue I discovered that there was some sort of an interrupt problem that showed up when using the GeeekPi board. The problem would manifest in such a way that the GeeekPi would show a joystick AXIS event even though non of the axis was moved. It would then read a number of empty registers (empty because there was no actual value from its ADCs - because there was no motion). This resulted in extrema values for the affected axis (e.g the Throttle setpoint was 0 but it would suddenly jump to -32676 for a split second). This interupt problem gets worse the more USB devices are added to the GroundPi. You can read more about the issue and how it was mitigated/solved [here](https://github.com/bortek/EZ-WifiBroadcast/issues/166#issuecomment-437471906) and [here](https://github.com/bortek/EZ-WifiBroadcast/issues/166#issuecomment-439485559).   
 With these changes [1-3] the Transmitter is now working perfectly. 
