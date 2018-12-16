@@ -36,7 +36,7 @@ This adapter will provide around 60mW output power. Range should be roughly arou
 _**NOTE:**_ There have been reports that the TL-WN722N V1 seems to be replaced by V2 and V3 versions. These new versions use a completely different chipset and are _not_ compatible. Consider asking the seller for the version, if it says "V2" or "V3" on the back of the dongle it's the wrong chipset!
 
 _**NOTE:**_ The PCB antenna causes packetloss and bad reception under certain circumstances. It is recommended to disconnect the antenna by moving the SMD component as shown below:
-![TP-Link_722N-mod.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Supported%20WiFi%20adapters/TP-Link_722N-mod.jpg)
+![TP-Link_722N-mod.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Hardware_Supported%20WiFi%20adapters/TP-Link_722N-mod.jpg)
 
 ### AW-NU138
 This adapter is very small, output power about 50mW. The internal antenna can be de-soldered and replaced with an external antenna. Since it's very small it runs quite warm, good cooling is needed.
