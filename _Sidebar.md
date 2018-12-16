@@ -74,6 +74,8 @@ _**Developer's Corner**_
 
 
 ***
+[_**Other Projects / Images**_](https://github.com/HD-Fpv/Open.HD/wiki/Other-Projects)
+
 [_**Links**_](https://github.com/HD-Fpv/Open.HD/wiki/Links)
 
 [_**Known Issues**_](https://github.com/HD-Fpv/Open.HD/wiki/Known-Issues)
