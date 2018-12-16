@@ -1,5 +1,5 @@
 ### NOTES
-* only atheros chipsets support RC via EZ-WBC. ([Supported WiFi Adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-WiFi-adapters))
+* only atheros chipsets support RC via EZ-WBC. ([Supported WiFi Adapters](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-WiFi-adapters))
 * recommended and tested baud rate for RC is 115200
 * CTS protection must be enabled in EZ-WBC settings 
 
