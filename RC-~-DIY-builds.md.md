@@ -54,7 +54,7 @@ Pictures:
 [<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_02_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_02_sm.JPG)
 [<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_01_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_01_sm.JPG)
 
-[<img src="https://github.com/HD-Fpv/Open.HD/blob/masterwiki-content/RC_DIY_builds/FS2_03_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_03_sm.JPG)
+[<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_03_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_03_sm.JPG)
 [<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_07_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_07_sm.JPG)
 
 [<img src="https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_05_sm.JPG" width=320>](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_DIY_builds/FS2_05_sm.JPG)
