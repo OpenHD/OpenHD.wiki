@@ -16,7 +16,7 @@ Image (V2.5.6) : https://drive.google.com/open?id=1F4YalKqHOAilYhFtKubJ0HDORLxaE
 
 New VR app : https://drive.google.com/open?id=1PwdmTqWoGrYM8UmV0G_YGfAR0omhdCr_
 
-* **Image** from @lelik :
+* **"Russian" Image** from @lelik :
 
 http://my.korchagins.ru/WifiBroadcast/EZ-Wifibroadcast-1.6RC6+8812au.zip
 
