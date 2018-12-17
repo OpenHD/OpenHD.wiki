@@ -1,6 +1,6 @@
 Pay attention to the version number of the wifi adapter, manufacturers often use a completely different chipset with a different version number!
 
-| Name                     | Dual bands 2.4/5.8 | TX Power | Chip | Diversity | RC |Notes| Available in 2018           |
+| Name                     | Dual bands 2.4/5.8 | TX Power | Chip | Diver sity | RC |Notes| Available in 2018           |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | CSL 300Mbit              | X   | 30mW   | RT5572 | X  |    | low range on 5g due to stock antenna     |X|
 | ALFA AWUS036NHA          |2.4g | 280mW  | AR9271 |    | X  | 2.3g capable                           |X|
