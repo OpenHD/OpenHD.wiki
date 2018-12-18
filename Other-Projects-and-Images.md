@@ -18,7 +18,12 @@ https://github.com/svpcom/wifibroadcast
 
 * **OpenHD** image from @user1321 / @htcohio :
 
-Image (V2.6.1) +  modified VR_AP APK and Android app source code. : https://drive.google.com/folderview?id=1QxO2YnHPiNbGn1oQLbHBoOF2gQ2fGPEu
+   - _This project did published a few images in 2018/11 on this RCGroups thread : https://www.rcgroups.com/forums/showthread.php?3154184-Open-HD-%28BETA-TESTING%29FPV-Discussion._
+   - _It was based on EZ-WBC 1.6RC6 and @RespawnDespair builder with some new great features._
+   - _It's now merged with Open.HD, which will include these features in the near future._
+
+
+Last image (V2.6.1) +  modified VR_AP APK and Android app source code. : https://drive.google.com/folderview?id=1QxO2YnHPiNbGn1oQLbHBoOF2gQ2fGPEu
 
 ***
 
@@ -27,8 +32,9 @@ Image (V2.6.1) +  modified VR_AP APK and Android app source code. : https://driv
   - _EZ-WBC 1.6RC6 + rtl8812au (v5.2.20) support._
   - _This image did help us to add rtl8812au support to Open.HD_
   - _last image : 2018-10-08_
+  - _Perhaps the last image for Raspberry Pi, because @Lelik is now using another SBC for a commercial project._
 
-http://my.korchagins.ru/WifiBroadcast/EZ-Wifibroadcast-1.6RC6+8812au.zip
+Last image : http://my.korchagins.ru/WifiBroadcast/EZ-Wifibroadcast-1.6RC6+8812au.zip
 
 ***
 
