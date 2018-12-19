@@ -22,6 +22,10 @@ https://github.com/seeul8er/DroneBridge
 
 * **WifiBroadcast** from @svpcom :
 
+  - This project is inspired by https://befinitiv.wordpress.com/wifibroadcast-analog-like-transmission-of-live-video-data/.
+  - It' proposing low latency streaming using UDP packets encapsulated into ieee80211 frames, and data encryption.
+  - No premade images.
+
 https://github.com/svpcom/wifibroadcast
 
 ***
