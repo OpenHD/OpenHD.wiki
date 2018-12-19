@@ -9,6 +9,7 @@ Pay attention to the version number of the wifi adapter, manufacturers often use
 | ALFA AWUS1900            | X   |    ?    | RTL8814 | X  |    | 4 antennas, support coming soon          |X|
 | ALFA AWUS036ACH          | X   |   ?     | RTL8812 | X  |    | 2 antennas, support coming soon          |X|
 | ALFA AWUS036AC           | X   |    ?    | RTL8812 | X  |    | 2 antennas, support coming soon          |X|
+| ASUS USB-AC56           | X   |    ?    | RTL8812 | X  |    | 1 antenna, support coming soon          |X|
 | Ubiquiti Wifistation     |  2.4g   | >800mW | AR9271 |    | X  | 2.3g capable                           |?|
 | Ubiquiti Wifistation EXT | 2.4g    | >800mW | AR9271 |    | X  | 2.3g capable                           |?|
 | TPLink TL-WN722N V1      |  2.4g   | 60mW   | AR9271 |    | X  | 2.3g capable                           |X|
