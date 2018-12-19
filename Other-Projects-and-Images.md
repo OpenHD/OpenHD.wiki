@@ -1,10 +1,20 @@
 * **Original EZ-WifiBroadast** from @rodizio1 :
 
+  - This project did follow the first original project from @befinitiv (https://github.com/befinitiv/rpi_wifibroadcast_image_builder).
+  - Great improvements were made to the system by @rodizio1.
+  - The last version is 1.6RC6 in 2018 April.
+  - No more commits were made since this date.
+
 https://github.com/rodizio1/EZ-WifiBroadcast
 
 ***
 
 * **DroneBridge** from @seeul8er :
+
+  - This project tries to rewrite the architecture of EZ-WBC to make it more versatile.
+  - It adds new featues (mavlink2 support, 8812/14 wifi cards support, ESP32 support), and has a companion android app.
+  - It's always "Work in Progress" and the last 0.6 pre-beta in 2018 August was not successful.
+  - The project seems to have no more activity since 2018 September.
 
 https://github.com/seeul8er/DroneBridge
 
