@@ -10,3 +10,5 @@ The GPIO pins are being checked during boot-up, to select a different configurat
 ### Wiring:
 
 ![DIP-switch wiring](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Software_Advanced_Configuration%20profiles/Dipswitch.JPG)
+
+![Example for using wifibroadcast-2.txt](https://raw.githubusercontent.com/HD-Fpv/Open.HD/wiki-content/Software_Advanced_Configuration%20profiles/15458546532281533341688561787342.jpg)
