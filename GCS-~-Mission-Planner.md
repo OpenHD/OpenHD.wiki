@@ -35,7 +35,7 @@ Now, Let's gets get started:
   and enter the IP of your GroundPi in the upcomming dialogue window: `192.168.2.1`.
 ![MissionPlanner_BiTelem_05.JPG](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/GCS_Mission%20Planner/MissionPlanner_BiTelem_05.JPG) 
  Next select the port (nothing needs to be changed - the default is: `5760`)  
-  ![MissionPlanner_BiTelem_06.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/GCS_Mission%20Planner/MissionPlanner_BiTelem_06.JPG) 
+  ![MissionPlanner_BiTelem_06.JPG](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/GCS_Mission%20Planner/MissionPlanner_BiTelem_06.JPG) 
 7. Now! Here we are! - Your MP should now happily connect to your Flight Controller (FC) through the EZ-WifiBroadcast radio link. Once the initial parameter set has been transferred you can either enjoy your fancy real time telemetry or go ahead and configure your autonomous vehicle in-style.  
    ![MissionPlanner_BiTelem_07.JPG](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/GCS_Mission%20Planner/MissionPlanner_BiTelem_07.JPG)
 
