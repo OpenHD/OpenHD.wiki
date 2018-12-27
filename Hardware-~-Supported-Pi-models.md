@@ -1,8 +1,8 @@
 EZ-WiFiBroadcast as of now supports the follwing Pi models:
-* Raspberry Pi A+ * (**NOT** the new Pi3A+)
+* Raspberry Pi A+ and Pi3A+ *
 * Raspberry Pi 1B+ *
 * Raspberry Pi 2B
-* Raspberry Pi Pi3B (**NOT** the new Pi3B+)
+* Raspberry Pi Pi3B and Pi3B+ *
 * Raspberry Pi Zero *
 * Raspberry Pi Zero W *
 * Odroid-W (not available anymore ...)
