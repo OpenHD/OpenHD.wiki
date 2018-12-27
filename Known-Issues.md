@@ -12,7 +12,7 @@ todo
 This page is to give some background and help regarding latency/delay issues some people have been reporting on 2.4GHz with Atheros cards. Starting with 1.6RC4 (soon to be released), there will be a dynamic bandwith reduction feature (as well as logging and graphing of the times this happens) that should further help mitigate the problem.
 
 **_Before you continue to do anything, please make sure that:_**
-- Wiring and power supply is good. Read and follow the [Wiring Instructions](https://github.com/HD-Fpv/Open.HD/wiki/Wiring)
+- Wiring and power supply is good. Read and follow the [Wiring Instructions](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Proper-Wiring)
 - Cooling is good. The Raspberry Pi may reduce CPU clockspeed when the CPU temperature climbs above 80 degrees Celsius, this will not leave enough CPU speed to cope with the amount of data and thus may delay the videostream.
 
 _If you still experience delay issues after making sure power supply and wiring is good, check the following:_
