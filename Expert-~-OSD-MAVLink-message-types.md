@@ -1,4 +1,4 @@
-Recommended SRx parameters for MAVlink telemetry ([also see FC Parameters](https://github.com/HD-Fpv/Open.HD/wiki/RC-~-RC-with-Ardupilot#flight-controller-serial-port-setup-via-mission-planner)) are:
+Recommended SRx parameters for MAVlink telemetry ([also see RC with Ardupilot](https://github.com/HD-Fpv/Open.HD/wiki/RC-~-RC-with-Ardupilot)) are:
 
 * `SR1_EXT_STAT`: (voltage, ampere, satfix, sats) 2Hz
 * `SR1_EXTRA1`: (roll, pitch) 10Hz
