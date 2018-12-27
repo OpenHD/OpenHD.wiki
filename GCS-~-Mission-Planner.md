@@ -13,7 +13,7 @@ Mission Planner (MP) is a Ground Control Station (GCS) software for all types of
 ### Setting up bi-directional telemetry with EZ-WifiBroadcast.
 In order to use MP in conjunction with EZ-WifiBroadcast it is necessary to forward all telemetry to the PC. In the course of this walk-through we will choose to do it the most convenient way, namely using the Wifi-Hotspot feature running off the EZ-WifiBroadcast GroundPi (of course you can alternatively connect your PC also via USB Tethering, or Ethernet-Hotspot).
 
-**!!! Before we start make sure you have read and followed the section on how to setup [RC via Ardupilot](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-RC-with-Ardupilot) and setting [FC Parameters](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-RC-with-Ardupilot#flight-controller-serial-port-setup-via-mission-planner). Those things are prerequisites for the following to work properly !!!**
+**!!! Before we start make sure you have read and followed the section on how to setup [RC with Ardupilot](https://github.com/HD-Fpv/Open.HD/wiki/RC-~-RC-with-Ardupilot) and setting [FC Parameters](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-RC-with-Ardupilot#flight-controller-serial-port-setup-via-mission-planner). Those things are prerequisites for the following to work properly !!!**
 
 Now, Let's gets get started:
 1. Enable the WiFi-Hotspot on your GroundPi by editing the wifibroadcast_1.txt. Set the following parameters:  
