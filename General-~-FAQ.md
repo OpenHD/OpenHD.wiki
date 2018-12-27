@@ -46,7 +46,7 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 
 * **What is FEC?** Forward error correction. In addition to diversity, FEC improves the reliability of the data received by encoding the video frames using an error correcting method. It works at the expense of bandwidth. More FEC can also influence how quickly a corrupt image can recover, more FEC can increase latency, and decrease quality. FEC is part of a balance between number of data blocks and length.
 
-* **Is latency going to improve in future updates?** Hopefully. There are still some things to be optimized, if you are a developer and interested in lowering latency, please have a look here: https://github.com/HD-Fpv/Open.HD/wiki/Development-~-Room-for-Improvement
+* **Is latency going to improve in future updates?** Hopefully. There are still some things to be optimized, if you are a developer and interested in lowering latency, please have a look here: [Room for Improvement](https://github.com/HD-Fpv/Open.HD/wiki/Development-~-Room-for-Improvement)
 
 * **How much transmission power is being output?** This depends heavily from the Wifi adapters used [(see supported WiFi adapters)](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-WiFi-adapters) and [Transmit power settings](https://github.com/HD-Fpv/Open.HD/wiki/Expert-~-Transmit-power-settings) configured in software. Generally speaking this can range from 10mW to several Watt. Most cards are set to maximum power by default.
 
