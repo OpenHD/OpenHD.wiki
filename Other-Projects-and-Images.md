@@ -56,6 +56,9 @@ Last image : http://my.korchagins.ru/WifiBroadcast/EZ-Wifibroadcast-1.6RC6+8812a
 
 * **Image** from @dino.de / @careyer
 
-https://www.dropbox.com/s/yzavlwsfrcbys57/EZ-Wifibroadcast-1.6RC6_FlirOneG2_v0.9_omxh264_MavLinkv2_GPIO.img?dl=0
+This image did add support to MavLink2 and FLIR.
+Those features are now part of Open.HD.
+
+Last image : https://www.dropbox.com/s/yzavlwsfrcbys57/EZ-Wifibroadcast-1.6RC6_FlirOneG2_v0.9_omxh264_MavLinkv2_GPIO.img?dl=0
 
 ***
