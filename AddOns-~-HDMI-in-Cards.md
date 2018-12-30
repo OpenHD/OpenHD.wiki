@@ -51,3 +51,16 @@ https://www.rcgroups.com/forums/showthread.php?2664393-EZ-WifiBroadcast-cheap-di
 
 https://lintestsystems.com/products/picapture-hd1
 
+## HDMI to USB adapter
+
+You can find this type of adapter here : https://www.alibaba.com/product-detail/h-264-hdmi-encoder-usb-3_60761456401.html?spm=a2700.7724838.2017203.4.5c6f6f8fpm74mM&s=p
+
+![20181224_131409.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/AddOns_HDMI%20in%20Cards/20181224_131409.jpg)
+
+
+> Here is tx pipline : nice -n -9 gst-launch-1.0 videomixer name=mix sink_0::xpos=784 sink_0::ypos=480 sink_0::zorder=12 ! omxh264enc control-rate=variable target-bitrate=4000000 ! h264parse config-interval=1 ! fdsink fd=1 sync=false v4l2src device=/dev/video0 ! video/x-raw, width=1024, height=720, framerate=30/1 ! mix.sink_1 v4l2src device=/dev/video1 ! videoscale ! video/x-raw,framerate=30/1,width=320,height=240 ! videocrop left=40 right=40 top=0 bottom=0 ! mix.sink_0 | nice -n -9 /root/wifibroadcast/tx_rawsock -p 0 -b $VIDEO_BLOCKS -r $VIDEO_FECS -f $VIDEO_BLOCKLENGTH -t $VIDEO_FRAMETYPE -d $VIDEO_WIFI_BITRATE -y 0 $NICS
+
+> but first you must change the RPI camera format to RAW (must change driver)
+
+(Thanks to **ArturARM** : 2018/12/28)
+
