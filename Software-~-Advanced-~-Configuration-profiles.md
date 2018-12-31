@@ -1,10 +1,10 @@
 ## Configuration profiles
 
-To quickly change settings on the field, 16 different configuration profiles selectable via GPIO pins are supported. This way, DIP switches, 3-way switches, or jumpers (as basic as a wire as in the picture below) can be used to change configuration, similar to analog gear. In other words you only have to ground the gpio pins that correspond to the desired configuration profile.
+To quickly change settings on the field, 16 different configuration profiles selectable via BCM GPIO pins are supported. This way, DIP switches, 3-way switches, or jumpers (as basic as a wire as in the picture below) can be used to change configuration, similar to analog gear. In other words you only have to ground the gpio pins that correspond to the desired configuration profile.
 
-4 GPIO pins give 16 possible combinations, from wifibroadcast-1.txt to wifibroadcast-16.txt. Just make a copy of your existing wifibroadcast-1.txt with a new number and make desired changes (e.g. frequency, or camera settings) there. If you want to have a way to know which profile is selected on the AirPi, you can use the raspivid annotation parameters under EXTRAPARAMS to let raspivid insert the profile number or whatever text you would like into the video stream. On the GroundPi there is currently no display which profile has been loaded.
+4 BCM GPIO pins give 16 possible combinations, from wifibroadcast-1.txt to wifibroadcast-16.txt. Just make a copy of your existing wifibroadcast-1.txt with a new number and make desired changes (e.g. frequency, or camera settings) there. If you want to have a way to know which profile is selected on the AirPi, you can use the raspivid annotation parameters under EXTRAPARAMS to let raspivid insert the profile number or whatever text you would like into the video stream. On the GroundPi there is currently no display which profile has been loaded.
 
-The GPIO pins are being checked during boot-up, to select a different configuration, simply change the DIP-switch (and power-off and on again if the system was already running during the DIP switch change).
+The BCM GPIO pins are being checked during boot-up, to select a different configuration, simply change the DIP-switch (and power-off and on again if the system was already running during the DIP switch change).
 
 
 ### Wiring:
