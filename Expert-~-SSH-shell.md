@@ -13,7 +13,7 @@ Note: In case you want to login to the GroundPi, while the AirPi is running, sto
 - Connect a computer via Ethernet or Wifi
 - Use your favorite SSH client in your favorite OS (e.g. PuTTY for Windows)
 - Connect to IP 192.168.1.1 using Ethernet hotspot or 192.168.2.1 for Wifi hotspot
-- Username: root
+- Username: pi
 - Password: raspberry
 
 
