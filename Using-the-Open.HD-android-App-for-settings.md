@@ -5,11 +5,11 @@ The first time, you will have to configure a parameter in wifibroadcast1.txt : "
 
 It have 3 different modes.
 
-"1". Constantly enabled.
+*"1": Constantly enabled.
 
-"0". Constantly disabled.
+*"0": Constantly disabled.
 
-"xx". Disabled by timer (time in sec : 60, 90, 120, ...) if no phone connected.
+*"xx": Disabled by timer (time in sec : 60, 90, 120, ...) if no phone connected.
 
 Because the communication with the App consumes many cpu on a Pi zero, we advice you to set this parameter to "60" if your airPi is a Pi zero.
 Note that it should be made on both air and ground Pis.
