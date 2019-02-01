@@ -22,7 +22,7 @@ Note: In case you want to login to the GroundPi, while the AirPi is running, sto
 - To determine the IP, either watch the HDMI screen, you will see a message showing the IP the Pi has aqcuired, or:
 - Look into your router's webinterface, you will see the Pi with hostname "wifibrdcast-rx" or "wifibrdcast-tx"
 - Use your favorite SSH client in your favorite OS (e.g. PuTTY for Windows) to connect to that IP
-- Username: root
+- Username: pi
 - Password: raspberry
 
 
