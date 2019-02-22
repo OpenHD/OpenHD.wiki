@@ -7,6 +7,7 @@
 
 
 ### Download
+* Coming soon! Check back here for an image to download
 
 ### Quick Start
 - _**IMPORTANT: Read and follow the [wiring instructions](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Proper-Wiring)**_
