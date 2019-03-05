@@ -1,4 +1,4 @@
-These parameters can be added or changed under EXTRAPARAMS= in wifibroadcast.txt
+These parameters can be added or changed under EXTRAPARAMS= in openhd-settings-1.txt
 
 NOTE This is done on the AirPi.
 
