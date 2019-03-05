@@ -1,6 +1,6 @@
 ## Ground Recording (Video/telemetry/screenshots)
 
-EZ-Wifibroadcast automatically stores video and telemetry in a temporary storage while it is being received from the AirPi. Saving screenshots (in 10s intervals) is also possible by setting "ENABLE_SCREENSHOTS=Y" in wifibroadcast-1.txt.
+OpenHD automatically stores video and telemetry in a temporary storage while it is being received from the AirPi. Saving screenshots (in 10s intervals) is also possible by setting "ENABLE_SCREENSHOTS=Y" in openhd-settings-1.txt.
 
 To save video, telemetry and screenshots to a USB memory stick, simply plug the stick in after you are done flying. After a few seconds, a message should appear and the recorded video will start playing on the HDMI screen while being saved to USB. A message will appear when it is done saving.
 
