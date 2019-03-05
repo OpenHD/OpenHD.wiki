@@ -9,7 +9,7 @@ Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot t
 Use the following commandline:
 `gst-launch-1.0.exe udpsrc port=5000 ! h264parse ! avdec_h264 ! autovideosink sync=false`
 
-Set `FORWARD_STREAM=raw` in wifibroadcast-1.txt to send a raw h264 stream
+Set `FORWARD_STREAM=raw` in openhd-settings-1.txt to send a raw h264 stream
 
 Some people reported the necessity to add the gst-launch-1.0.exe application to their firewall exception list, see this video for more info: https://www.youtube.com/watch?v=eHCfyWhEAvI
 
