@@ -1,4 +1,4 @@
-The wifibroadcast.txt configuration file is split-up into three sections:
+The openhd-settings-1.txt configuration file is split-up into three sections:
 
 1. Common settings: These settings must be kept in-sync for both AirPi and GroundPi
 2. RX Settings: These settings only affect the GroundPi
