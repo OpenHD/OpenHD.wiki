@@ -3,8 +3,8 @@
 * recommended and tested baud rate for RC is 115200
 * CTS protection must be enabled in EZ-WBC settings 
 
-## General Description of RC control via EZ-Wifibroadcast 
-WifiBroadcast is cabable of direct control of your model by transmitting your control data alongside the HD-video stream. This potentially means that only a single HF-Link between ground and aircraft is required for all your needs. Essentially there are two ways in which EZ-WBC facilitates RC control, rc via mavlink (ardupilot) or rc via a serial protocol (iNAV, Betaflight, Cleanflight). 
+## General Description of RC control via OpenHD 
+OpenHD is cabable of direct control of your model by transmitting your control data alongside the HD-video stream. This potentially means that only a single HF-Link between ground and aircraft is required for all your needs. Essentially there are two ways in which OpenHD facilitates RC control, rc via mavlink (ardupilot) or rc via a serial protocol (iNAV, Betaflight, Cleanflight). 
 
 * If you have a flight controller which can be controlled by MAVLink RC_CHANNELS_OVERRIDE messages then that is the recommended solution. Since the RC_CHANNELS_OVERRIDE is an implimentation of the bi-directional MAVLink telemetry protocol both Telemetry and RC can happily co-exist on the very same transmission medium. [RC with Ardupilot](https://github.com/HD-Fpv/Open.HD/wiki/RC-~-RC-with-Ardupilot)
 
@@ -18,26 +18,26 @@ If you meet any of these requirements you can eliminate your old radio receiver.
 * weight savings
 * cost savings
 * simplicity
-* EZ-WBC rc control longer range than video 
+* OpendHD rc control longer range than video 
 
 ## Input Devices / Joysticks
 In order to allow control of your model the user needs some sort of usb joystick which will provide input to the GroundPi. For this HID-compatible USB-Joysticks and traditional RC transmitters (with usb/hid ability) can be used as input device. For the sake of simplicity this input device will be referred to as joystick in the following.
-The joystick simply connects via USB to the GroundPi and gets recognized automatically by the system. All standard HID-compatible joysticks can be used, however we recommend using a decent quality joystick with good quality gimbals and a narrow stick dead-band. Best results have been reported using RC transmitters with a USB-port (normaly used for flight simulators) can be used. NOTE: if possible disable the rf transmission function on your RC transmitter so that it does not interfere with EZ-WBC. 
+The joystick simply connects via USB to the GroundPi and gets recognized automatically by the system. All standard HID-compatible joysticks can be used, however we recommend using a decent quality joystick with good quality gimbals and a narrow stick dead-band. Best results have been reported using RC transmitters with a USB-port (normaly used for flight simulators) can be used. NOTE: if possible disable the rf transmission function on your RC transmitter so that it does not interfere with OpenHD. 
 
-The following joysticks are known to work well with EZ-WifiBroadcast:
+The following joysticks are known to work well with OpenHD:
 * FrSky Taranis X9D
 * FrSky Taranis X9D+
 * FrSky Taranis X9E
 * iRangeX IR8M
 * [GeeekPi Raspberry Pi USB-Joystick controller](https://www.robotshop.com/en/joystick-controller-board-raspberry-pi.html) 
 
-## Setting up R/C over Wifibroadcast with a Joystick
+## Setting up R/C over OpenHD with a Joystick
 
 The R/C link from ground Pi to air Pi uses MSP (MultiWii Serial Protocol). This is also what is being output on the air Pi serial port. To use it with other protocols, you can use an Arduino with code by Anemostec to convert the R/C data from MSP to PPM for example.
 
 Be careful, RTH or autopilot is recommended!
 
-### 1. Configure R/C general parameters in wifibroadcast-1.txt
+### 1. Configure R/C general parameters in openhd-settings-1.txt
 
 On TX and RX Pi:
 - set `ENABLE_RC=Y`
