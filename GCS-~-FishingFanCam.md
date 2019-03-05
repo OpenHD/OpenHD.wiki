@@ -11,4 +11,4 @@ Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot t
 
 `udpsrc port=5000 ! h264parse ! avdec_h264 ! autovideosink sync=false`
 
-Set `FORWARD_STREAM=raw` in wifibroadcast-1.txt to send a raw h264 stream
+Set `FORWARD_STREAM=raw` in openhd-settings-1.txt to send a raw h264 stream
