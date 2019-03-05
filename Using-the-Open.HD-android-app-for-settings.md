@@ -1,9 +1,9 @@
-Using the Open.HD android App for simutaneous AIR GROUND settings
+Using the Open.HD android App for simultaneous AIR GROUND settings
 Justin Healey edited this page 2 hours ago · 1 revision
 
-OPEN.HD ANDROID APK APP SUMMARY
+OPEN.HD ANDROID APP SUMMARY
 
-The Open.HD android App allows you to modify settings directly in "openhd-settings-1" on both air and ground Pis, without having to take the micro SD cards out of the Pi (For almost all settings). You can see the app in use on the following youtube video.
+The Open.HD android App allows you to modify settings directly in "openhd-settings-1.txt" on both air and ground Pis, without having to take the micro SD cards out of the Pi (For almost all settings). You can see the app in use on the following youtube video.
 
 * There are planned updates related to ease of use and reliability to ensure air/ground sides do not lose sync with each other, additionally Consti10 (The developer of the very successful FPV_VR Android App) is currently working on merging these functions with the FPV_VR app._
 
@@ -21,11 +21,11 @@ https://github.com/HD-Fpv/Open.HD_AndroidApp/raw/master/Open.HD_AndroidApp.apk
 
 CONNECTING APP TO GROUND
 
-The app can connect with either Wifi Hotspot or USB tethering (Recommended to use the hotspot) with Raspberry Pi 3b+ because it has an internal dual band 2.4/5ghz radio.
+The app can connect with either Wifi Hotspot or USB tethering (Recommended to use the hotspot) with Raspberry Pi 3b+,3a+, or 3b. Pi 3b+ is recommended because it has an internal dual band 2.4/5ghz radio which can be on the opposite band as your video.
         
 USB Tethering is possible however, USB Tethering may not work with a non-cellular Android device as "Tethering" is normally intended to relay 3G/4G Cellular Data so, a stand-alone Android Samsung Galaxy Tab 10 for instance will not allow USB Tethering without cellular_
 
-Make sure hotspot enable to "Y" AND assign correct band (2.4 or 5.8) in the Apconfig.txt file on SD card which should always be the opposite of your main Open.HD video.
+Default setting WIFI_HOTSPOT=auto which in the case of the Pi 3b+ and 3a+ will always set the band opposite of your main Open.HD video. In the case of Pi 3b the frequency of the hotspot will be distanced from your chosen video frequency.
 
 You should see the SSID "Open.HD" on wireless networks... Tap on that, then enter the following password:
 
