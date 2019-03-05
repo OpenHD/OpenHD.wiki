@@ -10,18 +10,18 @@ Mission Planner (MP) is a Ground Control Station (GCS) software for all types of
   * View and analyze the telemetry logs.
   * Operate your vehicle in FPV (first person view)
 
-### Setting up bi-directional telemetry with EZ-WifiBroadcast.
-In order to use MP in conjunction with EZ-WifiBroadcast it is necessary to forward all telemetry to the PC. In the course of this walk-through we will choose to do it the most convenient way, namely using the Wifi-Hotspot feature running off the EZ-WifiBroadcast GroundPi (of course you can alternatively connect your PC also via USB Tethering, or Ethernet-Hotspot).
+### Setting up bi-directional telemetry with OpenHD.
+In order to use MP in conjunction with OpenHD it is necessary to forward all telemetry to the PC. In the course of this walk-through we will choose to do it the most convenient way, namely using the Wifi-Hotspot feature running off the OpenHD GroundPi (of course you can alternatively connect your PC also via USB Tethering, or Ethernet-Hotspot).
 
 **!!! Before we start make sure you have read and followed the section on how to setup [RC with Ardupilot](https://github.com/HD-Fpv/Open.HD/wiki/RC-~-RC-with-Ardupilot). Those things are prerequisites for the following to work properly !!!**
 
 Now, Let's gets get started:
-1. Enable the WiFi-Hotspot on your GroundPi by editing the wifibroadcast_1.txt. Set the following parameters:  
+1. Enable the WiFi-Hotspot on your GroundPi by editing the openhd-settings-1.txt. Set the following parameters:  
    `TELEMETRY_UPLINK=mavlink`  
    `ENABLE_RC=mavlink`  
    `WIFI_HOTSPOT=Y`
 2. Next power on your Air- and GroundPi
-3. With your PC connect to the Wifi-Hotspot named "EZ-Wifibroadcast" (password = wifibroadcast)  
+3. With your PC connect to the Wifi-Hotspot named "OpenHD" (password = wifibroadcast)  
    ![MissionPlanner_BiTelem_01.JPG](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/GCS_Mission%20Planner/MissionPlanner_BiTelem_01.JPG)
 4. Next open up a Command Prompt (press **Win+R** -> type: `cmd.exe` -> Press **Enter**)
 5. Next we are going to find out the IP of our GroundPi. Type `ipconfig` -> press **Ente**r
@@ -36,7 +36,7 @@ Now, Let's gets get started:
 ![MissionPlanner_BiTelem_05.JPG](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/GCS_Mission%20Planner/MissionPlanner_BiTelem_05.JPG) 
  Next select the port (nothing needs to be changed - the default is: `5760`)  
   ![MissionPlanner_BiTelem_06.JPG](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/GCS_Mission%20Planner/MissionPlanner_BiTelem_06.JPG) 
-7. Now! Here we are! - Your MP should now happily connect to your Flight Controller (FC) through the EZ-WifiBroadcast radio link. Once the initial parameter set has been transferred you can either enjoy your fancy real time telemetry or go ahead and configure your autonomous vehicle in-style.  
+7. Now! Here we are! - Your MP should now happily connect to your Flight Controller (FC) through the OpenHD radio link. Once the initial parameter set has been transferred you can either enjoy your fancy real time telemetry or go ahead and configure your autonomous vehicle in-style.  
    ![MissionPlanner_BiTelem_07.JPG](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/GCS_Mission%20Planner/MissionPlanner_BiTelem_07.JPG)
 
 ### Injecting HD-Video into Mission Planner Heads Up Display (HUD)
@@ -45,11 +45,11 @@ Forwarding the HD-Video stream to MP is a little bit tricky and does not work ri
 Now, Let's do it:
 1. In order to display the HD-video we need a third party software named [Gstreamer](https://gstreamer.freedesktop.org/). (Download the 32bit version, since the 64bit version is known to cause issues). You can download it [here](https://gstreamer.freedesktop.org/data/pkg/windows/1.9.1/gstreamer-1.0-x86-1.9.1.msi)
 2. Now install Gstreamer by choosing the "Complete Install" option. Most preferably install it to `C:\gstreamer` since it is the default path and some programs depend on the binaries to be found exactly there.
-3. Now edit your GroundPi's wifibroadcast_1.txt and alter the following parameter:
+3. Now edit your GroundPi's openhd-settings-1.txt and alter the following parameter:
    `VIDEO_UDP_PORT=5600` --> `VIDEO_UDP_PORT=5500`  
    `FORWARD_STREAM=raw`
 4. Put the MicroSD card back into GroundPi and power it on.
-5. Connect to the "EZ-Wifibroadcast" Hotspot.
+5. Connect to the "OpenHD" Hotspot.
 6. Once connected, open up a Command Prompt (press **Win+R** -> type: `cmd.exe` -> Press **Enter**)
 7. Change to the `C:\gstreamer\1.0\x86\bin` directory and type the following command (you can put this in a *.bat batch-file later on):  
    `gst-launch-1.0.exe udpsrc port=5500 ! h264parse ! rtph264pay ! udpsink host=127.0.0.1 port=5600`
