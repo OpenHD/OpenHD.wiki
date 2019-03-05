@@ -7,15 +7,15 @@ MAVLink defines certain message types one of which is "[RC_CHANNELS_OVERRIDE](ht
 
 ## Setting up MAVlink RC-Control with ArduPilot (PixHawk)
 
-1.  Duplicate the currently used Model in your Taranis and assign a new name (e.g.: "MyQuad" -> "MyQuad EZ-WBC")
-2.  Switch to the new Model "MyQuad EZ-WBC"
+1.  Duplicate the currently used Model in your Taranis and assign a new name (e.g.: "MyQuad" -> "MyQuad OpenHD")
+2.  Switch to the new Model "MyQuad OpenHD"
 3.  Enter the "MODEL SETUP" Screen and turn "`Internal RF Mode=OFF`" and "`External RF Mode=OFF`".
 
     This deactivates the internal and external RF module to not cause any HF-interference.
     For an external module it is good practice to even remove it physically from the radio. (Some HF-modules do not
     respect the "OFF"-Setting and will transmit HF anyway)
 
-4.  Edit the wifibroadcast-1.txt in the boot partition (both AirPi & GroundPi) and set:
+4.  Edit the openhd-settings-1.txt in the boot partition (both AirPi & GroundPi) and set:
 
     `TELEMETRY_TRANSMISSION=wbc`
 
@@ -62,7 +62,7 @@ Set the baudrate of the respective telemetry port to 57600 baud. For telemetry p
 
 Set:  
 `SERIAL1_BAUD=57`  
-`SERIAL1_PROTOCOL=1` (for EZ-WifiBroacast >= v1.6 final choose `=2` for MAVlink 2)
+`SERIAL1_PROTOCOL=1`
 
 ![ArduPilot_Serial_Config_01.JPG](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_FC%20Parameters/ArduPilot_Serial_Config_01.JPG)
 
