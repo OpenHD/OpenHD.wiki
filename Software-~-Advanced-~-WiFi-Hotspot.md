@@ -1,8 +1,9 @@
 ## Using the Wifi-Hotspot Functionality
 
-- Set `WIFI_HOTSPOT=Y`in wifibroadcast-1.txt to enable the Wifi hotspot
+_ Default 'WIFI_HOTSPOT=auto' will automatically select best band and frequency depending on capability
+- Set `WIFI_HOTSPOT=Y`in openhd-settings-1.txt to manually configure band and frequency of the Wifi hotspot
 - Leave `WIFI_HOTSPOT_NIC=internal` if you want to use the internal onboard Wifi adapter of the Pi3 or set it to the MAC address (all lower case, no spaces, dashes or colons) of the wifi adapter you want to use for the Hotspot.
-- Configure SSID, password and channel in apconfig.txt if desired. Default SSID is "Open.HD", default password is "wifiopenhd", channel is 1.
+- Configure SSID, and password  in apconfig.txt if desired. Default SSID is "Open.HD", default password is "wifiopenhd", channel is 1.
 - Connect to the Wifi hotspot, if you also have a HDMI monitor connected, you should see a message that the device has been detected.
 
 Note: To not interfere with each other, there must be about 130Mhz of "space" between Hotspot frequency and wifibroadcast video transmission frequency. The internal Pi3 wifi card only supports frequencies from 2412MHz to 2472Mhz, so if using the internal wifi card, it's not possible to use the 2.4G band for wifibroadcast transmission.
