@@ -112,7 +112,7 @@ Also see joyconfig.txt for other settings.
 ### EncryptionOrRange=
 Range utilizes the original EZ-wifibroadcast "joystick" code.  It is only confirmed to reliably work with Atheros Ath9k cards, this setting is not as secure but should provide better range.
 Encryption is a more secure means of RC uplink, if using RPI zero on the UAV, this causes higher CPU usage, so it is recommended to only use encryption with Pi2/3 boards, encryption RC may have reduced range.
-# Values:  "Range" or "Encryption"
+*Values:  "Range" or "Encryption"
 
 
 ### VIDEO_BITRATE=
@@ -156,7 +156,7 @@ Set "auto" (recommended) for automatic band and frequency selection. If bands mu
 ### HOTSPOT_BAND= / HOTSPOT_CHANNEL=
 wifi hotspot depends on your groundpi capabilty. Set to "a" for 5.8ghz, "g" for 2.4ghz
 Channels 1-11 for 2.4Ghz, Channels 36,40,44,48,52,56,60,64 for 5Ghz
-# NOTE with WIFI_HOTSPOT=auto your setting here will be over written
+*NOTE with WIFI_HOTSPOT=auto your setting here will be over written
 
 ### WIFI_HOTSPOT_NIC=
 Set to "internal" to use the interal Pi3 wifi chip or the MAC address of the USB card you want to use
