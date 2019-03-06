@@ -124,7 +124,7 @@ if VIDEO_BITRATE above is set to "auto" the videobitrate will be determined by m
 
 
 ### CTS_PROTECTION=
-Default settings is "AUTO" which will automatically determine if wifi traffic is around. Set this to "Y" to enable CTS protection, "N" to disable. Set this to "Y" in areas with lots of Wifi traffic and **when using the Wifibroadcast R/C feature.**
+Default settings is "AUTO" which will automatically determine if wifi traffic is around. Set this to "Y" to enable CTS protection, "N" to disable. Set this to "Y" in areas with lots of Wifi traffic and when using the Wifibroadcast R/C feature.**
 
 ### WIDTH= / HEIGHT=
 Camera image settings.
