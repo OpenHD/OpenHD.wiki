@@ -50,6 +50,33 @@ Wifi Datarate. Lower settings yield higher range and vice versa. Default is "4" 
 1=5.5Mbit, 2=11Mbit, 3=12Mbit, 4=19.5Mbit/18Mbit, 5=24Mbit, 6=36Mbit
 
 
+### BANDWIDTH= / UPLINKSPEED=
+If ath9k Wi-Fi card, users can choose between 3 bandwidth options: 20mhz, 10mhz or 5mhz. 
+Default @ 20mhz compatible with all Wireless cards. 5/10mhz Bandwidth options will result in 1/4 & 1/2 of total available Datarate/Mbit of the selected Wi-Fi datarate option (1-6) selected above.
+
+
+### IsBandSwicherEnabled= / ChannelToListen2=
+allows users to remotely switch between 5/10/20 mhz bandwidth. simply assign RC Channel and pwm values for each setting (>2 selectable settings must be used on Axis RC channels 1-8)
+ONLY TESTED ON THE GROUND SO FAR. IN ORDER FOR THE BANDWIDTH TO SWITCH, THERE MUST BE A GOOD LINK BETWEEN ALL AIR AND GROUND WIFI CARDS. 
+RC bandwidth switcher is only tested with pi2/3 air.  if using RPI zero it is recommended to disable the switcher and instead set a fixed desired bandwidth prior to flight.  
+YOU MUST ALSO DEFINE THE MAC ADDRESSES OF YOUR GROUND ath9k Atheros cards for use with the RC bandwidth Switcher.  
+MAKE SURE THAT YOUR MOST POWERFUL GROUND RECEIVER CARD MAC ADDRESS IS SET AS THE "PRIMARY RX/TX".
+
+
+#Ground TX\RX card for bandswitcher functionality
+PrimaryCardMAC=0
+#Ground RX card
+SlaveCardMAC=a0f3c12c1e23
+
+Band5Below=1200
+Band10ValueMin=1200
+Band10ValueMax=1650
+Band20After=1650
+
+### FPS=
+Choose between 30, 40, 48, 59.9
+
+
 ### VIDEO_BLOCKS= / VIDEO_FECS= / VIDEO_BLOCKLENGTH=
 These parameters allow for a trade-off between link-resiliency, latency and achievable data rate (and thus quality).
 
@@ -58,8 +85,7 @@ See here for some in-depth explanation: https://befinitiv.wordpress.com/2015/07/
 If using Pi2 or Pi3 as TX, you can try 12/6/768 or 16/8/512 (with about same latency as 8/4/1024) for higher resiliency against interference. If latency doesn't matter for you, maybe try something like 24/12/768.
 
 
-### FPS=
-Choose between 30, 40, 48, 59.9
+
 
 ### TELEMETRY_TRANSMISSION=wbc
 Telemetry transmission method:
@@ -82,6 +108,11 @@ Set to "disabled" or "mavlink" for Mavlink (Tower App, Missionplanner, etc.). Pl
 ### ENABLE_RC=
 Set this to "mavlink" to enable R/C over wifibroadcast using mavlink protocol, "msp" for MSP protocol, "sumd" for Graupner SUMD, "ibus" for Flysky IBUS, "srxl" for Multiplex SRXL / XBUS Mode B. Set to "disabled" to disable
 Also see joyconfig.txt for other settings.
+
+### EncryptionOrRange=
+Range utilizes the original EZ-wifibroadcast "joystick" code.  It is only confirmed to reliably work with Atheros Ath9k cards, this setting is not as secure but should provide better range.
+Encryption is a more secure means of RC uplink, if using RPI zero on the UAV, this causes higher CPU usage, so it is recommended to only use encryption with Pi2/3 boards, encryption RC may have reduced range.
+# Values:  "Range" or "Encryption"
 
 
 ### VIDEO_BITRATE=
@@ -120,8 +151,12 @@ Set this to "/dev/serial0" for Pi onboard serial port or  "/dev/ttyUSB0" for USB
 
 
 ### WIFI_HOTSPOT=
-Set this to "Y" to enable Wifi Hotspot. Default SSID is "EZ-Wifibroadcast", password is "wifibroadcast". See apconfig.txt for configuration. This will forward the received video and telemetry streams to an android device or computer connected to the RX Pi via WiFi. Please note, that you need atleast 120Mhz of space between the hotspot frequency and the video frequency used.
+Set "auto" (recommended) for automatic band and frequency selection. If bands must be shared as in the case of a pi3b, the hotspot frequency will attempt to distance itself from video frequency. Set this to "Y" to enable Wifi Hotspot in a manual mode. Default SSID is "OpenHD", password is "wifibroadcast". This will forward the received video and telemetry streams to an android device or computer connected to the RX Pi via WiFi. Please note, that you need atleast 120Mhz of space between the hotspot frequency and the video frequency used.
 
+### HOTSPOT_BAND= / HOTSPOT_CHANNEL=
+wifi hotspot depends on your groundpi capabilty. Set to "a" for 5.8ghz, "g" for 2.4ghz
+Channels 1-11 for 2.4Ghz, Channels 36,40,44,48,52,56,60,64 for 5Ghz
+# NOTE with WIFI_HOTSPOT=auto your setting here will be over written
 
 ### WIFI_HOTSPOT_NIC=
 Set to "internal" to use the interal Pi3 wifi chip or the MAC address of the USB card you want to use
@@ -161,3 +196,37 @@ Mavlink forwarder to use. Default "mavlink-routerd", you may want to try "cmavno
 
 ### DEBUG=
 St this to "Y" to enable collection of extra debug logs. If you experience any issues, please reproduce them with debug set to "Y" and plug a USB memory stick afterwards, you will find the debug logs on the memory stick. “Y” also turns on boot text output for the Airpi after the Splashscreen displays.
+
+
+### DefaultAudioOut= / IsAudioTransferEnabled= / MicBoost= / SpeakersLevel=
+AUDIO Over Open.HD Features the ability to transmit audio and output over analog, HDMI or set to auto detect. 
+*USE ONLY WITH PI2 or PI3 Air. Options for DefaultAudioOut are: 0 Auto, 1 Analog, 2 HDMI
+
+### IsCamera1Enabled= / IsCamera2Enabled= / IsCamera3Enabled= / IsCamera4Enabled=
+This Camera Switcher feature must be used with the Arducam 4 camera Raspberry Pi multiplexer.  
+If no camera switcher is detected, feature is automatically disabled.  if used, simply assign desired 
+RC Channel and pwm values for each camera.  default settings are for 3 cameras (CAM A, B, & C) *Cam 4 "D" disabled by default.
+
+# Other value for camera switcher below
+DefaultCameraId=1
+ChannelToListen=7
+
+Camera1ValueMin=1350
+Camera1ValueMax=1650
+
+Camera2ValueMin=700
+Camera2ValueMax=1100
+
+Camera3ValueMin=1900
+Camera3ValueMax=2100
+
+Camera4ValueMin=2300
+Camera4ValueMax=2500
+
+
+### RemoteSettingsEnabled=
+FEATURE: 2-WAY COMM For Air/Ground settings with Open.HD APP.
+this enables or disables two-way communication between the open HD app and air/ground units.  
+You may also set a predefined time (in 2-xxx) seconds for the two way communication to be disabled, 
+primary benefit is to keep RPI zero CPU Usage down to a minimum.
+Values 1 - Enabled, 0 - Disabled, 60 (Or any other digits).
