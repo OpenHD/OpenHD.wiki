@@ -39,3 +39,4 @@ It should be noted that this project has three parts. The repository here, the i
 - Ability to designate strongest WiFi adapter for RC
 - New OSD elements
 - More WiFi adapter options
+- Mavlink 2 support
