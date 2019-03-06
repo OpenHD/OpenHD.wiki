@@ -3,7 +3,7 @@
 
 It should be noted that this project has three parts. The repository here, the image-builder, and the android app.
 
-- Supports Pi A+, Pi1B+, Pi2B, Pi3B (Pi3B+ not at the moment), Pi Zero, Pi Zero W, Odroid-W, Pi V1 and V2 cam (NOTE: GroundPi needs to be atleast a Pi2)
+- Supports Pi A+, Pi1B+, Pi2B, Pi3B, Pi3B+, Pi3A+, Pi Zero, Pi Zero W, Odroid-W, Pi V1 and V2 cam (NOTE: GroundPi needs to be atleast a Pi2)
 - Maximum possible resolutions (depending on cam used):
 1280x720p 60fps
 1296x972p 42fps
@@ -25,13 +25,17 @@ It should be noted that this project has three parts. The repository here, the i
 - Integrated high resolution fully customizeable OSD with support for Mavlink, Frsky, LTM, Smartport telemetry
 - .AVI Ground recording, PNG screenshots and telemetry data automatically saved to USB stick
 - Automatic graphing of RSSI, packetloss, video bitrate and other data
-- Quick startup, about 10 seconds until video is shown
 - No issues as with standard wifi, no disconnection, video freeze etc, video will quickly recover
 - Live and responsive RSSI display with defective blocks and packetloss display
-- Handling similar to analog gear, just switch on and fly
-- Smooth and stutter-free video (thanks, mmormota)
 - Video reception is very stable even in difficult multipathing environments, no constant glitching as with analog
 - OSD overlay rendered on the receiver will stay clear and functional even if video is too bad to fly
-- SD card reliability and general robustness tweaks (read-only filesystem, syslogging to SD disabled, etc.)
 - Debug logs and screenshot will be saved to sdcard in case of errors
 - Low-latency/high update-rate RC over wifibroadcast via Joystick (Atheros only)
+- Encrypted RC
+- Audio
+- Settings controlled by android app
+- Multi camera support
+- Frequency Band switching ability
+- Ability to designate strongest WiFi adapter for RC
+- New OSD elements
+- More WiFi adapter options
