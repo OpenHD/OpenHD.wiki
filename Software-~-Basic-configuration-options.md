@@ -207,7 +207,7 @@ This Camera Switcher feature must be used with the Arducam 4 camera Raspberry Pi
 If no camera switcher is detected, feature is automatically disabled.  if used, simply assign desired 
 RC Channel and pwm values for each camera.  default settings are for 3 cameras (CAM A, B, & C) *Cam 4 "D" disabled by default.
 
-# Other value for camera switcher below
+*Other values for camera switcher below
 DefaultCameraId=1
 ChannelToListen=7
 
