@@ -1,25 +1,25 @@
 Using the Open.HD android App for simultaneous AIR GROUND settings
-Justin Healey edited this page 2 hours ago · 1 revision
 
-OPEN.HD ANDROID APP SUMMARY
 
-The Open.HD android App allows you to modify settings directly in "openhd-settings-1.txt" on both air and ground Pis, without having to take the micro SD cards out of the Pi (For almost all settings). You can see the app in use on the following youtube video.
+## OPEN.HD ANDROID APP SUMMARY
+
+The Open.HD android App allows you to modify settings directly in "openhd-settings-1.txt" on both air and ground Pi, without having to take the micro SD cards out of the Pi (For almost all settings). You can see the app in use on the following youtube video.
 
 * There are planned updates related to ease of use and reliability to ensure air/ground sides do not lose sync with each other, additionally Consti10 (The developer of the very successful FPV_VR Android App) is currently working on merging these functions with the FPV_VR app._
 
-NOTES
+## NOTES
 
 You may need to enable "Developer Options" and "Allow 3rd Party Applications" on your android device to install app, Instructions for how to do this can be found Here
 
 Power save mode should not be enabled on your android device as it can cause connection problems.
 
-INSTALLATION/SETUP
+## INSTALLATION/SETUP
 
 Open this link directly on android device and it will download/install.
 
 https://github.com/HD-Fpv/Open.HD_AndroidApp/raw/master/Open.HD_AndroidApp.apk
 
-CONNECTING APP TO GROUND
+## CONNECTING APP TO GROUND
 
 The app can connect with either Wifi Hotspot or USB tethering (Recommended to use the hotspot) with Raspberry Pi 3b+,3a+, or 3b. Pi 3b+ is recommended because it has an internal dual band 2.4/5ghz radio which can be on the opposite band as your video.
         
