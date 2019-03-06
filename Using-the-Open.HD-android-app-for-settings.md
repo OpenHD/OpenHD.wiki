@@ -1,4 +1,4 @@
-Using the Open.HD android App for simultaneous AIR GROUND settings
+
 
 
 ## OPEN.HD ANDROID APP SUMMARY
