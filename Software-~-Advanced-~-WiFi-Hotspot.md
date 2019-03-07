@@ -1,6 +1,6 @@
 ## Using the Wifi-Hotspot Functionality
 
-_ Default `WIFI_HOTSPOT=auto` will automatically select best band and frequency depending on capability
+Default `WIFI_HOTSPOT=auto` will automatically select best band and frequency depending on capability
 - Set `WIFI_HOTSPOT=Y`in openhd-settings-1.txt to manually configure band and frequency of the Wifi hotspot
 - Leave `WIFI_HOTSPOT_NIC=internal` if you want to use the internal onboard Wifi adapter of the Pi3 or set it to the MAC address (all lower case, no spaces, dashes or colons) of the wifi adapter you want to use for the Hotspot.
 - Configure SSID, and password  in apconfig.txt if desired. Default SSID is "Open.HD", default password is "wifiopenhd", channel is 1.
