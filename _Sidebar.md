@@ -11,12 +11,12 @@ _**General**_
 
 _**Hardware Setup**_
   * [Proper Wiring](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Proper-Wiring)
-  * Power Supply (BECs)
   * [Supported Pi models](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-Pi-models)
   * [Supported Cameras](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-Cameras)
   * [Supported WiFi Adapters](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-WiFi-adapters)
   * [Supported Displays](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-Displays) 
   * [Antennas](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Antennas)
+  * Misc/BEC/Audio
   
 
 _**Software Setup**_
