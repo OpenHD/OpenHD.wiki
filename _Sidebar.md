@@ -17,7 +17,7 @@ _**Hardware Setup**_
   * [Supported WiFi Adapters](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-WiFi-adapters)
   * [Supported Displays](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-Displays) 
   * [Antennas](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Antennas)
-  * [DIY builds](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-DIY-builds)
+  
 
 _**Software Setup**_
   * [Basic configuration options](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Basic-configuration-options)
@@ -35,7 +35,7 @@ _**RC Control**_
   * [General](https://github.com/HD-Fpv/Open.HD/wiki/RC-~-General)
   * [RC with Ardupilot](https://github.com/HD-Fpv/Open.HD/wiki/RC-~-RC-with-Ardupilot) (MAVlink)
   * [RC with iNav](https://github.com/HD-Fpv/Open.HD/wiki/RC-~-RC-with-iNav)
-  * [DIY builds](https://github.com/HD-Fpv/Open.HD/wiki/RC-~-DIY-builds.md)
+ 
 
 _**Ground Stations**_
   * [Mission Planner](https://github.com/HD-Fpv/Open.HD/wiki/GCS-~-Mission-Planner) (Windows)
@@ -64,6 +64,7 @@ _**Extensions / AddOns**_
 _**Community-HUB**_
   * [Pictures](https://github.com/HD-Fpv/Open.HD/wiki/Community-~-Pictures)
   * [3D Printed accessories](https://github.com/HD-Fpv/Open.HD/wiki/Community-~-3D-Printed-accessories)
+  * [Builds](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-DIY-builds)
   * [Tips and tricks](https://github.com/HD-Fpv/Open.HD/wiki/Community-~-Tips-and-tricks)
 
 
