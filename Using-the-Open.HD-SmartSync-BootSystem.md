@@ -1,4 +1,4 @@
-Using the SmartSync BootSystem
+**SmartSync**
 
 When Open.HD first started development we wanted to easily change settings as many people working with this project and other branches are interested in experimenting with various frequencies, settings and configurations. Others were primarily interested in using it just to fly and enjoy the beautiful HD video.  So, we wanted to make sure we kept things as simple as possible to maintain the plug & play ease-of-use that EZ wifibroadcast for instance has.
 
@@ -8,17 +8,16 @@ We accomplished this with the open.HD android app for the most part but poses a 
 
   2. In the case where an FPV Pilot who goes to the field with 3 different "drones" i.e. a miniquad optimized for 720x480p low latency video on 5.8ghz ; A medium range drone set to high data rate for HQ video ; And a long range FPV Plane set to low data rate... Without identical settings on each side, The process of matching settings would include removing the SD card from at least one of the sides and manually changing the parameters.
 
-What is SmartSync?
+**What is SmartSync?**
 
-   SmartSync is simply a program that guarantees synchronization between any two air/ground vehicles that you have Open.HD installed on by making the air and ground always briefly start with fixed settings on wifi channel 1 (2412) 
+   SmartSync is simply a program that guarantees synchronization between any two air/ground vehicles that you have Open.HD installed on by making the air and ground always briefly start with fixed settings on wifi channel 1 (2412) then automatically matches whatever settings happened to be applied on the ground.  
 
-.
+**Can the Open.HD android app still be used as it was before?** 
+  
+   Yes! All of the functionality is basically the exact same however, SmartSync well ensure that your settings always match.  A primary difference and advantage is that you do not have to keep remote settings enabled (set to 1) in order to change settings on the air.  It is recommended to simply set the remote setting timer to a low number (2-5 seconds) especially if using a Raspberry Pi zero on the air because it has limited CPU usage and tends to spike when settings were uploaded only with the app.  With SmartSync you can just change whatever settings from the app and save them to the ground side then reboot Ground/Air and they will automatically sync up.
 
 
-
-
-
-So, to fully summarize....
+**Basic Configuration**
 
 If settings were changed with openHD app, restart ground first... then start air...
 
@@ -42,6 +41,7 @@ SmartSyncGround_Countdown=
 
 >If timer is "0" then it stays on indefinitely until killed or receives incoming requests from air. 
 
-Pwm values for rc channel above (adjust if needed)
 SmartSyncOFF_RC_Value=1700
 SmartSyncStayON_RC_Value=1300
+>PWM alues for rc channel above (adjust if needed)
+
