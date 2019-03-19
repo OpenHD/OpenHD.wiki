@@ -6,7 +6,6 @@ _**General**_
   * [Release Notes](https://github.com/HD-Fpv/Open.HD/wiki/General-~-Release-notes)
   * [Related Software](https://github.com/HD-Fpv/Open.HD/wiki/General-~-Related-software)
   * [FAQ](https://github.com/HD-Fpv/Open.HD/wiki/General-~-Faq)
-  
 
 
 _**Hardware Setup**_
@@ -23,8 +22,7 @@ _**Software Setup**_
   * [Settings](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Settings)
   * [Open.HD Android App](https://github.com/HD-Fpv/Open.HD/wiki/Using-the-Open.HD-android-app)
   * [Open.HD SmartSync](https://github.com/HD-Fpv/Open.HD/wiki/Using-the-Open.HD-SmartSync-BootSystem)
-  * [Open.HD SmartSync with Open.HD App](https://github.com/HD-Fpv/Open.HD/wiki/Using-SmartSync-with-app)
-
+  * [Open.HD SmartSync with Open.HD App](https://github.com/HD-Fpv/Open.HD/wiki/Using-SmartSync-w/-App)
 
   * Advanced Options
     * [Telemetry & OSD](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Advanced-~-Telemetry-&-OSD)
