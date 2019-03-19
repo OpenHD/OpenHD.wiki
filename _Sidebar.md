@@ -52,7 +52,7 @@ _**Ground Stations**_
 _**Expert Settings**_
   * [OSD MAVLink message types](https://github.com/HD-Fpv/Open.HD/wiki/Expert-~-OSD-MAVLink-message-types)
   * [Transmit power settings](https://github.com/HD-Fpv/Open.HD/wiki/Expert-~-Transmit-power-settings)
-  * [Atheros 5mhz/10mhz/20mhz Bandwidth and Bandwidth Toggle](https://github.com/HD-Fpv/Open.HD/wiki/Expert-~-Atheros-NarrowBand)
+  * [Atheros 5mhz/10mhz/20mhz](https://github.com/HD-Fpv/Open.HD/wiki/Expert-~-Atheros-NarrowBand)
   * [SSH shell](https://github.com/HD-Fpv/Open.HD/wiki/Expert-~-SSH-shell)
   * [Raspivid camera settings](https://github.com/HD-Fpv/Open.HD/wiki/Expert-~-Raspivid-camera-settings)
   * [Optimizing-Power-Consumption](https://github.com/HD-Fpv/Open.HD/wiki/Expert-~-Optimizing-Power-Consumption)
