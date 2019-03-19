@@ -30,15 +30,14 @@ https://github.com/svpcom/wifibroadcast
 
 ***
 
-* **OpenHD** image from @user1321 / @htcohio :
+* **Open-HD** image from @user1321 / @htcohio :
 
    - _This project did published a few images in 2018/11 on this RCGroups thread : https://www.rcgroups.com/forums/showthread.php?3154184-Open-HD-%28BETA-TESTING%29FPV-Discussion._
    - _No GitHub sources._
    - _It was based on EZ-WBC 1.6RC6 and @RespawnDespair's builder with some new great features._
-   - _It has beeen merged with Open.HD, which now includes all its features._
+   - _It has beeen merged with Open.HD, which now includes all its features but with many enhancements and optimizations._
 
-
-Last image (V2.6.1) +  modified VR_AP APK and Android app source code. : https://drive.google.com/folderview?id=1QxO2YnHPiNbGn1oQLbHBoOF2gQ2fGPEu
+Last image (V2.6.1) +  modified VR_AP APK and Android app source code.  : https://drive.google.com/folderview?id=1QxO2YnHPiNbGn1oQLbHBoOF2gQ2fGPEu
 
 ***
 
