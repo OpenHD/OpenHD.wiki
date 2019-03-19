@@ -1,1 +1,40 @@
 Using the Open.HD SmartSync BootSystem
+
+When Open.HD first started development we wanted to easily change settings as many people working with this project and other branches are interested in experimenting with various frequencies, settings and configurations.
+
+We accomplished this with the open.HD android app for the most part but poses a few new problems...
+
+Problem 1. 
+By nature, this all-in-one fpv, Telemetry and control system is primarily optimized to send video data from the air to ground with some Uplink capability for RC and Telemetry as well.  So, the Open.HD app is able to save settings to both air and ground pretty well however, it can take quite a long time to upload a large number of changes and under some circumstances, settings can be lost in the process, then during reboot if you made your video or radio function was changed and not saved you no longer have your communication link in place to assign the correct settings.  As such, this requires removing the SD cards and 
+
+2. 
+
+
+
+So, to fully summarize....
+
+If settings were changed with openHD app, restart ground first... then start air...
+
+Functions:
+
+SmartSync_StartupMode=
+Set "0" for off, the still gives you a few seconds to move joystick up to "remain ON" otherwise it goes directly to boot w/ previous settings.
+***Use this if you always want the fastest possible start up on the ground without any joystick input.
+
+Set "1" ON 
+>If joystick is not touched "middle dead zone" , it waits for incoming requests from drone for xx seconds set on SmartSyncGround_countdown
+
+>If Joystick is moved down within countdown timer goes directly to boot.
+
+SmartSyncRC_Channel=
+>Recommended to be elevator or aelieron channel (or any other joystick with middle start position) 
+
+SmartSyncGround_Countdown=
+>Time in seconds it listens for requests from drone.  
+*If pi zero air is used, 45 is recommended assuming both air and ground are powered up at about the same time.
+
+>If timer is "0" then it stays on indefinitely until killed or receives incoming requests from air. 
+
+Pwm values for rc channel above (adjust if needed)
+SmartSyncOFF_RC_Value=1700
+SmartSyncStayON_RC_Value=1300
