@@ -22,6 +22,10 @@ _**Hardware Setup**_
 _**Software Setup**_
   * [Settings](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Settings)
   * [Open.HD Android App](https://github.com/HD-Fpv/Open.HD/wiki/Using-the-Open.HD-android-app)
+  * [Open.HD SmartSync](https://github.com/HD-Fpv/Open.HD/wiki/Using-the-Open.HD-SmartSync-BootSystem)
+  * [Open.HD SmartSync with Open.HD App](https://github.com/HD-Fpv/Open.HD/wiki/Using-Open.HD-SmartSync-with-app)
+
+
   * Advanced Options
     * [Telemetry & OSD](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Advanced-~-Telemetry-&-OSD)
     * [Bi-directional Telemetry](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Advanced-~-Bidirectional-telemetry)
