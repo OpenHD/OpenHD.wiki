@@ -195,7 +195,7 @@ UDP port to send video stream to, default 5600.
 Mavlink forwarder to use. Default "mavlink-routerd", you may want to try "cmavnode" if mavlink telemetry doesn't work correctly for you.
 
 ### DEBUG=
-St this to "Y" to enable collection of extra debug logs. If you experience any issues, please reproduce them with debug set to "Y" and plug a USB memory stick afterwards, you will find the debug logs on the memory stick. “Y” also turns on boot text output for the Airpi after the Splashscreen displays.
+St this to "Y" to enable collection of extra debug logs. If you experience any issues, please reproduce them with debug set to "Y" and plug a USB memory stick afterwards, you will find the debug logs on the memory stick. “Y” also turns on boot text output for the Airpi after the Splashscreen displays. “Y” will also allow additional ssh functionality on the AirPi
 
 
 ### DefaultAudioOut= / IsAudioTransferEnabled= / MicBoost= / SpeakersLevel=
