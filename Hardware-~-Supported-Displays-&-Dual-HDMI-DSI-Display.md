@@ -1,3 +1,28 @@
+### Dual Display Setup
+If you would like to use the Raspberry DSI "ribbon" style connection with the popular Raspberry Pi 7" lcd display, you can simply connect it and power it up.  
+
+The same goes for any HDMI display, however, by default they cannot be used simutaneously. A patch was created with the intention of implementing it with the stock image however, it created problems with the new Pi3 A+ because the patch did not work and the Pi3 A+ only has 512MB ram
+
+ If you want to use both at the same time you need to edit 2 lines in the config.txt file as follows:
+
+stages/04-Wifibroadcast/FILES/overlay/boot/config.txt
+
+Change GPU memory 
+gpu_mem=128
+
+to
+gpu_mem=256
+
+Also change The last field from this:
+   [pi3+]
+   start_file=start_x.elf
+   fixup_file=fixup_x.dat``
+
+To This:
+   [pi3+]
+   start_file=1to3b_x.elf
+   fixup_file=1to3bup_x.dat
+ 
 ### Supported Display Options 
 Virtually any screen/monitor connected to the HDMI port on your Pi will work. Besides that the following displays have been successfully tested:
  - Samsung 32 inch TV connected via HDMI to Pi.
