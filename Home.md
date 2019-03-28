@@ -6,8 +6,11 @@
 **Please read through this page and other sub-pages before you start asking questions on the forum.**
 
 
-### Download
-* Coming soon! Check back here for an image to download
+### Download -Image file
+* https://drive.google.com/open?id=1-nQ2LKl0tGvWqXRHrPfkN4l1Qh0GYFSo
+
+### Download/Install Open.HD Android APK and install on Android phone/tablet (Soon to be replaced by FPV_VR based app). 
+* https://drive.google.com/open?id=1H-ltpMzasyk8PjqCklipKt95Tg1XNdgO
 
 ### Quick Start
 - _**IMPORTANT: Read and follow the [wiring instructions](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Proper-Wiring)**_
