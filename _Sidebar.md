@@ -25,6 +25,7 @@ _**Software Setup**_
   * [Open.HD SmartSync with Open.HD App](https://github.com/HD-Fpv/Open.HD/wiki/Using-SmartSync-w/-App)
 
   * Advanced Options
+    * [Dual HDMI & DSI Display](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Advanced-~-Dual-HDMI/DSI-Display)
     * [Telemetry & OSD](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Advanced-~-Telemetry-&-OSD)
     * [Bi-directional Telemetry](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Advanced-~-Bidirectional-telemetry)
     * [Configuration Profiles](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Advanced-~-Configuration-profiles)
