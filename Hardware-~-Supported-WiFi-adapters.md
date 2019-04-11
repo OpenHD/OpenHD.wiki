@@ -1,4 +1,4 @@
-Pay attention to the version number of the wifi adapter, manufacturers often use a completely different chipset with a different version number!
+Pay attention to the version number of the wifi adapter, manufacturers often use a completely different chipset with a different version number! We highly recommend at least 2 WiFi cards on the GroundPi. This will enable diversity and give you significant gains!
 
 | Name                     | Dual bands 2.4/5.8 | TX Power | Chip | Diver sity | RC |Notes| Available in 2019           |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
