@@ -1,4 +1,4 @@
-## This page will help you customize your ez wifibroadcast distribution to better suit your needs
+## This page will help you customize your OpenHD distribution to better suit your needs
 
 ### Tuning the latency
 One of the users have spend some time and effort on tuning his setup for low latency. You can read more about his setup and findings in [this Issue](https://github.com/bortek/EZ-WifiBroadcast/issues/27).
@@ -18,27 +18,6 @@ after reboot & relogin
 ### Write to Read-Only File System
 * type "rw" at prompt to make system writeable
 * type "ro" at prompt to make it read only
-
-### Compiling kernel from source / making changes
-Be sure your are on a raspberry pi 2 or 3 platform, otherwise the compilation time would be awfully long. During compilation the Pi can get hot, make sure cooling is adequate or reduce overclocking (force_turbo=0 and gpu_freq=300 in config.txt).
-
-For Raspberry Pi2/3:
-* cd /usr/src/v7-kernel
-* make menuconfig
-* make -j4 zImage modules dtbs
-* make modules_install
-* ./copy7.sh
-* reboot
-
-
-
-For Raspberry Pi1/Zero/Odroid-W:
-* cd /usr/src/v6-kernel
-* make menuconfig
-* make -j4 zImage modules dtbs
-* make modules_install
-* ./copy6.sh
-* reboot
 
 ### Extending range and reception quality
 Here are various setups that might help you extend the range and/or reception quality.
