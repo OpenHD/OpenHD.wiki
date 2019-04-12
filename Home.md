@@ -7,7 +7,7 @@
 
 
 ### Download -Image file
-* httpss://drive.google.com/file/d/1yWrExMswJ26ZFm3YyVhlJzwpgQYNpCcx/view?usp=drivesdk
+* https://drive.google.com/file/d/1yWrExMswJ26ZFm3YyVhlJzwpgQYNpCcx/view?usp=drivesdk
 
 ### Download/Install Open.HD Android APK and install on Android phone/tablet (Soon to be replaced by FPV_VR based app). 
 * https://drive.google.com/file/d/1iUqP5F4v6GrM20Dx96o5D8mpWuwIltKL/view?usp=drivesdk
