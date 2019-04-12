@@ -7,15 +7,15 @@
 
 
 ### Download -Image file
-* https://drive.google.com/open?id=1-nQ2LKl0tGvWqXRHrPfkN4l1Qh0GYFSo
+* httpss://drive.google.com/file/d/1yWrExMswJ26ZFm3YyVhlJzwpgQYNpCcx/view?usp=drivesdk
 
 ### Download/Install Open.HD Android APK and install on Android phone/tablet (Soon to be replaced by FPV_VR based app). 
-* https://drive.google.com/open?id=1H-ltpMzasyk8PjqCklipKt95Tg1XNdgO
+* https://drive.google.com/file/d/1iUqP5F4v6GrM20Dx96o5D8mpWuwIltKL/view?usp=drivesdk
 
 ### Quick Start
 - _**IMPORTANT: Read and follow the [wiring instructions](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Proper-Wiring)**_
 
-* Download the sdcard image and unzip it
+* Download the sdcard image and leave it in zip format (do not unzip) 
 
 * Write it onto two (minimum 2GB) SD cards. One for the AirPi and another for the GroundPi. See instructions on [this page](https://www.raspberrypi.org/documentation/installation/installing-images/) on how to write .img files on SD cards. Pi with the camera connected will act as AirPi, without camera will act as GroundPi. 
 
