@@ -1,3 +1,5 @@
+This is a breakdown of the primary settings file. While you can manually modify these files it is recommended you use the Android app and read about SmartSync capability.
+
 The openhd-settings-1.txt configuration file is split-up into three sections:
 
 1. Common settings: These settings must be kept in-sync for both AirPi and GroundPi
