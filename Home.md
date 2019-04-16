@@ -7,10 +7,15 @@
 
 
 ### Download -Image file
-* https://drive.google.com/file/d/1yWrExMswJ26ZFm3YyVhlJzwpgQYNpCcx/view?usp=drivesdk
+* 
 
 ### Download/Install Open.HD Android APK and install on Android phone/tablet (Soon to be replaced by FPV_VR based app). 
 * https://drive.google.com/file/d/1iUqP5F4v6GrM20Dx96o5D8mpWuwIltKL/view?usp=drivesdk
+
+### ***NEW QGROUNDCONTROL APP WITH OPEN.HD HUD/OVERLAY DATA (This has not been tested very much) ***
+* https://drive.google.com/file/d/157FbafwXRR8iAnsdTVTjgatbnuWSABdp/view?usp=sharing_eip&ts=5cb3c9b1
+
+(Add screenshot of QGC APP)
 
 ### Quick Start
 - _**IMPORTANT: Read and follow the [wiring instructions](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Proper-Wiring)**_
