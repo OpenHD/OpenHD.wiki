@@ -14,7 +14,7 @@
 * https://drive.google.com/file/d/157FbafwXRR8iAnsdTVTjgatbnuWSABdp/view?usp=sharing_eip&ts=5cb3c9b1
 
 ![Modified QGC APP with Open.HD Up/Down RSSI and system data overlay](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Screenshots/Screenshot_20190415-224121.jpg)
-(Add screenshot of QGC APP)
+(Modified QGC APP with Open.HD Up/Down RSSI and system data overlay)
 
 ### Quick Start
 - _**IMPORTANT: Read and follow the [wiring instructions](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Proper-Wiring)**_
