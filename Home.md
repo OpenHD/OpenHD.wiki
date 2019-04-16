@@ -1,7 +1,5 @@
 ![img](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Open.HD%20Logo%20Splashscreen/Open.HD_Logo.png)
 
-
-
 ## Welcome to the wiki!  
 **Please read through this page and other sub-pages before you start asking questions on the forum.**
 
@@ -15,7 +13,7 @@
 ### ***NEW QGROUNDCONTROL APP WITH OPEN.HD HUD/OVERLAY DATA (This has not been tested very much) ***
 * https://drive.google.com/file/d/157FbafwXRR8iAnsdTVTjgatbnuWSABdp/view?usp=sharing_eip&ts=5cb3c9b1
 
-![QGC APP Screenshot](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Screenshots/Screenshot_20190415-224121.jpg)
+![Modified QGC APP with Open.HD Up/Down RSSI and system data overlay](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Screenshots/Screenshot_20190415-224121.jpg)
 (Add screenshot of QGC APP)
 
 ### Quick Start
