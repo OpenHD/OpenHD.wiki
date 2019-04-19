@@ -12,3 +12,9 @@ Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot t
   `udpsrc port=5600 ! application/x-rtp, payload=96 ! rtpjitterbuffer ! rtph264depay ! avdec_h264 ! autovideosink sync=false`
 
 Set `FORWARD_STREAM=rtp` in openhd-settings-1.txt 
+
+![RaspberryPiCameraViewer_01.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/GCS_RaspberryPiCameraViewer/RaspberryPiCameraViewer_01.jpg)
+
+![RaspberryPiCameraViewer_02.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/GCS_RaspberryPiCameraViewer/RaspberryPiCameraViewer_02.jpg)
+
+![RaspberryPiCameraViewer_03.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/GCS_RaspberryPiCameraViewer/RaspberryPiCameraViewer_03.jpg)
