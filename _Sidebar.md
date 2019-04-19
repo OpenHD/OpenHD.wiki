@@ -46,6 +46,7 @@ _**Ground Stations**_
   * [FPV_VR](https://github.com/HD-Fpv/Open.HD/wiki/GCS-~-FPV_VR) (Android)
   * [GStreamer](https://github.com/HD-Fpv/Open.HD/wiki/GCS-~-GStreamer) (Windows / Mac / Linux)
   * [Fishing FanCam](https://github.com/HD-Fpv/Open.HD/wiki/GCS-~-FishingFanCam) (iOS)
+  * [RaspberryPi Camera Viewer](https://github.com/HD-Fpv/Open.HD/wiki/GCS-~-RaspberryPi-Camera-Viewer) (Android)
 
 
 _**Expert Settings**_
