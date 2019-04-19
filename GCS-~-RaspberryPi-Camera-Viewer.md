@@ -6,9 +6,9 @@ Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot t
 [RaspberryPi Camera Viewer](https://play.google.com/store/apps/details?id=pl.effisoft.rpicamviewer2&hl=de)
 
 ### App Settings
-- Click on the eye icon (on the bottom right)
-- Now a debug screen appears, select all on the upper bar, delete all parameters and set:
+- Click on the "+" Icon to create a new camera preset (on the bottom right)
+- Next choose "Enable advanced mode" and enter the following gstreamer pipeline: 
 
-`udpsrc port=5000 ! h264parse ! avdec_h264 ! autovideosink sync=false`
+`udpsrc port=5600 ! application/x-rtp, payload=96 ! rtpjitterbuffer ! rtph264depay ! avdec_h264 ! autovideosink sync=false`
 
-Set `FORWARD_STREAM=raw` in openhd-settings-1.txt to send a raw h264 stream
+Set `FORWARD_STREAM=rtp` in openhd-settings-1.txt 
