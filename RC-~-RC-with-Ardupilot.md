@@ -2,7 +2,8 @@
 MAVLink defines certain message types one of which is "[RC_CHANNELS_OVERRIDE](https://mavlink.io/en/messages/common.html#RC_CHANNELS_OVERRIDE)" message. These messages are used to command the Flight Controller (FC) to ignore all inputs from the regular RC-Receiver (SBUS, SUMD, CPPM, etc) and instead override the RC channels with the information that is sent as a payload with the MAVLink RC_CHANNELS_OVERRIDE messages. Thus this feature can be used to override the RC Transmitter and control the UAV from a GCS but it can also be used as the sole way to fly the drone. There is no need to have a standard RC receiver connected to the FC.
 
 ### Note
-* Currently limited to 8Ch (due to legacy MAVLink v1 support only) 
+* Legacy MAVLink v1 supported with 8CH RC Only
+* New Mavlink v2 supported with 8 "axis" channels plus up to 16 additional "button, On/Off type channels) 
 * **review the RC General Page in the wiki**
 
 ## Setting up MAVlink RC-Control with ArduPilot (PixHawk)
@@ -58,11 +59,11 @@ The Pixhawk Flight controller has 2 serial ports dedicated to telemetry
 The telemetry ports can be configured through Mission Planner (GCS) by setting the parameters listed below.  
 Open the `Config/Tuning` | `Full Parameter Tree` page.
 
-Set the baudrate of the respective telemetry port to 57600 baud. For telemetry ports used for MAVLink communication you may select to use MAVLink1 by setting the SERIALx_PROTOCOL to “1” or MAVLink2 by setting SERIALx_PROTOCOL to “2”.
+Set the baudrate of the respective telemetry port to 57600 baud. For telemetry ports used for MAVLink communication you may select to use MAVLink1 by setting the SERIALx_PROTOCOL to “1” for MAVLink1 or MAVLink2 by setting SERIALx_PROTOCOL to “2”.
 
 Set:  
-`SERIAL1_BAUD=57`  
-`SERIAL1_PROTOCOL=1`
+`SERIAL1_BAUD=57 or 115 (must match air Telemetry & RC settings in Openhdsettings.TXT file`  
+`SERIAL1_PROTOCOL=1 OR 2 (mav 1/2)
 
 ![ArduPilot_Serial_Config_01.JPG](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/RC_FC%20Parameters/ArduPilot_Serial_Config_01.JPG)
 
