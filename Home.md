@@ -11,7 +11,7 @@
 * https://drive.google.com/file/d/1iUqP5F4v6GrM20Dx96o5D8mpWuwIltKL/view?usp=drivesdk
 
 ### ***NEW QGROUNDCONTROL APP WITH OPEN.HD HUD/OVERLAY DATA (This has not been tested very much) ***
-* https://drive.google.com/file/d/157FbafwXRR8iAnsdTVTjgatbnuWSABdp/view?usp=sharing_eip&ts=5cb3c9b1
+* https://drive.google.com/file/d/102qbUU626g3HIPg3cAwTP5k39J8pGb4y/view
 
 ![Modified QGC APP with Open.HD Up/Down RSSI and system data overlay](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Screenshots/Screenshot_20190415-224121.jpg)
 (Modified QGC APP with Open.HD Up/Down RSSI and system data overlay)
