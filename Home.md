@@ -8,7 +8,7 @@
 * https://drive.google.com/file/d/1tMovro4fbRotn2JMuQ7PPYHRE1O9j-z9/view?usp=drivesdk
 
 ### Download/Install Open.HD Android APK and install on Android phone/tablet (Soon to be replaced by FPV_VR based app). 
-Notes: Includes air/ground TXpower for Atheros/Realtek cards Value 1-60 (0.5dbm-30dbm) 
+4/24 NOTES: Includes air/ground TXpower for Atheros/Realtek cards Value 1-60 (0.5dbm-30dbm) 
 * 
 https://drive.google.com/file/d/1_x-5rJb4HEM1ks0UDoWxloJKwE8zt6Jh/view?usp=drivesdk
 
