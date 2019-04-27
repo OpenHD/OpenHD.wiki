@@ -4,13 +4,16 @@
 **Please read through this page and other sub-pages before you start asking questions on the forum.**
 
 
-### Download -Image file (April 14th Development Branch) 
-* https://drive.google.com/file/d/1H16GXz5Eob11xtyhJ4vwXwyVG28hQmJZ/view?usp=drivesdk
+### Download -Image file (April 24th Development Branch) 
+* https://drive.google.com/file/d/1tMovro4fbRotn2JMuQ7PPYHRE1O9j-z9/view?usp=drivesdk
 
 ### Download/Install Open.HD Android APK and install on Android phone/tablet (Soon to be replaced by FPV_VR based app). 
-* https://drive.google.com/file/d/1iUqP5F4v6GrM20Dx96o5D8mpWuwIltKL/view?usp=drivesdk
+Notes: Includes air/ground TXpower for Atheros/Realtek cards Value 1-60 (0.5dbm-30dbm) 
+* 
+https://drive.google.com/file/d/1_x-5rJb4HEM1ks0UDoWxloJKwE8zt6Jh/view?usp=drivesdk
 
 ### ***NEW QGROUNDCONTROL APP WITH OPEN.HD HUD/OVERLAY DATA (This has not been tested very much) ***
+4/24 NOTES: Added additional items to the OSD overlay including traditional OSD items such as GPS position, voltage current etc... 
 * https://drive.google.com/file/d/102qbUU626g3HIPg3cAwTP5k39J8pGb4y/view
 
 ![Modified QGC APP with Open.HD Up/Down RSSI and system data overlay](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Screenshots/Screenshot_20190415-224121.jpg)
