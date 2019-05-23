@@ -22,7 +22,9 @@ Now, Let's gets get started:
    `WIFI_HOTSPOT=Y`
 2. Next power on your Air- and GroundPi
 3. Connect to the OpenHD WiFi with your computer Default SSID is "Open.HD", default password is "wifiopenhd", channel is 1.
+
    ![MissionPlanner_BiTelem_01.JPG](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/GCS_Mission%20Planner/MissionPlanner_BiTelem_01.JPG)
+
 4. Next open up a Command Prompt (press **Win+R** -> type: `cmd.exe` -> Press **Enter**)
 5. Next we are going to find out the IP of our GroundPi. Type `ipconfig` -> press **Ente**r
    Watch out for the IP-v4 address of your PC's Wifi adapter.  
