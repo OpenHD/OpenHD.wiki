@@ -2,8 +2,7 @@
 
 Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot to the GroundPi.
 
-## Windows:
-...tbd
+For WiFi connect to the OpenHD WiFi with your computer Default SSID is "Open.HD", default password is "wifiopenhd", channel is 1.
 
 ## Android
 [QGroundControl App](https://play.google.com/store/apps/details?id=org.mavlink.qgroundcontrol)
