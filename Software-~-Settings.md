@@ -176,7 +176,10 @@ Set to "memory" to use RAMdisk for temporary video/screenshot/telemetry storage.
 set this to "Y" to enable wifibroadcast relay mode. This will forward the received video and telemetry streams to another wifibroadcast RX. Note! Currently, the RSSI display you see on the RX behind the relay is not the RSSI between aircraft and ground, but between relay and rx on the ground! Feature is not much tested and may not work correctly!
 
 ### RELAY_NIC= / RELAY_FREQ= 
-Wifi stick and frequency to use for the relay 
+Wifi stick and frequency to use for the relay
+
+### Set to "N" to not display the OSD. Telemetry streams are unaffected
+DISPLAY_OSD=Y
 
 ### AIRODUMP=
 Set to "Y" to scan for wifi networks with airodump-ng before starting RX. This will give you an overview of Wifi networks around. Feature is not much tested and may not work correctly!
