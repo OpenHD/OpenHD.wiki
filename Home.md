@@ -5,21 +5,23 @@
 
 
 ### Download -Image file (June 7th Master Build) 
-6/7 NOTES: Various bug-fixes and also trying to synchronize the correct versions of openhd-App and QGC. 
--Corrected and improved some of the explanations on the master config text file.
--Added Read-only file configurations for realtek or atheros setups with & without RC. 
-* 
-https://drive.google.com/file/d/1Fd4x8MMphjaqACwMbamexOlRlX7HPEjl/view?usp=drivesdk
-*Notes*
-Includes the correct compatibility with the newest qgroundcontrol app with integrated OSD. There's also some updates to the written portions of the config.txt file. Also includes transmit power setting for both the Pharaohs and Realtek cards.
+6/7 NOTES: 
+* Various bug-fixes and also trying to synchronize the correct versions of openhd-App and QGC. 
+* Corrected and improved some of the explanations on the master config text file.
+* Added Read-only file configurations for realtek or atheros setups with & without RC. 
+* Also includes transmit power setting for both the Atheros and Realtek cards. 
+* https://drive.google.com/file/d/1Fd4x8MMphjaqACwMbamexOlRlX7HPEjl/view?usp=drivesdk
+
 
 ### Download/Install Open.HD Android APK and install on Android phone/tablet. (We are looking to have this be the basis of integrating all the settings currently on the openhd app).  Integrating all of those settings is a work in progress... 
-6/7NOTES: No change to the openhd app
-* 
-https://drive.google.com/file/d/1_x-5rJb4HEM1ks0UDoWxloJKwE8zt6Jh/view?usp=drivesdk
+6/7NOTES: 
+* No change to the openhd app
+* https://drive.google.com/file/d/1_x-5rJb4HEM1ks0UDoWxloJKwE8zt6Jh/view?usp=drivesdk
 
 ### ***NEW QGROUNDCONTROL APP WITH OPEN.HD HUD/OVERLAY DATA (This has not been tested very much) ***
-6/7 NOTES: Added additional items to the OSD overlay including traditional OSD items such as GPS position, voltage current etc... Also made the OSD a little more elastic.
+6/7 NOTES: 
+* Added additional items to the OSD overlay including traditional OSD items such as GPS position, voltage current etc...
+* Made the OSD a little more elastic.
 * https://drive.google.com/open?id=16Sz9AfRamMbJJ2hW_4402FbnC5xoBIpI
 
 ![Modified QGC APP with Open.HD Up/Down RSSI and system data overlay](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Screenshots/Screenshot_20190415-224121.jpg)
