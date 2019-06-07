@@ -5,13 +5,14 @@
 
 
 ### Download -Image file (June 7th Master Build) 
+  Various bug-fixes and also trying to synchronize the correct versions of openhd-App and QGC. 
 * 
 https://drive.google.com/file/d/1Fd4x8MMphjaqACwMbamexOlRlX7HPEjl/view?usp=drivesdk
 *Notes*
 Includes the correct compatibility with the newest qgroundcontrol app with integrated OSD. There's also some updates to the written portions of the config.txt file. Also includes transmit power setting for both the Pharaohs and Realtek cards.
 
 ### Download/Install Open.HD Android APK and install on Android phone/tablet. (We are looking to have this be the basis of integrating all the settings currently on the openhd app).  Integrating all of those settings is a work in progress... 
-4/24 NOTES: Includes air/ground TXpower for Atheros/Realtek cards Value 1-60 (0.5dbm-30dbm) 
+6/7NOTES: No change to the openhd app
 * 
 https://drive.google.com/file/d/1_x-5rJb4HEM1ks0UDoWxloJKwE8zt6Jh/view?usp=drivesdk
 
