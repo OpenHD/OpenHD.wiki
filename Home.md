@@ -4,8 +4,11 @@
 **Please read through this page and other sub-pages before you start asking questions on the forum.**
 
 
-### Download -Image file (April 24th Development Branch) 
-* https://drive.google.com/file/d/1tMovro4fbRotn2JMuQ7PPYHRE1O9j-z9/view?usp=drivesdk
+### Download -Image file (June 7th Master Build) 
+* 
+https://drive.google.com/file/d/1Fd4x8MMphjaqACwMbamexOlRlX7HPEjl/view?usp=drivesdk
+*Notes*
+Includes the correct compatibility with the newest qgroundcontrol app with integrated OSD. There's also some updates to the written portions of the config.txt file. Also includes transmit power setting for both the Pharaohs and Realtek cards.
 
 ### Download/Install Open.HD Android APK and install on Android phone/tablet. (We are looking to have this be the basis of integrating all the settings currently on the openhd app).  Integrating all of those settings is a work in progress... 
 4/24 NOTES: Includes air/ground TXpower for Atheros/Realtek cards Value 1-60 (0.5dbm-30dbm) 
@@ -13,8 +16,8 @@
 https://drive.google.com/file/d/1_x-5rJb4HEM1ks0UDoWxloJKwE8zt6Jh/view?usp=drivesdk
 
 ### ***NEW QGROUNDCONTROL APP WITH OPEN.HD HUD/OVERLAY DATA (This has not been tested very much) ***
-4/24 NOTES: Added additional items to the OSD overlay including traditional OSD items such as GPS position, voltage current etc... 
-* https://drive.google.com/file/d/102qbUU626g3HIPg3cAwTP5k39J8pGb4y/view
+6/7 NOTES: Added additional items to the OSD overlay including traditional OSD items such as GPS position, voltage current etc... Also made the OSD a little more elastic.
+* https://drive.google.com/open?id=16Sz9AfRamMbJJ2hW_4402FbnC5xoBIpI
 
 ![Modified QGC APP with Open.HD Up/Down RSSI and system data overlay](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Screenshots/Screenshot_20190415-224121.jpg)
 (Modified QGC APP with Open.HD Up/Down RSSI and system data overlay)
