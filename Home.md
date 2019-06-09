@@ -30,7 +30,7 @@
 
 (Modified QGC APP with Open.HD Up/Down RSSI and system data overlay)
 
-# NEW OPEN.HD RC OVER ANDROID HOTSPOT (Un-tethered USB RC App)
+### NEW OPEN.HD RC OVER ANDROID HOTSPOT (Un-tethered USB RC App)
 This is a really nice feature for those of you who want to have a large ground station with high-gain antennas while having portability with your joystick RC.
 
 *Thank You User1321 for putting this program together!
