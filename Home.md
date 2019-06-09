@@ -22,9 +22,12 @@
 6/7 NOTES: 
 * Added additional items to the OSD overlay including traditional OSD items such as GPS position, voltage current etc...
 * Made the OSD a little more elastic.
-* https://drive.google.com/open?id=16Sz9AfRamMbJJ2hW_4402FbnC5xoBIpI
+* 
 
 ![Modified QGC APP with Open.HD Up/Down RSSI and system data overlay](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Screenshots/Screenshot_20190415-224121.jpg)
+
+![Screenshot OSD overlay](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Screenshots/Screenshot_20190609-001044.jpg)
+
 (Modified QGC APP with Open.HD Up/Down RSSI and system data overlay)
 
 # NEW OPEN.HD RC OVER ANDROID HOTSPOT (Un-tethered USB RC App)
