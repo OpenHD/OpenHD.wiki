@@ -1,6 +1,6 @@
 ## Setting up telemetry and OSD
 
--NOTE: with ardupilot you may need to enable certain "stream rate" parameters on the flight controller. More information is available on the rc with mavlink page of this wiki
+- NOTE: with ardupilot you may need to enable certain "stream rate" parameters on the flight controller. More information is available on the rc with mavlink page of this wiki
 
 ### 1. configure general OSD and telemetry parameters in openhd-settings-1.txt (both on AirPi and GroundPi)
 
