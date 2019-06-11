@@ -1,5 +1,7 @@
 ## Setting up telemetry and OSD
 
+-NOTE: with ardupilot you may need to enable certain "stream rate" parameters on the flight controller. More information is available on the rc with mavlink page of this wiki
+
 ### 1. configure general OSD and telemetry parameters in openhd-settings-1.txt (both on AirPi and GroundPi)
 
 - Set the Pi's serial port baudrate to the same baudrate as the serial telemetry data stream coming from the flight control. E.g. `FC_TELEMETRY_BAUDRATE=57600` if your flightcontrol sends it's telemetry data using 57600 baud.
