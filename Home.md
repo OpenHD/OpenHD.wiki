@@ -28,8 +28,7 @@ This is a recommended app that allows easy settings changes.
 
 
 ### Android Custom QGroundControl App 
-This is an experimental app for use with ardupilot setups.  
-6/7 NOTES: 
+This is an experimental app for use with ardupilot setups. 6/7 NOTES: 
 * WITH OPEN.HD HUD/OVERLAY DATA (This has not been tested very much)
 * Added additional items to the OSD overlay including traditional OSD items such as GPS position, voltage current etc...
 * Made the OSD a little more elastic.
