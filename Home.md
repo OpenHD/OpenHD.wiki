@@ -3,31 +3,35 @@
 ## Welcome to the wiki!  
 **Please read through this page and other sub-pages before you start asking questions on the forum.**
 
+
 **For support and further reading:** 
 * Active RCgroups thread [here](https://www.rcgroups.com/forums/showthread.php?3154184-Open-HD-%28BETA-TESTING%29FPV-Discussion)
 * Public [telegram](https://telegram.org) group @OpenHD_May_2019 for lots of immediate interaction
 * Please document problems [here](https://github.com/HD-Fpv/Open.HD/issues)
 
 
-### Download -Image file (June 7th Master Build) 
+### Latest OpenHD Image 
 6/7 NOTES: 
 * Various bug-fixes and also trying to synchronize the correct versions of openhd-App and QGC. 
 * Corrected and improved some of the explanations on the master config text file.
 * Added Read-only file configurations for realtek or atheros setups with & without RC. 
 * Also includes transmit power setting for both the Atheros and Realtek cards. 
-* https://drive.google.com/file/d/1Fd4x8MMphjaqACwMbamexOlRlX7HPEjl/view?usp=drivesdk
+* [OpenHD image download](https://drive.google.com/file/d/1Fd4x8MMphjaqACwMbamexOlRlX7HPEjl/view?usp=drivesdk)
 
 
-### Download/Install Open.HD Android APK and install on Android phone/tablet. (We are looking to have this be the basis of integrating all the settings currently on the openhd app).  Integrating all of those settings is a work in progress... 
-6/7NOTES: 
-* No change to the openhd app
-* https://drive.google.com/file/d/1_x-5rJb4HEM1ks0UDoWxloJKwE8zt6Jh/view?usp=drivesdk
-
-### ***NEW QGROUNDCONTROL APP WITH OPEN.HD HUD/OVERLAY DATA (This has not been tested very much) ***
+### Android Settings App 
 6/7 NOTES: 
+* We are looking to have this be the basis of integrating all the settings currently on the openhd app.  Integrating all of those settings is a work in progress... 
+* No change to the openhd app
+* [APK download](https://drive.google.com/file/d/1_x-5rJb4HEM1ks0UDoWxloJKwE8zt6Jh/view?usp=drivesdk)
+
+
+### Android Custom QGroundControl App  
+6/7 NOTES: 
+* WITH OPEN.HD HUD/OVERLAY DATA (This has not been tested very much)
 * Added additional items to the OSD overlay including traditional OSD items such as GPS position, voltage current etc...
 * Made the OSD a little more elastic.
-* 
+
 
 ![Modified QGC APP with Open.HD Up/Down RSSI and system data overlay](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Screenshots/Screenshot_20190415-224121.jpg)
 
@@ -35,18 +39,17 @@
 
 (Modified QGC APP with Open.HD Up/Down RSSI and system data overlay)
 
-### NEW OPEN.HD RC OVER ANDROID HOTSPOT (Un-tethered USB RC App)
+### Android OpenHD RC App
+* NEW OPEN.HD RC OVER ANDROID HOTSPOT (Un-tethered USB RC App)
 This is a really nice feature for those of you who want to have a large ground station with high-gain antennas while having portability with your joystick RC.
-
 *Thank You User1321 for putting this program together!
 
 *Youtube Demo
 https://youtu.be/HPiHXKv284I
 
-* Download APK file to android
-https://drive.google.com/file/d/1-A_7QH0aTZJu88HlyvOgJslyUW3BBLW-/view?usp=drivesdk
+* [App download](https://drive.google.com/file/d/1-A_7QH0aTZJu88HlyvOgJslyUW3BBLW-/view?usp=drivesdk)
 
-### Quick Start
+### Quick Start For the OpenHD Image
 - _**IMPORTANT: Read and follow the [wiring instructions](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Proper-Wiring)**_
 
 * Download the sdcard image and leave it in zip format (do not unzip) 
