@@ -11,7 +11,7 @@
 
 
 ### Latest OpenHD Image 
-This is the required image to run on your raspberry pi
+This is the required image to run on your raspberry pi. 
 6/7 NOTES: 
 * Various bug-fixes and also trying to synchronize the correct versions of openhd-App and QGC. 
 * Corrected and improved some of the explanations on the master config text file.
@@ -21,7 +21,7 @@ This is the required image to run on your raspberry pi
 
 
 ### Android Settings App
-This is a recommended app that allows easy settings changes
+This is a recommended app that allows easy settings changes. 
 6/7 NOTES: 
 * We are looking to have this be the basis of integrating all the settings currently on the openhd app.  Integrating all of those settings is a work in progress... 
 * No change to the openhd app
@@ -29,7 +29,7 @@ This is a recommended app that allows easy settings changes
 
 
 ### Android Custom QGroundControl App 
-This is an experimental app for use with ardupilot setups 
+This is an experimental app for use with ardupilot setups.  
 6/7 NOTES: 
 * WITH OPEN.HD HUD/OVERLAY DATA (This has not been tested very much)
 * Added additional items to the OSD overlay including traditional OSD items such as GPS position, voltage current etc...
