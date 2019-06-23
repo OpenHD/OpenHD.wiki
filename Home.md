@@ -47,7 +47,7 @@ This is a really nice feature for those of you who want to have a large ground s
 *Youtube Demo
 https://youtu.be/HPiHXKv284I
 
-* [App download](https://drive.google.com/file/d/1-A_7QH0aTZJu88HlyvOgJslyUW3BBLW-/view?usp=drivesdk)
+* [APK download](https://drive.google.com/file/d/1-A_7QH0aTZJu88HlyvOgJslyUW3BBLW-/view?usp=drivesdk)
 
 ### Quick Start For the OpenHD Image
 - _**IMPORTANT: Read and follow the [wiring instructions](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Proper-Wiring)**_
