@@ -4,7 +4,6 @@
 _**General**_
   * [Features](https://github.com/HD-Fpv/Open.HD/wiki/General-~-Features)
   * [Release Notes](https://github.com/HD-Fpv/Open.HD/wiki/General-~-Release-notes)
-  * [Related Software](https://github.com/HD-Fpv/Open.HD/wiki/General-~-Related-software)
   * [FAQ](https://github.com/HD-Fpv/Open.HD/wiki/General-~-Faq)
 
 
@@ -72,7 +71,7 @@ _**Community-HUB**_
 
 
 _**Developer's Corner**_
-* [Room for Improvement](https://github.com/HD-Fpv/Open.HD/wiki/Development-~-Room-for-Improvement)
+* [Related Software](https://github.com/HD-Fpv/Open.HD/wiki/General-~-Related-software)
 * [Mounting Images](https://github.com/HD-Fpv/Open.HD/wiki/Development-~-Mounting-images)
 * [Reducing Images size](https://github.com/HD-Fpv/Open.HD/wiki/Development-~-Shrinking-Images)
 * WinSCP (copying files)
