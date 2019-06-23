@@ -44,8 +44,7 @@
 This is a really nice feature for those of you who want to have a large ground station with high-gain antennas while having portability with your joystick RC.
 *Thank You User1321 for putting this program together!
 
-*Youtube Demo
-https://youtu.be/HPiHXKv284I
+*[Youtube Demo](https://youtu.be/HPiHXKv284I)
 
 * [APK download](https://drive.google.com/file/d/1-A_7QH0aTZJu88HlyvOgJslyUW3BBLW-/view?usp=drivesdk)
 
