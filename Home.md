@@ -11,8 +11,7 @@
 
 
 ### Latest OpenHD Image 
-This is the required image to run on your raspberry pi. 
-6/7 NOTES: 
+This is the required image to run on your raspberry pi. 6/7 NOTES: 
 * Various bug-fixes and also trying to synchronize the correct versions of openhd-App and QGC. 
 * Corrected and improved some of the explanations on the master config text file.
 * Added Read-only file configurations for realtek or atheros setups with & without RC. 
