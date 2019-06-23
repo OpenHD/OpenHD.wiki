@@ -3,6 +3,11 @@
 ## Welcome to the wiki!  
 **Please read through this page and other sub-pages before you start asking questions on the forum.**
 
+**For support and further reading:** 
+* Active RCgroups thread [here](https://www.rcgroups.com/forums/showthread.php?3154184-Open-HD-%28BETA-TESTING%29FPV-Discussion)
+* Public [telegram](https://telegram.org) group @OpenHD_May_2019 for lots of immediate interaction
+* Please document problems [here](https://github.com/HD-Fpv/Open.HD/issues)
+
 
 ### Download -Image file (June 7th Master Build) 
 6/7 NOTES: 
