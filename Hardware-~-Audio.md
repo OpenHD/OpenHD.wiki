@@ -13,7 +13,7 @@ Currently 3 tested options
 
 ### Speaker for Groundpi
 
-### Settings
+For hardware you can use the 3.5 jack output or hdmi output. Just set the settings below.
 
 openhd-settings-1.txt file set audio out:
 
