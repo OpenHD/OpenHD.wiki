@@ -9,7 +9,7 @@ Currently 3 tested options
 * The small all in one mic (smallest but poor/very low volume)
 * Logitech c920 webcam (great audio input/output and if the webcam part of the video feed can be eventually matured it should be plug and play for video/audio)
 
-![microphones.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Hardware_Audio/microphones.jpg)
+![microphones.png](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Hardware_Audio/microphones.png)
 
 ### Speaker for Groundpi
 
