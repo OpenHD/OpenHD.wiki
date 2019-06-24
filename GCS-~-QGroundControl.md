@@ -17,6 +17,3 @@ Set udp port to 5600
 
 (Modified QGC APP with Open.HD Up/Down RSSI and system data overlay)
 
-
-## iOS
-...tbd
