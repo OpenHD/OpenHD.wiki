@@ -14,7 +14,7 @@ _**Hardware Setup**_
   * [Supported WiFi Adapters](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-WiFi-adapters)
   * [Supported Displays](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-Displays) 
   * [Antennas](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Antennas)
-  * BEC Audio Misc
+  * [Audio](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Audio)
   
 
 _**Software Setup**_
