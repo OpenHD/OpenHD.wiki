@@ -34,13 +34,6 @@ This is an experimental app for use with ardupilot setups. 6/7 NOTES:
 * Made the OSD a little more elastic.
 * [APK download](https://drive.google.com/open?id=1sHjUKq0GJLkRrzAMFJs83avuvvMcVyQd)
 
-
-![Modified QGC APP with Open.HD Up/Down RSSI and system data overlay](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Screenshots/Screenshot_20190415-224121.jpg)
-
-![Screenshot OSD overlay](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Screenshots/Screenshot_20190609-001044.jpg)
-
-(Modified QGC APP with Open.HD Up/Down RSSI and system data overlay)
-
 ### Android OpenHD RC App
 * NEW OPEN.HD RC OVER ANDROID HOTSPOT (Un-tethered USB RC App)
 This is a really nice feature for those of you who want to have a large ground station with high-gain antennas while having portability with your joystick RC. Thank You User1321 for putting this program together!
