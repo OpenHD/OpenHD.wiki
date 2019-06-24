@@ -1,4 +1,4 @@
-AUDIO Over Open.HD Features the ability to transmit audio and output over analog, HDMI or set to auto detect. 
+Audio over OpenHD features the ability to transmit audio and output over analog, HDMI or set to auto detect. 
 USE ONLY WITH PI2 or PI3 Air.
 
 ### Microphones for Airpi
