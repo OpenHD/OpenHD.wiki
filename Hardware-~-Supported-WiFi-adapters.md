@@ -19,7 +19,7 @@ Pay attention to the version number of the wifi adapter, manufacturers often use
 | AW-NU137                 |   2.4g  | 70mW   | AR9271 |    | X  | I-PEX antenna connection                 |?|
 
 ### **AWUS036NHA**
-This adapter is highly recommended as it is easy to find and works well. Ideal for lond range as it will provide around 280mW output power. Ranges of several kilometers have been reported (with directional antennas though).
+This adapter is highly recommended as it is easy to find and works well. Ideal for long range as it will provide around 280mW output power. Ranges of several kilometers have been reported (with directional antennas though).
 * [FCC info](https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=G%2Bnb%2FcnfLEByfpIAnz2OrQ%3D%3D&fcc_id=UQ23668)
 * [WikiDevi](https://wikidevi.com/wiki/ALFA_Network_AWUS036NHA)
 
