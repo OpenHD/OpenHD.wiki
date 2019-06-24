@@ -20,7 +20,11 @@ openhd-settings-1.txt file set audio out:
 Note: Make sure "isaudiotransferenabled= set to 1 (ON)
 
 #0 Auto, 1 Analog, 2 HDMI
+
 DefaultAudioOut=2
+
 IsAudioTransferEnabled=1
+
 MicBoost=75
+
 SpeakersLevel=75
