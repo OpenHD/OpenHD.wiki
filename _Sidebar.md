@@ -49,7 +49,7 @@ _**Ground Stations**_
 
 
 _**Expert Settings**_
-  * [MAVLink Ardupilot Streams](https://github.com/HD-Fpv/Open.HD/wiki/Expert-~-OSD-MAVLink-message-types)
+  * [MAVLink Ardupilot Streams](https://github.com/HD-Fpv/Open.HD/wiki/Expert-~-MAVLink-Ardupilot-SR1)
   * [Transmit power settings](https://github.com/HD-Fpv/Open.HD/wiki/Expert-~-Transmit-power-settings)
   * [Atheros 5mhz/10mhz/20mhz](https://github.com/HD-Fpv/Open.HD/wiki/Expert-~-Atheros-NarrowBand)
   * [SSH shell](https://github.com/HD-Fpv/Open.HD/wiki/Expert-~-SSH-shell)
