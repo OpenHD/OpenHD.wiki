@@ -57,5 +57,5 @@ This is a really nice feature for those of you who want to have a large ground s
 
 * See under [configuration options](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Basic-configuration-options) and the "Setup Sections" in the sidebar for more info
 
-### Hardware Setup Diagram
+
 ![OpenHDSetup.png](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/ProgramFlow/OpenHDSetup.png)
