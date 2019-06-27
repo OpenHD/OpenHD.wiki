@@ -74,7 +74,7 @@ _**Developer's Corner**_
 * [Related Software](https://github.com/HD-Fpv/Open.HD/wiki/General-~-Related-software)
 * [Mounting Images](https://github.com/HD-Fpv/Open.HD/wiki/Development-~-Mounting-images)
 * [Reducing Images size](https://github.com/HD-Fpv/Open.HD/wiki/Development-~-Shrinking-Images)
-* WinSCP (copying files)
+* [Diagrams](https://github.com/HD-Fpv/Open.HD/wiki/Development-~-Diagrams)
 
 
 ***
