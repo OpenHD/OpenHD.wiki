@@ -11,12 +11,10 @@
 
 
 ### Latest OpenHD Image 
-This is the required image to run on your raspberry pi. 6/7 NOTES: 
-* Various bug-fixes and also trying to synchronize the correct versions of openhd-App and QGC. 
-* Corrected and improved some of the explanations on the master config text file.
-* Added Read-only file configurations for realtek or atheros setups with & without RC. 
-* Also includes transmit power setting for both the Atheros and Realtek cards. 
-* [OpenHD image download](https://drive.google.com/file/d/1Fd4x8MMphjaqACwMbamexOlRlX7HPEjl/view?usp=drivesdk)
+This is the required image to run on your raspberry pi. 7/5/2019 
+* See Release Notes 
+* [OpenHD image download](https://drive.google.com/file/d/19j73pvlBmSMDVMZ8ynQu2ACqVgf2uydW/view?usp=sharing)
+
 
 
 ### Android Settings App
