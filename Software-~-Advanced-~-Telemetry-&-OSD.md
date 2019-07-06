@@ -46,9 +46,7 @@ Example of a Pi zero W H (H for already soldered hat) connected with a PixHawk 3
 
 # OSD RSSI and packet display
 
-![OSD](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Software_Advanced_Telemetry and OSD/OpenHD_OSD-Numbered.png)
-
-
+![OSD](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Software_Advanced_Telemetry%20and%20OSD/OpenHD_OSD-Numbered.png)
 
 | Number | Desciption|
 |:------:|:----------|
