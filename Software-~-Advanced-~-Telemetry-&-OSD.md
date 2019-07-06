@@ -46,13 +46,15 @@ Example of a Pi zero W H (H for already soldered hat) connected with a PixHawk 3
 
 # OSD RSSI and packet display
 
-![OSD](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Software_Advanced_Telemetry%20and%20OSD/WBC_OSD.png)
+![OSD](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Software_Advanced_Telemetry and OSD/OpenHD_OSD-Numbered.png)
+
+
 
 | Number | Desciption|
 |:------:|:----------|
 |1       | Best signal strength received from all cards (in the example above, card Rx3 has the best signal strength).|
-|2       | Bad blocks/visible glitches counter. With stock settings, one "block" consists of 8 data and 4 FEC packets, thus allowing for a maximum of 4 lost packets without the badblock counter increasing (and visible glitches appearing) |
-|3       | Lost packet counter |
+|2       | Bad blocks/visible glitches counter & Percentage indication- With stock settings, one "block" consists of 8 data and 4 FEC packets, thus allowing for a maximum of 4 lost packets without the badblock counter increasing (and visible glitches appearing) |
+|3       | Lost packet counter & Percentage indication |
 |4       | "FEC/packetloss display". Green (or low): no packetloss. Yellow (or medium): packetloss is occuring, but still being corrected by the FEC (i.e. not enough to lead to visible glitches yet). Red (or high): heavy packetloss with visible glitches |
 |5       | RSSI value from Mavlink telemetry data, i.e. non-WBC R/C RSSI |
 |6       | Video bitrate (the bitrate that raspivid has been set to). Number in parentheses is the maximum available bitrate that was measured |
@@ -64,18 +66,26 @@ Example of a Pi zero W H (H for already soldered hat) connected with a PixHawk 3
 |12      | signal strength for uplink |
 |13      | CPU load/temperature of AirPi |
 |14      | CPU load/temperature of GroundPi |
-|15      | GPS Heading in degrees |
+|15      | GPS Heading in degrees *Not Displayed |
 |16      | GPS Speed |
-|17      | GPS height (MSL) |
+|17      | GPS height (MSL) *Not Displayed|
 |18      | Climb/Fall rate in m/s |
 |19      | Airspeed |
-|20      | Barometric altitude |
+|20      | Flight Timer |
 |21      | Distance to Home/Starting point |
 |22      | GPS Latitude |
 |23      | GPS Longitude |
 |24      | Flight mode |
 |25      | Aircraft's Battery voltage |
-|26      | Aircraft's Battery consumption |
-|27      | Number of GPS satellites acquired |
-|28      | Signal strength and number of lost packets for each individual RX cards |
+|26      | Aircraft's Battery Live Amperage Reading |
+|27      | Number of GPS satellites acquired & "HDOP" 3D Fix Value |
+|28      | Signal strength and number of lost packets with percentage loss for each individual RX cards |
+|29      | Compass |
+|30      | Mah Total Amperage used |
+|31      | Battery Indicator |
+|32      | Speed Ladder |
+|33      | Home Arrow |
+|34      | Altitude Ladder |
+|35      | Artificial Horizon (with ladders enabled) |
+
 
