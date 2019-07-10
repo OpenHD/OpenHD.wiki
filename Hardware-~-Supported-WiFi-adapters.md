@@ -1,5 +1,7 @@
 Pay attention to the version number of the wifi adapter, manufacturers often use a completely different chipset with a different version number! We highly recommend at least 2 WiFi cards on the GroundPi. This will enable diversity and give you significant gains!
 
+[![](http://img.youtube.com/vi/WOcYTqoSQ68/0.jpg)](http://www.youtube.com/watch?v=WOcYTqoSQ68 "Adrian Chadd Atheros AR9271 Magic")
+
 | Name                     | Dual bands 2.4/5.8 | TX Power | Chip | Diver sity | RC |Notes| Available in 2019           |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | CSL 300Mbit              | X   | 30mW   | RT5572 | X  |    | low range on 5g due to stock antenna     |X|
