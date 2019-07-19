@@ -40,8 +40,9 @@ Be careful, RTH or autopilot is recommended!
 ### 1. Configure R/C general parameters in openhd-settings-1.txt
 
 On TX and RX Pi:
-- set `ENABLE_RC=Y`
+- set `RC=mavlink` Or other option
 - set `CTS_PROTECTION=Y`
+- set `EncryptionOrRange=Range`
 
 On TX Pi:
 - For the onboard Pi serial port leave default `RC_FC_SERIALPORT=/dev/serial0`, if using an external USB2Serial adapter, set `RC_SERIALPORT=/dev/ttyUSB0`
