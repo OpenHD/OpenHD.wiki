@@ -42,15 +42,19 @@ On Both PI with GroundPi as Atheros
 - `EncryptionOrRange=Range`
 - `CTS_PROTECTION=Y`
 - `RC=mavlink or other option`
+
 Optional:
+
 - `PrimaryCardMac=(MAC ADDRESS of strongest Atheros on GroundPi)`
 
 On Both PI with GroundPi as NON-Atheros
 
 - `EncryptionOrRange=Encryption`
 - `CTS_PROTECTION=N`
-- `RC=mavlink`
-Optional
+- `RC=mavlink or other option`
+
+Optional:
+
 - `PrimaryCardMac=(MAC ADDRESS strongest NON Atheros)`
 
 Note:
