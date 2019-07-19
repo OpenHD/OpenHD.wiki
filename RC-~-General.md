@@ -1,7 +1,7 @@
 ### NOTES
-* only atheros chipsets support RC via EZ-WBC. ([Supported WiFi Adapters](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-WiFi-adapters))
+* only atheros chipsets support RC ([Supported WiFi Adapters](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-WiFi-adapters))
 * recommended and tested baud rate for RC is 115200
-* CTS protection must be enabled in EZ-WBC settings 
+* CTS protection should be enabled  
 
 ## General Description of RC control via OpenHD 
 OpenHD is cabable of direct control of your model by transmitting your control data alongside the HD-video stream. This potentially means that only a single HF-Link between ground and aircraft is required for all your needs. Essentially there are two ways in which OpenHD facilitates RC control, rc via mavlink (ardupilot) or rc via a serial protocol (iNAV, Betaflight, Cleanflight). 
