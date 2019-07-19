@@ -1,7 +1,5 @@
 ### NOTES
-* only atheros chipsets support RC ([Supported WiFi Adapters](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-WiFi-adapters))
 * recommended and tested baud rate for RC is 115200
-* CTS protection should be enabled  
 
 ## General Description of RC control via OpenHD 
 OpenHD is cabable of direct control of your model by transmitting your control data alongside the HD-video stream. This potentially means that only a single HF-Link between ground and aircraft is required for all your needs. Essentially there are two ways in which OpenHD facilitates RC control, rc via mavlink (ardupilot) or rc via a serial protocol (iNAV, Betaflight, Cleanflight). 
@@ -39,28 +37,36 @@ Be careful, RTH or autopilot is recommended!
 
 ### 1. Configure R/C general parameters in openhd-settings-1.txt
 
-On TX and RX Pi:
-- set `RC=mavlink` Or other option
-- set `CTS_PROTECTION=Y`
-- set `EncryptionOrRange=Range`
+On Both PI with GroundPi as Atheros
 
-On TX Pi:
+- `EncryptionOrRange=Range`
+- `CTS_PROTECTION=Y`
+- `RC=mavlink or other option`
+Optional:
+- `PrimaryCardMac=(MAC ADDRESS of strongest Atheros on GroundPi)`
+
+On Both PI with GroundPi as NON-Atheros
+
+- `EncryptionOrRange=Encryption`
+- `CTS_PROTECTION=N`
+- `RC=mavlink`
+Optional
+- `PrimaryCardMac=(MAC ADDRESS strongest NON Atheros)`
+
+Note:
 - For the onboard Pi serial port leave default `RC_FC_SERIALPORT=/dev/serial0`, if using an external USB2Serial adapter, set `RC_SERIALPORT=/dev/ttyUSB0`
 - Set the `FC_RC_BAUDRATE=` parameter according to your flightcontrol. 19200 is the minimum required.
 
 
 ### 2. Configure joystick related settings in joyconfig.txt on RX Pi
-- Axis mapping to ROLL, PITCH, THROTTLE, etc. may need to be changed.
+- Axis mapping to ROLL, PITCH, THROTTLE, etc. USSUALLY NOT needed to be changed.
 
 - `#define AXIS0_INITIAL=`sets the initial values for the controls. This is necessary, as it is currently not possible to detect the stick positions until they have been moved. For yaw, roll, pitch you probably want 1500, for throttle 1000.
 
-### 3. Enable R/C RSSI in osdconfig.txt on RX Pi
-- uncomment the `#define RC_RSSI` line (Remove the “//” in front of the line)
-
-### 4. Wiring
+### 3. Wiring
 Connect the serial port RX pin of your flight control to the serial port TX pin on the Raspberry. The Pi uses 3.3V logic level on the serial ports, make sure your flight control also uses 3.3V, or it might not reliably detect the serial signal (See https://pinout.xyz/ for pinout).
 
-### 5. Testing
+### 4. Testing
 - Connect Joystick or Taranis in Joystick mode (Taranis needs to be powered before connecting)
 - Do a ground test for correct packet reception and signal:
     - increase distance to the aircraft until you are at the end of the video range. R/C control should now still work, you should _not_ see lots of Lost packets in the RSSI display in the upper right corner.
