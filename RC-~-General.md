@@ -84,8 +84,8 @@ Connect the serial port RX pin of your flight control to the serial port TX pin 
 SBUS indeed is a serial protocol. However it has an inverted signal and a non-standard baudrate of 100.000 baud. The RaspberryPi serial port can not be configured to this non-standard baudrate, nor can the signal be inverted. Therefore SBUS sadly is not possible as of now. There is a slight chance that this could be possible with a software-serial but again the above mentioned limitations apply: complex coding / higher CPU load.
 
 There is a prototype implementation of SBUS readily available but it is not 100% bug free. It needs work. If you are a skilled coder and want to have a try just open an issue on the repository. We are happy to share the code.
-
-## Notes for 16 channel RC via Mavlink and Arducopter:
+ 
+**Notes for 16 channel RC via Mavlink and Arducopter:**
 
 - Step 1:
 Wipe existing FW by loading a different vehicle type temporarily or whatever other means can achieve this.
