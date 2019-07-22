@@ -85,7 +85,7 @@ SBUS indeed is a serial protocol. However it has an inverted signal and a non-st
 
 There is a prototype implementation of SBUS readily available but it is not 100% bug free. It needs work. If you are a skilled coder and want to have a try just open an issue on the repository. We are happy to share the code.
 
-**Notes for 16 channel RC via Mavlink and Arducopter:
+## Notes for 16 channel RC via Mavlink and Arducopter:
 
 - Step 1:
 Wipe existing FW by loading a different vehicle type temporarily or whatever other means can achieve this.
