@@ -14,4 +14,4 @@ GroundPi: Raspberry Pi1 and Pi Zero are not supported in the ground role. Use at
 
 * **DO NOT USE Pi3A+ as GroundPi** the smaller amount of ram will cause a crash after some time
 
-* **Pi Zero requires a different camera adapter cable
+* **Pi Zero requires a different camera adapter cable**
