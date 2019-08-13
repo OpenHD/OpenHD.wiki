@@ -2,9 +2,9 @@
 2. WiFi hotspot\USB function was re-done and now it is possible to connect to RPi ground with more that one endpoint device to receive video and mavlink.
 3. BandSwitch (20\10\5MHz ath9k only) not blocking anymore switch in case if there no response from air side. It trying to switch BAND during ~4 seconds and if it failed it will try again. But, now it is possible to change band switch position.
 
--And many other internal stuff. ( not visible to end user.)
 ___________________________________________________
-To test single camera you will need to do:
+
+For single camera you will need to do:
 1. Tell to RPi that it must start like Air unit (only on one RPi):
 1. Create a file "air.txt" inside FAT32 partition (same folder where you may see openhd-settings-1.txt file)  OR connect GPIO7 to GROUND ( to avoid hardware damage in case of wrong GPIO connection it is recommended to create a file)
 
