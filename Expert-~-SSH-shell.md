@@ -18,6 +18,7 @@ Note: In case you want to login to the GroundPi, while the AirPi is running, sto
 
 
 ### 3. Remote login with the Pi as Ethernet DHCP client
+- In settings file set debug=Y
 - Connect the Pi to your router before powering it up
 - To determine the IP, either watch the HDMI screen, you will see a message showing the IP the Pi has aqcuired, or:
 - Look into your router's webinterface, you will see the Pi with hostname "openhd-rx" or "openhd-tx"
