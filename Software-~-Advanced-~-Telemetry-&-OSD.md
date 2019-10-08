@@ -53,7 +53,7 @@ Example of a Pi zero W H (H for already soldered hat) connected with a PixHawk 3
 |1       | Best signal strength received from all cards (in the example above, card Rx3 has the best signal strength).|
 |2       | Bad blocks/visible glitches counter & Percentage indication- With stock settings, one "block" consists of 8 data and 4 FEC packets, thus allowing for a maximum of 4 lost packets without the badblock counter increasing (and visible glitches appearing) |
 |3       | Lost packet counter & Percentage indication |
-|4       | "FEC/packetloss display". Green (or low): no packetloss. Yellow (or medium): packetloss is occuring, but still being corrected by the FEC (i.e. not enough to lead to visible glitches yet). Red (or high): heavy packetloss with visible glitches |
+|4       | "FEC/packetloss display". Lost packets per block. Green (or low): no packetloss. Yellow (or medium): packetloss is occuring, but still being corrected by the FEC (i.e. not enough to lead to visible glitches yet). Red (or high): heavy packetloss with visible glitches |
 |5       | RSSI value from Mavlink telemetry data, i.e. non-WBC R/C RSSI |
 |6       | Video bitrate (the bitrate that raspivid has been set to). Number in parentheses is the maximum available bitrate that was measured |
 |7       | Injection fail count. Increased whenever the TX card could not inject data because the channel was already occupied |
