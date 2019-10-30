@@ -16,7 +16,6 @@ SecondaryCamera=USB
 3. Start Air and ground RPi.
 By default inside openhd-settings-1.txt there is already configured pipeline for USB mode:
 USBCamera="gst-launch-1.0 videotestsrc ....
-4. In boot partition config.txt uncomment line dtparam=i2c_vc=on
 It will create test video stream and send it to ground.
 As for real hardware:
 - Known working IP camera based on IMX291  Hi3516C V300 (IP cameras all different even if they still IP cameras. Some of them send video key frames once per 30 seconds, other each second. So, not all will work)
