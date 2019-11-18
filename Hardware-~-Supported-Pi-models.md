@@ -1,17 +1,11 @@
-EZ-WiFiBroadcast as of now supports the follwing Pi models:
-* Raspberry Pi 3B, 3B+, 3A+
-* Raspberry Pi 2B
-* Raspberry Pi A+ 
-* Raspberry Pi 1B+  
-* Raspberry Pi Zero, Zero W
+# OpenHD supports the follwing Pi models:
 
+## GROUND PI
+* ### Raspberry Pi 3B+ (RECOMMENDED!!!)
+* #### Raspberry Pi 3B (Will work but does not have internal dual band hotspot which will reduce functionality).
+* #### Raspberry Pi 3A+ (Will work but possible RAM problems after a short while because it only has 500M RAM)
 
-### Notes 
-AirPi: The Pi A+, 1B+, and Zero CPUs are around 75% maxxed out with standard settings (6Mbit bitrate, 8/4/1024 FEC). Two AirPi WiFi dongles and bitrates above about 9Mbit/s (depending on FEC settings etc.) will not be possible.
-
-GroundPi: Raspberry Pi1 and Pi Zero are not supported in the ground role. Use at least a Pi2 or Pi3.- i.e:
-* **GroundPi needs to be at least a Pi2** 
-
-* **DO NOT USE Pi3A+ as GroundPi** the smaller amount of ram will cause a crash after some time
-
-* **Pi Zero requires a different camera adapter cable**
+## AIR PI
+* ### Raspberry Pi 3A+ (RECOMMENDED!!!)
+* #### Raspberry Pi Zero, will work fine but CPU is pretty much maxed out so will likely be excluded for any future enhancements.
+* #### Raspberry Pi 2B+, 3B and 3B+ are also supported.  
