@@ -74,8 +74,7 @@ _**Community-HUB**_
 
 _**Developer's Corner**_
 * [Related Software](https://github.com/HD-Fpv/Open.HD/wiki/General-~-Related-software)
-* [Mounting Images](https://github.com/HD-Fpv/Open.HD/wiki/Development-~-Mounting-images)
-* [Reducing Images size](https://github.com/HD-Fpv/Open.HD/wiki/Development-~-Shrinking-Images)
+* [Dev Tips](https://github.com/HD-Fpv/Open.HD/wiki/Development-~-Developer-Tips)
 * [Diagrams](https://github.com/HD-Fpv/Open.HD/wiki/Development-~-Diagrams)
 
 
