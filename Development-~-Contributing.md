@@ -25,7 +25,7 @@ This document will give instructions for the command line, because they can be u
 
 ## Contributing a fix or feature
 
-This is not intended to be a full guide to using Git (it does not cover pulling changes from Github or the upstream HD-Fpv repository, merging, rebasing, or other advanced concepts), but it will walk through the steps needed to contribute a change or bugfix using the "feature branch" style workflow.
+This is not intended to be a full guide to using Git (it does not cover pulling changes from the upstream HD-Fpv repository, [merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging), [rebasing](https://git-scm.com/book/en/v2/Git-Branching-Rebasing), or other advanced concepts), but it will walk through the steps needed to contribute a change or bugfix using the "feature branch" style workflow.
 
 You should fork the Open.HD repository on Github *first* before making any changes or cloning anything to your local machine, and then clone your fork rather than the main HD-Fpv/Open.HD repository. This ensures that the `origin` remote is pointing to your fork, which makes a lot of things easier if you're new to Git.
 
