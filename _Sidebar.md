@@ -5,6 +5,7 @@ _**General**_
   * [Features](https://github.com/HD-Fpv/Open.HD/wiki/General-~-Features)
   * [Release Notes](https://github.com/HD-Fpv/Open.HD/wiki/General-~-Release-notes)
   * [FAQ](https://github.com/HD-Fpv/Open.HD/wiki/General-~-Faq)
+  * [Contributing](https://github.com/HD-Fpv/Open.HD/wiki/Development-~-Contributing)
 
 
 _**Hardware Setup**_
