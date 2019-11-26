@@ -31,9 +31,19 @@ This is not intended to be a full guide to using Git (it does not cover pulling 
 
 You should fork the [HD-Fpv/Open.HD](https://github.com/HD-Fpv/Open.HD) repository on Github *first* before making any changes or cloning anything to your local machine, and then clone your fork rather than the main HD-Fpv/Open.HD repository. This ensures that the `origin` remote is pointing to your fork, which makes a lot of things easier if you're new to Git.
 
-Once you have your own fork on Github, you can clone it to your local machine, replacing "username" with your github username:
+Once you have your own fork on Github, you can clone it to your local machine, replacing "username" with your Github username:
 
     $ git clone https://github.com/username/Open.HD.git
+
+Note that when we clone a new repo from the Internet, Git will assign a new "remote" to the place it came from so that we can easily interact with it again.
+
+By convention, the first remote is called "origin", so if you see references to "origin" later in this document, keep this in mind: it's just shorthand for referring to that particular remote repository on the Internet.
+
+You can see the remotes registered in your local repository like this:
+
+    $ git remote -v
+    origin	https://github.com/username/Open.HD.git (fetch)
+    origin	https://github.com/username/Open.HD.git (push)
 
 #### Make a new branch 
 
@@ -111,6 +121,8 @@ The `-m` argument provides a commit message, and you should always use quotes ar
 
 Now we can *push* this change to our Github account:
 
+        $ git push origin fix_airspeed
+
         Enumerating objects: 9, done.
         Counting objects: 100% (9/9), done.
         Delta compression using up to 4 threads
@@ -120,9 +132,9 @@ Now we can *push* this change to our Github account:
         remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
         remote: 
         remote: Create a pull request for 'fix_airspeed' on GitHub by visiting:
-        remote:      https://github.com/infincia/Open.HD/pull/new/fix_airspeed
+        remote:      https://github.com/username/Open.HD/pull/new/fix_airspeed
         remote: 
-        To github.com:infincia/Open.HD.git
+        To github.com:username/Open.HD.git
          * [new branch]      fix_airspeed -> fix_airspeed
 
 Notice that our new branch has been created on Github as well, but in our own account.
