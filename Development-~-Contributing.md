@@ -21,7 +21,9 @@ It is highly recommended to read through a Git tutorial and to use a Git GUI cli
 
 A GUI is not strictly required, but makes a lot of things *much* easier, particularly if you need to see which commits are in a specific branch, or whether 2 branches have been merged yet. It also makes it much easier to create tags in a particular place in the repository history and "cherry-pick" specific commits into a separate branch, in order to create a pull request on Github.
 
-This document will give instructions for the command line, because they can be used anywhere.
+A Git GUI can also automate the process of "logging in" to your Github fork whenever you push changes to it, without it you either need to setup ssh keys (requires several steps, but not particularly complicated), or enter your Github password every time you push changes back to Github.
+
+This document will give instructions for the command line, because they can be used anywhere and the exact steps can be easily provided.
 
 ## Contributing a fix or feature
 
