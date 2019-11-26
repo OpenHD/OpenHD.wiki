@@ -89,7 +89,7 @@ Staging allows us to select which particular changes we want to commit right now
 
     $ git add wifibroadcast-osd/render.c
 
-Now `git status` should tell use that the file has been staged:
+Now `git status` should tell us that the file has been staged:
 
     $ git status
         On branch fix_airspeed
