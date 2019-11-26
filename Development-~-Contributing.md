@@ -99,11 +99,13 @@ Now `git status` should tell us that the file has been staged:
 
 #### Commit your changes
 
-Now we can commit those staged changes (the `-m` argument provides a commit message, and you should always use quotes around your message):
+Now we can commit those staged changes:
 
     $ git commit -m 'Fix airspeed in OSD'
         [fix_airspeed aa77948] Fix airspeed in OSD
          1 file changed, 13 insertions(+), 3 deletions(-)
+
+The `-m` argument provides a commit message, and you should always use quotes around your message.
 
 #### Push to Github and open a pull request
 
