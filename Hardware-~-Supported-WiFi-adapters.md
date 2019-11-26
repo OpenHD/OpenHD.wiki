@@ -2,23 +2,16 @@ Pay attention to the version number of the wifi adapter, manufacturers often use
 
 [![](http://img.youtube.com/vi/WOcYTqoSQ68/0.jpg)](http://www.youtube.com/watch?v=WOcYTqoSQ68 "Adrian Chadd Atheros AR9271 Magic")
 
-| Name                     | Dual bands 2.4/5.8 | TX Power | Chip | Diver sity | RC |Notes| Available in 2019           |
+| Name                     | 2.4 or 5.8 | TX Power | Chip | STBC/LDPC | RC |Notes|       |     
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| CSL 300Mbit              | X   | 30mW   | RT5572 | X  |    | low range on 5g due to stock antenna     |X|
-| ALFA AWUS036NHA          |2.4g | 280mW  | AR9271 |    | X  | 2.3g capable                           |X|
-| ALFA AWUS051NH v2        | X   | 330mW  | RT3572 |    |    | stock antenna 5db gain, pattern too flat ||
-| ALFA AWUS052NH v2        | X   | 330mW  | RT3572 | X  |    | stock antenna 5db gain, pattern too flat ||
-| ALFA AWUS1900            | X   |    ?    | RTL8814 | X  |    | 4 antennas                               |X|
-| ALFA AWUS036ACH          | X   |   ?     | RTL8812 | X  |    | 2 antennas                               |X|
-| ALFA AWUS036AC           | X   |    ?    | RTL8812 | X  |    | 2 antennas                               |X|
-| ASUS USB-AC56           | X   |    ?    | RTL8812 | X  |    | 1 antenna                                 |X|
-| Ubiquiti Wifistation     |  2.4g   | >800mW | AR9271 |    | X  | 2.3g capable                           |?|
-| Ubiquiti Wifistation EXT | 2.4g    | >800mW | AR9271 |    | X  | 2.3g capable                           |?|
-| TPLink TL-WN722N V1      |  2.4g   | 60mW   | AR9271 |    | X  | 2.3g capable                           |X|
-| TPLink TL-WDN3200        | X   |        | RT5572 | X  |    |                                          ||
-| Rosewill RNX-N600UBE     | X   |        | RT5572 | X  |    |                                          ||
-| AW-NU138                 |  2.4g   | 50mW   | AR9271 |    | X  | 2.3g capable, needs good cooling       |?|
-| AW-NU137                 |   2.4g  | 70mW   | AR9271 |    | X  | I-PEX antenna connection                 |?|
+| ALFA AWUS036ACH          |  5.8g ONLY! |   500mw     | RTL8812AU | X  |  X  | 2 antennas                               
+| ASUS USB-AC56            | 5.8G ONLY!  |   500mw    | RTL8812AU | X  |  X  | 2 antenna   
+| ALFA AWUS036NHA          |2.4g | 280mW  | AR9271 |    | X  | 2.3g capable                                                      
+| Ubiquiti Wifistation     |  2.4g   | >800mW | AR9271 |    | X  | 2.3g capable                           
+| Ubiquiti Wifistation EXT | 2.4g    | >800mW | AR9271 |    | X  | 2.3g capable                           
+| TPLink TL-WN722N V1      |  2.4g   | 60mW   | AR9271 |    | X  | 2.3g capable                           
+| AW-NU138                 |  2.4g   | 50mW   | AR9271 |    | X  | 2.3g capable, needs good cooling       
+| AW-NU137                 |   2.4g  | 70mW   | AR9271 |    | X  | I-PEX antenna connection                 
 
 ### **AWUS036NHA**
 This adapter is highly recommended as it is easy to find and works well. Ideal for long range as it will provide around 280mW output power. Ranges of several kilometers have been reported (with directional antennas though).
@@ -51,32 +44,14 @@ Very similar to the NU138. Reported power is 70mW. I-PEX antenna connector allow
 * [FCC info](https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=jytSwagyYGHU0hdXERQMgw%3D%3D&fcc_id=TLZ-NU137)
 * [WikiDevi](https://wikidevi.com/wiki/AzureWave_AW-NU137)
 
-### **CSL 300Mbit stick**
-This adapter provides around 30mw output power. Range on 5Ghz is not very high, around 200-300m. Stock antennas are not usable on 5Ghz, as they are simple 2.4Ghz 2.1dbi sleeved-dipole antennas.
-
-When used as an Rx dongle, bad blocks can occur when the received signal strength is higher than -20dbm. This can be worked-around by using more than one adapter and pointing antennas in different directions / polarizations.
-
-
-
-### **AWUS051NH V2**
-This adapter will provide around 330mw output power. Range on 5Ghz is around 800-1000m. Stock antenna is not recommended because they have 5dbi gain, which will give a too-flat radiation pattern.
-* [FCC info](https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=Zt%2FSNy554HdjzOSrRCsXWA%3D%3D&fcc_id=UQ205)
-* [WikiDevi](https://wikidevi.com/wiki/ALFA_Network_AWUS051NH_v2)
-
-
-### **AWUS052NH**
-This adapter will provide around 330mw output power. This is the same adapter as the 051NH, but with two TX chains. Stock antennas are not recommended because they have 5dbi gain, which will give a too-flat radiation pattern.
-* [FCC info](https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=%2Bu5qotWPb%2Bs2uhh6%2B1t9RA%3D%3D&fcc_id=2AB87572)
-* [WikiDevi](https://wikidevi.com/wiki/Awus052nh)
-
 ## Finding alternatives
 
-In general the WiFi dongles with the following chipsets work:
-* Atheros AR9271
-* Ralink RT2070, RT2770, RT2870, RT3070, RT3071, RT3072, RT3370, RT3572, RT5370, RT5372, RT3573, RT5572
-* MediaTek MT7601
+The following USB WiFi dongles with the following chipsets work and are actively supported:
+* Atheros AR9271     (2.3-2.6G ONLY!)
+* Realtek RTL8812AU (5.8G ONLY!)
 
-For cheap alternatives check out the usual computer stores and maybe consider Aliexpress. Be a little careful, some cards are of questionable quality. However, often, brandname wifi modules or USB sticks originally made for applications like Smart-TVs etc. are offered for a very good price.
+For cheap alternatives check out the usual computer stores and maybe consider Aliexpress. Be a little careful, some cards are of questionable quality. 
+Generally, High-Quality/Brand Name modules from ALFA WIRELESS with the AR9271 or RTL8812 chipsets perform best.
 
 
 A good way to find out more about wifi sticks and modules offered online is to look for product numbers, chipsets, or even better an FCC ID. With those, try to find high-res internal photos of the cards, to find out the chipset and the amps used.
