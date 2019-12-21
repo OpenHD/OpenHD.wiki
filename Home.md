@@ -10,30 +10,17 @@
 * Please document problems [here](https://github.com/HD-Fpv/Open.HD/issues)
 
 *******
-*******
-## NEW OpenHD V2.0 RC1.1 
-## Google Drive Link to Image
-https://drive.google.com/file/d/1a3oD4f7Itrj3qKHXDnSEwQNc_jYbxeAw/view?usp=drivesdk
 
-### Note - Added folder on SD Card with SmartSync and Profile switch wiring)
+### SD card images
 
-September 9th, 2019 Release Notes
-* Brand new logo and startup.
-* Fixed USB tethering.
-* UDP Splitter so FPV_VR, Qgroundcontrol or Mission Planner can simultaneously connect to the wireless hotspot.
-* Improved RTL8812AU RC/UPLINK.
-* Added STBC/LDPC For RTL8812AU.
-* Added Hotspot Timeout and set reduced hotspot power.
-* Added IP/USB camera features (More info to follow).
-* Simplified main settings text file.
-* Fixed IMX290 Camera Switcher.
-* Fixed IMX290 SmartSync not working.
-* Added hidden GPS (first 2 numbers. of Lat/Lon).
-* Fixed RTL8812AU RSSI Incorrect values.
-* Improved Bandwidth Switcher.
+SD card images are available on the [Releases tab](https://github.com/OpenHD/Open.HD/releases).
 
+**Note:** If you want a stable image, always look for the one with the green "Latest release" icon next to it, or simply bookmark [this link](https://github.com/OpenHD/Open.HD/releases/latest).
 
-*******
+When there are "beta" or releases candidate images available for testing, they will have an orange "pre-release" icon to them.
+
+"Nightly" images are built from from the current source code in the master branch, they may be unstable or introduce new features that have not been fully tested in the field. 
+
 *******
 
 ### Android Settings App
@@ -65,7 +52,7 @@ This is a really nice feature for those of you who want to have a large ground s
 ### Quick Start For the OpenHD Image
 - _**IMPORTANT: Read and follow the [wiring instructions](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Proper-Wiring)**_
 
-* Download the sdcard image and leave it in zip format (do not unzip) 
+* Download the SD card image and leave it in zip format (do not unzip) 
 
 * Write it onto two (minimum 2GB) SD cards. One for the AirPi and another for the GroundPi. See instructions on [this page](https://www.raspberrypi.org/documentation/installation/installing-images/) on how to write .img files on SD cards. Pi with the camera connected will act as AirPi, without camera will act as GroundPi. 
 
@@ -75,7 +62,7 @@ This is a really nice feature for those of you who want to have a large ground s
 ### Configuration
 * Do not change anything for first tests. The system will start the first time on a frequency in the 2.4GHz band
 
-* If everything runs as intended, put each SD Card in Windows computer or anything that has a text editor (Tablet, Smartphone),and edit openhd-settings-1.txt configuration options. Other options are available osdconfig.txt. **NOTE:** it is good practice to have all settings identical in both sd cards
+* If everything runs as intended, put each SD Card in Windows computer or anything that has a text editor (Tablet, Smartphone),and edit `openhd-settings-1.txt` configuration options. Other options are available `osdconfig.txt`. **NOTE:** it is good practice to have all settings identical in both sd cards
 
 * See under [configuration options](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Basic-configuration-options) and the "Setup Sections" in the sidebar for more info
 
