@@ -2,7 +2,6 @@
 If you have never worked with a Pi and or the OpenHD image, the code development and test workflow can be challenging.
 
 * Consider ssh into the pi via wifi or connect with an ethernet cable (details in the wiki)
-* The root partition is read-only by default. Type "sudo -s" then "rw" to make the root partition writable
 * When compiling directly on pi its recommended to give it an orderly shutdown. Just type "reboot"
 * If you look at wifibroadcast-scripts/main.sh you will see how major portions of the project are divided by tty consoles. If you want to view the output of a particular console you can change the default console ( number 13 since its blank) in openhd-settings-1.txt or you can swap between consoles by typing chvt #, for example "chvt 2" to view osd output
 * The airpi frame buffer defaults to output nothing. This can be very confusing when trying to view activity on the airpi by plugging in a monitor. In order to turn on the airpi frame buffer you must set "DEBUG=Y" in the openhd-settings-1.txt
