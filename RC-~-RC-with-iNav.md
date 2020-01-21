@@ -1,7 +1,12 @@
-## iNav RC via Serial Protocol and EZ-WBC
+# How to use iNav RC via Serial Protocol with OpenHD.
 
-### NOTES
-* only atheros chipsets support RC via OpenHD. ([Supported WiFi Adapters](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-WiFi-adapters))
+## SUPPORTED WIFI CARDS (same ones as Ardupilot/Pixhawk).
+
+   #### ALFA-AWUS036NHA ; TPLink-WN722N V1 or any card with Atheros AR9271/AR9271L chipset. 
+
+   #### ALFA-AWUS036ACH or ASUS-AC56 or any card with a Realtek RTL8812AU chipset
+
+([Supported WiFi Adapters](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-WiFi-adapters))
 * review your iNav board here before buying and connecting ([iNav boards](https://github.com/iNavFlight/inav/tree/master/docs))
 * only uninverted rc serial connections can be made
 * recommended and tested baud rate for RC is 115200
@@ -13,7 +18,14 @@
 
     `RC=sumd` Or `RC=ibus`
 
-    `CTS_PROTECTION=Y`
+  ### CTS_PROTECTION=Y or N
+
+    `CTS=Y` Prioritizes RC uplink with RTS Protection frames and results in 10-15% less video bitrate.
+
+    `CTS=N` Prioritizes Video downlink and uses data packets for RC... This might result in small RC glitches which are not usually a problem with GPS autopilots. 
+
+
+### BAUDRATE
 
     `FC_RC_BAUDRATE=115200`
 
@@ -27,7 +39,7 @@
 
 2. Turn on “Serial RX” on the Uart you have connected the wire from the AirPi tx pin. Now save settings
 
-3. Open the Configuration tab. Under Receiver Mode select “RX_SERIAL” and the protocol you choose earlier in EZ-WBC settings. Now save settings
+3. Open the Configuration tab. Under Receiver Mode select “RX_SERIAL” and the protocol you choose above. Now save settings
 
 ### Hardware
 
