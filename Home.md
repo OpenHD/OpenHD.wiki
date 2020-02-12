@@ -67,7 +67,6 @@ This is a really nice feature for those of you who want to have a large ground s
 * See under [configuration options](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Basic-configuration-options) and the "Setup Sections" in the sidebar for more info
 
 *******
-https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/ProgramFlow/OpenHD%20SmartSync%20and%20Profile%20Guide.png
 
 ![OpenHD%20SmartSync%20and%20Profile%20Guide.png](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/ProgramFlow/OpenHD%20SmartSync%20and%20Profile%20Guide.png)
 
