@@ -1,4 +1,4 @@
-# Interested in helping out?
+# Interested in Helping us?
 
 ## WAYS TO DONATE
   ### Patreon-Coming Soon.*
