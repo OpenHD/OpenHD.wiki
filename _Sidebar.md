@@ -70,6 +70,8 @@ _**Community-HUB**_
   * [3D Printed accessories](https://github.com/HD-Fpv/Open.HD/wiki/Community-~-3D-Printed-accessories)
   * [Builds](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-DIY-builds)
   * [Tips and tricks](https://github.com/HD-Fpv/Open.HD/wiki/Community-~-Tips-and-tricks)
+  * [Donate to OpenHD]
+(https://github.com/HD-Fpv/Open.HD/wiki/Community-~-Donate)
 
 
 _**Developer's Corner**_
