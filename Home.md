@@ -1,6 +1,6 @@
 ![OpenHD Logo](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Open.HD%20Logo%20Splashscreen/Plain_OpenHD_Logo.jpg)
 
-## Welcome to our wiki!  
+## Welcome to the wiki!  
 **Please read through this page and other sub-pages before you start asking questions on the forum.**
 
 
