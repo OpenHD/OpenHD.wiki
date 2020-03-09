@@ -7,6 +7,7 @@
 **For support and further reading:** 
 * Active RCgroups thread [here](https://www.rcgroups.com/forums/showthread.php?3154184-Open-HD-%28BETA-TESTING%29FPV-Discussion)
 * Public [telegram](https://t.me/OpenHD_HDFPV) group for lots of immediate interaction
+* Public [release announcement channel](https://t.me/OpenHDReleaseAnnouncements) on telegram (for those who don't want to follow the entire user group)
 * Please document problems [here](https://github.com/HD-Fpv/Open.HD/issues)
 * Donate to OpenHD [here](https://github.com/OpenHD/Open.HD/wiki/Community-~-Donate-to-Openhd)
 
