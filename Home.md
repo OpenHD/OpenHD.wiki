@@ -11,6 +11,9 @@
 * Please document problems [here](https://github.com/HD-Fpv/Open.HD/issues)
 * Donate to OpenHD [here](https://github.com/OpenHD/Open.HD/wiki/Community-~-Donate-to-Openhd)
 
+**Note:** If you have a problem with a specific version of Open.HD, please check the name of the image you used to burn your SD cards and provide it to us in Telegram so we can help narrow down the cause and find a solution. 
+
+If you don't have or remember the version of Open.HD you used for your SD cards, you can find out what it was by looking in the *root* partition of the image (either connect the SD card it to a Linux machine or connect to the pi via SSH). There will be a file called `/openhd_version.txt` containing the exact version of the image.
 
 *******
 
