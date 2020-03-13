@@ -33,8 +33,11 @@ This is still all experimental. I do not recommend trying this if you are new to
 * wherever you manage your ZeroTier network, confirm that your viewing device is connected ( you probably have to authorize the viewing device). Note the IP address of the viewing device as shown on ZeroTier network manager
 
 * in openhd-settings-1.txt under the LTE section:
+
 `LTE=Y`
+
 `ZT_NETWORK=your ZeroTier network ID`
+
 `ZT_IP=` to the ip address of the viewing device which is connected to the ZeroTier network. This is where the video is sent
 
 * install QOpen.HD app on your viewing device. On the QOpen.HD app "video" enable the LTE Video slider control
