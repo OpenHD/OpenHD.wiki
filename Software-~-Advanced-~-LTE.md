@@ -52,4 +52,4 @@ install happens at runtime, so first time takes extra long (like 1 extra minute,
 ![ZeroTier Network Example](https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Software_Advanced_LTE/wiki_lte_page_zerotier.png)
 
 * Troubleshooting: If you do not see your LTE stick connecting to ZeroTier its probably a problem with the install on the AirPi. You can delete ZeroTier tracker txt file created in boot partion of the Airpi image (this will force a reinstall attempt) and hook up a monitor to Airpi to see whats going on. The ZeroTier tracker file gets created upon every install attempt.
-If that fails you can look at an OpenHD image or in the github repo within wifibroadcas scripts and the file lte_functions.sh. Within lte_functions.sh are the install steps- try those manually on a pi with your lte stick and attempt a manual installation
+If that fails you can look at an OpenHD image or in the github repo within wifibroadcast scripts and the file lte_functions.sh. Within lte_functions.sh are the install steps- try those manually on a pi with your lte stick and attempt a manual installation
