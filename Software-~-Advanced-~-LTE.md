@@ -30,7 +30,7 @@ This is still all experimental. I do not recommend trying this if you are new to
 
 * setup your viewing device on the ZeroTier network. For phones you will need an app. Computers install a ZeroTier program for your platform.
 
-* wherever you manage your ZeroTier network, confirm that your viewing device is connected ( you probably have to authorize the viewing device). Note your the IP address of the viewing device as shown on ZeroTier 
+* wherever you manage your ZeroTier network, confirm that your viewing device is connected ( you probably have to authorize the viewing device). Note the IP address of the viewing device as shown on ZeroTier network manager
 
 * in openhd-settings-1.txt under the LTE section:
 `LTE=Y`
