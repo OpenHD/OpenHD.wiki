@@ -32,6 +32,7 @@ _**Software Setup**_
     * [Ethernet Hotspot](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Advanced-~-Ethernet-Hotspot)
     * [Ground Recording](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Advanced-~-Ground-Recording)
     * [USB/IP Cams](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Advanced-~-USB/IP-cams)
+    * [LTE](https://github.com/OpenHD/Open.HD/wiki/Software-~-Advanced-~-LTE)
 
 _**RC Control**_
   * [General](https://github.com/HD-Fpv/Open.HD/wiki/RC-~-General)
