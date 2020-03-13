@@ -47,7 +47,9 @@ install happens at runtime, so first time takes extra long (like 1 extra minute,
 
 * go to your ZeroTier network manager and you should see a new device trying to connect. You probably have to authorize the device with ZeroTier.
 
-* at this point video data should be getting sent by the Airpi -> LTE stick -> ZeroTier -> IP address of ZeroTier viewing device -> QOpenHD app
+* at this point video data should be getting sent by the Airpi -> LTE stick -> ZeroTier -> IP address of ZeroTier viewing device -> QOpenHD app. ZeroTier network manager will look like this. Note the Authorization check marks on left. Also note I have 3 devices however you can only send video to one IP at this time.
+
+![ZeroTier Network Example](https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Software_Advanced_LTE/wiki_lte_page_zerotier.png)
 
 * Troubleshooting: If you do not see your LTE stick connecting to ZeroTier its probably a problem with the install on the AirPi. You can delete ZeroTier tracker txt file created in boot partion of the Airpi image (this will force a reinstall attempt) and hook up a monitor to Airpi to see whats going on. The ZeroTier tracker file gets created upon every install attempt.
 If that fails you can look at an OpenHD image or in the github repo within wifibroadcas scripts and the file lte_functions.sh. Within lte_functions.sh are the install steps- try those manually on a pi with your lte stick and attempt a manual installation
