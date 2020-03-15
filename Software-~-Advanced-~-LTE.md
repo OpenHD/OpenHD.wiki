@@ -43,7 +43,7 @@ This is still all experimental and lacks polish. I do not recommend trying this 
 * install QOpen.HD app on your viewing device. On the QOpen.HD app "video" enable the LTE Video slider control
 
 * plug your LTE stick, Open.HD compatible WiFi dongle, and camera, into your AirPi and power up 
-install happens at runtime, so first time takes extra long (like 1 extra minute, its hacky right now) 
+install happens at runtime, so first time takes extra long (like 1 extra minute, its hacky right now). I highly recommend attaching a monitor to your AirPI and follow the install 
 
 * go to your ZeroTier network manager and you should see a new device trying to connect. You probably have to authorize the device with ZeroTier.
 
