@@ -22,7 +22,7 @@ A good example LTE stick is a Huawei e3372h
 
 ## Setup LTE
 
-This is still all experimental. I do not recommend trying this if you are new to Open.HD
+This is still all experimental and lacks polish. I do not recommend trying this if you are new to Open.HD
 
 * signup for a [ZeroTier](http://zerotier.com) account and establish a network (its free)
 
@@ -53,3 +53,5 @@ install happens at runtime, so first time takes extra long (like 1 extra minute,
 
 * Troubleshooting: If you do not see your LTE stick connecting to ZeroTier its probably a problem with the install on the AirPi. You can delete ZeroTier tracker txt file created in boot partion of the Airpi image (this will force a reinstall attempt) and hook up a monitor to Airpi to see whats going on. The ZeroTier tracker file gets created upon every install attempt.
 If that fails you can look at an OpenHD image or in the github repo within wifibroadcast scripts and the file lte_functions.sh. Within lte_functions.sh are the install steps- try those manually on a pi with your lte stick and attempt a manual installation
+
+* Some of these 3g/4g cards pull alot of amps. YOU MUST SUPPLY SUFFICIENT POWER TO AIRPI AND NICS
