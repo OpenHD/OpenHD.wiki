@@ -29,12 +29,8 @@ When there are "beta" or releases candidate images available for testing, they w
 
 *******
 
-### Android Settings App
-This is a recommended app that allows easy settings changes. 
-6/7 NOTES: 
-* We are looking to have this be the basis of integrating all the settings currently on the openhd app.  Integrating all of those settings is a work in progress... 
-* No change to the openhd app
-* [APK download](https://drive.google.com/file/d/1_x-5rJb4HEM1ks0UDoWxloJKwE8zt6Jh/view?usp=drivesdk)
+### Android Settings App 
+## 3/16/2020 (USE QOpenHD)
 
 *******
 
