@@ -20,7 +20,6 @@ _**Hardware Setup**_
 
 _**Software Setup**_
   * [Settings](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Settings)
-  * [Open.HD Android App](https://github.com/HD-Fpv/Open.HD/wiki/Using-the-Open.HD-android-app)
   * [Open.HD SmartSync](https://github.com/HD-Fpv/Open.HD/wiki/Using-the-Open.HD-SmartSync-BootSystem)
 
   * Advanced Options
