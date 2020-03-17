@@ -21,6 +21,11 @@ We accomplished this with the open.HD android app for the most part but poses a 
 
 If settings were changed with openHD app, restart ground first... then start air...
 
+
+*******
+
+![OpenHD%20SmartSync%20and%20Profile%20Guide.png](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/ProgramFlow/OpenHD%20SmartSync%20and%20Profile%20Guide.png)
+
 Functions:
 
 SmartSync_StartupMode=
@@ -44,4 +49,3 @@ SmartSyncGround_Countdown=
 SmartSyncOFF_RC_Value=1700
 SmartSyncStayON_RC_Value=1300
 >PWM alues for rc channel above (adjust if needed)
-
