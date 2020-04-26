@@ -59,7 +59,9 @@ This is a really nice feature for those of you who want to have a large ground s
 
 * Download the SD card image and leave it in zip format (do not unzip) 
 
-* Write it onto two (minimum 2GB) SD cards. One for the AirPi and another for the GroundPi. See instructions on [this page](https://www.raspberrypi.org/documentation/installation/installing-images/) on how to write .img files on SD cards. Pi with the camera connected will act as AirPi, without camera will act as GroundPi. 
+* Write it onto two (minimum 4GB) SD cards. One for the AirPi and another for the GroundPi. See instructions on [this page](https://www.raspberrypi.org/documentation/installation/installing-images/) on how to write .img files on SD cards. Pi with the camera connected will act as AirPi, without camera will act as GroundPi. 
+
+**Note**: Use Etcher for writing SD cards, not the new Raspberry Pi image writer, it has some serious bugs at the moment.
 
 * Insert each SD card into each Raspberry Pi and boot them up.
 
