@@ -29,8 +29,11 @@ When there are "beta" or releases candidate images available for testing, they w
 
 *******
 
-### Android Settings App 
-## 3/16/2020 (USE QOpenHD)
+### QOpenHD
+
+Our new cross-platform FPV and settings app.
+
+[Downloads are available here](https://github.com/OpenHD/QOpenHD/releases) (expand the "assets" arrow if the downloads aren't visible).
 
 *******
 
