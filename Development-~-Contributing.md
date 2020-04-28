@@ -6,11 +6,11 @@ The Open.HD project uses git to manage the source code used to build Raspberry P
 
 There are several repositories for different parts of the Open.HD system.
 
-* [OpenHD/Open.HD](https://github.com/HD-Fpv/Open.HD), the main repository containing the custom code for sending/receiving video, telemetry, and RC control data
-* [OpenHD/Open.HD_Image_Builder](https://github.com/HD-Fpv/Open.HD_Image_Builder), the repository containing the scripts used to build air/ground images for the Raspberry Pi
-* [OpenHD/QOpenHD](https://github.com/infincia/QOpenHD), the new desktop/smartphone/ground station OSD and settings app
+* [OpenHD/Open.HD](https://github.com/OpenHD/Open.HD), the main repository containing the custom code for sending/receiving video, telemetry, and RC control data
+* [OpenHD/Open.HD_Image_Builder](https://github.com/OpenHD/Open.HD_Image_Builder), the repository containing the scripts used to build air/ground images for the Raspberry Pi
+* [OpenHD/QOpenHD](https://github.com/OpenHD/QOpenHD), the new desktop/smartphone/ground station OSD and settings app
 
-There is also a [Wiki](https://github.com/HD-Fpv/Open.HD/wiki) in the main Open.HD repository on Github.
+There is also a [Wiki](https://github.com/OpenHD/Open.HD/wiki) in the main Open.HD repository on Github.
 
 ## Git
 
@@ -26,9 +26,9 @@ This document will give instructions for the command line, because they can be u
 
 ## Contributing a fix or feature
 
-This is not intended to be a full guide to using Git (it does not cover pulling changes from the upstream HD-Fpv repository, [merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging), [rebasing](https://git-scm.com/book/en/v2/Git-Branching-Rebasing), or other advanced concepts), but it will walk through the steps needed to contribute a change or bugfix using the "feature branch" style workflow.
+This is not intended to be a full guide to using Git (it does not cover pulling changes from the upstream OpenHD repository, [merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging), [rebasing](https://git-scm.com/book/en/v2/Git-Branching-Rebasing), or other advanced concepts), but it will walk through the steps needed to contribute a change or bugfix using the "feature branch" style workflow.
 
-You should fork the [HD-Fpv/Open.HD](https://github.com/HD-Fpv/Open.HD) repository on Github *first* before making any changes or cloning anything to your local machine, and then clone your fork rather than the main HD-Fpv/Open.HD repository. This ensures that the `origin` remote is pointing to your fork, which makes a lot of things easier if you're new to Git.
+You should fork the [OpenHD/Open.HD](https://github.com/OpenHD/Open.HD) repository on Github *first* before making any changes or cloning anything to your local machine, and then clone your fork rather than the main OpenHD/Open.HD repository. This ensures that the `origin` remote is pointing to your fork, which makes a lot of things easier if you're new to Git.
 
 Once you have your own fork on Github, you can clone it to your local machine, replacing "username" with your Github username:
 
@@ -186,7 +186,7 @@ From the command line, you would need to do the following steps:
 
 Keep in mind that this command will *also* push any commits in your local `master` branch that are not already in the main repo on Github. 
 
-Once you have created a new tag, head over to the [Github Releases](https://github.com/HD-Fpv/Open.HD/releases) page and click "Draft a new release". You will be able to select your new tag at the top of the screen and enter any release notes or other information about the release in the box below it. You can refer to Issues that have been fixed/closed using the syntax `#1`, which automatically creates a link to issue 1. You can also just make a list and copy/paste any commit messages that outline changes/bugfixes.
+Once you have created a new tag, head over to the [Github Releases](https://github.com/OpenHD/Open.HD/releases) page and click "Draft a new release". You will be able to select your new tag at the top of the screen and enter any release notes or other information about the release in the box below it. You can refer to Issues that have been fixed/closed using the syntax `#1`, which automatically creates a link to issue 1. You can also just make a list and copy/paste any commit messages that outline changes/bugfixes.
 
 You can then click the "Attach binaries" area and select any files you would like to be part of the release, such as SD card images or Android apk files.
 
