@@ -6,10 +6,9 @@ The Open.HD project uses git to manage the source code used to build Raspberry P
 
 There are several repositories for different parts of the Open.HD system.
 
-* [HD-Fpv/Open.HD](https://github.com/HD-Fpv/Open.HD), the main repository containing the custom code for sending/receiving video, telemetry, and RC control data
-* [HD-Fpv/Open.HD_Image_Builder](https://github.com/HD-Fpv/Open.HD_Image_Builder), the repository containing the scripts used to build air/ground images for the Raspberry Pi
-* [HD-Fpv/Open.HD_AndroidApp](https://github.com/HD-Fpv/Open.HD_AndroidApp), the old Open.HD settings app for Android
-* [infincia/QOpenHD](https://github.com/infincia/QOpenHD), the new desktop/smartphone/ground station OSD and settings app
+* [OpenHD/Open.HD](https://github.com/HD-Fpv/Open.HD), the main repository containing the custom code for sending/receiving video, telemetry, and RC control data
+* [OpenHD/Open.HD_Image_Builder](https://github.com/HD-Fpv/Open.HD_Image_Builder), the repository containing the scripts used to build air/ground images for the Raspberry Pi
+* [OpenHD/QOpenHD](https://github.com/infincia/QOpenHD), the new desktop/smartphone/ground station OSD and settings app
 
 There is also a [Wiki](https://github.com/HD-Fpv/Open.HD/wiki) in the main Open.HD repository on Github.
 
