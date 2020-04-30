@@ -1,6 +1,6 @@
 Pay attention to the version number of the wifi adapter, manufacturers often use a completely different chipset with a different version number! We highly recommend at least 2 WiFi cards on the GroundPi. This will enable diversity and give you significant gains!
 
-Please use this [form](https://docs.google.com/forms/d/e/1FAIpQLSd_03vS1duD0oFZp42enOvZxElc2p3ghEwpEpJphieajb2lJQ/viewform)to submit any WiFi Dongles you may have tested. We will add them to the matrix below!
+Please use this [form](https://docs.google.com/forms/d/e/1FAIpQLSd_03vS1duD0oFZp42enOvZxElc2p3ghEwpEpJphieajb2lJQ/viewform) to submit any WiFi Dongles you may have tested. We will add them to the matrix below!
 
 [![](http://img.youtube.com/vi/WOcYTqoSQ68/0.jpg)](http://www.youtube.com/watch?v=WOcYTqoSQ68 "Adrian Chadd Atheros AR9271 Magic")
 
