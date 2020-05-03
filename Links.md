@@ -23,3 +23,5 @@ https://befinitiv.wordpress.com/2015/12/31/wifibroadcast-rpi-fpv-image-v0-4/
 
 * Porting of original Befinitiv's Wifibroadcast to Android:
 https://befinitiv.wordpress.com/2015/04/18/porting-wifibroadcast-to-android/
+
+* [![](http://img.youtube.com/vi/WOcYTqoSQ68/0.jpg)](http://www.youtube.com/watch?v=WOcYTqoSQ68 "Adrian Chadd Atheros AR9271 Magic")
