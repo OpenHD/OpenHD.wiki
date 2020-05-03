@@ -28,4 +28,4 @@ https://befinitiv.wordpress.com/2015/04/18/porting-wifibroadcast-to-android/
 https://befinitiv.wordpress.com/2019/12/30/36c3-wifibroadcast-talk/
 
 * Adrian Chadd Atheros AR9271 Magic: 
-http://img.youtube.com/vi/WOcYTqoSQ68/0.jpg)](http://www.youtube.com/watch?v=WOcYTqoSQ68 
+http://www.youtube.com/watch?v=WOcYTqoSQ68 
