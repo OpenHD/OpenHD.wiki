@@ -11,20 +11,15 @@ Currently 3 tested options
 
 ![microphones.png](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Hardware_Audio/microphones.png)
 
-### Speaker for Groundpi
+### Speaker for GroundPi
 
-For hardware you can use the 3.5 jack output or hdmi output. Just set the settings below.
+For hardware you can use the 3.5 jack, or HDMI output on the ground station.
 
-openhd-settings-1.txt file set audio out:
-
-Note: Make sure "isaudiotransferenabled= set to 1 (ON)
-
-#0 Auto, 1 Analog, 2 HDMI
-
-DefaultAudioOut=2
-
-IsAudioTransferEnabled=1
-
-MicBoost=75
-
-SpeakersLevel=75
+`openhd-settings-1.txt` file:
+    
+    IsAudioTransferEnabled=1
+    #0 Auto, 1 Analog, 2 HDMI
+    DefaultAudioOut=2
+    IsAudioTransferEnabled=1
+    MicBoost=75
+    SpeakersLevel=75
