@@ -2,8 +2,6 @@ Pay attention to the version number of the wifi adapter, manufacturers often use
 
 Please use this [form](https://docs.google.com/forms/d/e/1FAIpQLSd_03vS1duD0oFZp42enOvZxElc2p3ghEwpEpJphieajb2lJQ/viewform) to submit any WiFi Dongles you may have tested. We will add them to the matrix below!
 
-[![](http://img.youtube.com/vi/WOcYTqoSQ68/0.jpg)](http://www.youtube.com/watch?v=WOcYTqoSQ68 "Adrian Chadd Atheros AR9271 Magic")
-
 | Name                     | 2.4 or 5.8 | TX Power | Chip | STBC/LDPC | RC |Notes|       |     
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ALFA AWUS036ACH          |  5.8g ONLY! |   500mw     | RTL8812AU | X  |  X  | 2 antennas                               
