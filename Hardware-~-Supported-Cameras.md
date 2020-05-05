@@ -11,8 +11,10 @@ We will add the results to the camera matrix.
 
 
 
-| Name                     | Connection | Sensor | Output | Resolution | FPS | Price | Notes | 
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|      
-| Pi Cam V1                |   CSI  | OV5647 | H264 | 1080p | 30 | $25 | 5Megapixels |
-| Pi Cam V2                |   CSI  | IMX219 | H264 | 1080p | 30 | $25 | 8Megapixels |
-| Pi Cam HQ                |   CSI  | IMX477 | H264 | 1080p | 30 | $50 | 12.3Megapixels |           
+| Name                     | Connection | Sensor | Resolution | FPS | Price | Notes | 
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|     
+| Pi Cam V1                |   CSI  | OV5647 | 1080p | 30 | $25 | 5Megapixels |
+| Pi Cam V2                |   CSI  | IMX219 | 1080p | 30 | $25 | 8Megapixels |
+| Pi Cam HQ                |   CSI  | IMX477 | 1080p | 30 | $50 | 12.3Megapixels |   
+| [Veye/Innomaker 290](https://www.inno-maker.com/product/mipi-cam-290)       
+|   CSI  | IMX290 | 1080p | 30 | $90 | Amazing in low light |        
