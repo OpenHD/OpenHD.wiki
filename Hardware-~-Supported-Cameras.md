@@ -1,4 +1,3 @@
-Supported Cameras are:
 
 * **Pi Zero requires a different camera adapter cable**
 
