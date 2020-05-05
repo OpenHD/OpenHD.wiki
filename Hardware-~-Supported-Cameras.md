@@ -1,6 +1,4 @@
 Supported Cameras are:
-* Raspberry Pi Camera Module V1 ("V1.3" on the PCB)
-* Raspberry Pi Camera Module V2 ("V2.1" on the PCB)
 
 * **Pi Zero requires a different camera adapter cable**
 
@@ -22,5 +20,5 @@ We will add the results to the camera matrix.
 | [Hi3518](http://www.hisilicon.com/en/Products)|   IP  | -- | 1080p | 30 | -- | h264/h265 |
 
 * HDMI connection implies the use of an HDMI adapter card and incurs additional latency
-* Resolutions are maximum. 
+* Resolutions are maximum, which might not be ideal for performance 
 * Higher FPS is possible in certain cases with some cams    
