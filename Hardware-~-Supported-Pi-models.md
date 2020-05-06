@@ -1,4 +1,3 @@
-# OpenHD supports the follwing Pi models:
 
 ### GROUND PI
 * #### Raspberry Pi 3B+ (RECOMMENDED!!!)
