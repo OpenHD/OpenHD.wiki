@@ -24,8 +24,6 @@ MAVLink defines certain message types one of which is "[RC_CHANNELS_OVERRIDE](ht
 
     `RC=mavlink`
 
-    `CTS_PROTECTION=Y`
-
 5.  Unplug your regular RC-Receiver from PixHawk and(!) cut power 
 6.  Connect your AirPi serial to Telem1 of your PixHawk (you may also use Telem2, following settings need to modified accordingly) 
     ![EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Software_Advanced_Bidirectional%20telemetry/EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg)
