@@ -18,6 +18,8 @@ We will add the results to the camera matrix.
 | [Logitech C920](https://www.logitech.com/en-gb/product/hd-pro-webcam-c920)|   USB  | -- | 1080p | 30 | $95 | Reportedly "low" latency for usb |
 | [Hi3518](http://www.hisilicon.com/en/Products)|   IP  | -- | 1080p | 30 | -- | h264/h265 |
 
-* HDMI connection implies the use of an HDMI adapter card and incurs additional latency
+
 * Resolutions are maximum, which might not be ideal for performance 
-* Higher FPS is possible in certain cases with some cams    
+* Higher FPS is possible in certain cases with some cams 
+* HDMI connection implies the use of an HDMI adapter card and incurs additional latency   
+* Many users report success with HDMI adapter cards and cameras with low latency hdmi out. GoPro and similar are popular and offer perhaps some of the best image quality at the expense of greater size, weight, cost and latency
