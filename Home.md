@@ -20,7 +20,7 @@ If you don't have or remember the version of Open.HD you used for your SD cards,
 
 SD card images are available on the [Releases tab](https://github.com/OpenHD/Open.HD/releases).
 
-**Note:** If you want a stable image, always look for the one with the green "Latest release" icon next to it, or simply bookmark [https://github.com/OpenHD/Open.HD/releases/latest](https://github.com/OpenHD/Open.HD/releases/latest). Note the "latest" in the URL, that will always point to the most recent release.
+**Note:** If you want a stable image, always look for the one with the green "Latest release" icon next to it, or simply bookmark [https://github.com/OpenHD/Open.HD/releases/latest](https://github.com/OpenHD/Open.HD/releases/latest). 
 
 When there are "beta" or releases candidate images available for testing, they will have an orange "pre-release" icon to them.
 
