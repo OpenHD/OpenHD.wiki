@@ -32,7 +32,7 @@ When there are "beta" or releases candidate images available for testing, they w
 
 Our new cross-platform FPV and settings app.
 
-[Downloads are available here](https://github.com/OpenHD/QOpenHD/releases) (expand the "assets" arrow if the downloads aren't visible).
+Downloads are available [here](https://github.com/OpenHD/QOpenHD/releases) (expand the "assets" arrow if the downloads aren't visible).
 
 * Already installed on your SD card image and runs on your groundpi by setting `ENABLE_QOPENHD=Y`
 * Android and Windows supported
