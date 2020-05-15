@@ -5,10 +5,10 @@
 
 
 **For support and further reading:** 
-* Active RCgroups thread [here](https://www.rcgroups.com/forums/showthread.php?3154184-Open-HD-%28BETA-TESTING%29FPV-Discussion)
+* Active RCgroups thread [RCgroups thread](https://www.rcgroups.com/forums/showthread.php?3154184-Open-HD-%28BETA-TESTING%29FPV-Discussion)
 * Public [telegram](https://t.me/OpenHD_HDFPV) group for lots of immediate interaction
-* Please document problems [here](https://github.com/HD-Fpv/Open.HD/issues)
-* Donate to OpenHD [here](https://github.com/OpenHD/Open.HD/wiki/Community-~-Donate-to-Openhd)
+* Please document problems on [github](https://github.com/HD-Fpv/Open.HD/issues)
+* Donate to OpenHD via [paypal](https://github.com/OpenHD/Open.HD/wiki/Community-~-Donate-to-Openhd)
 
 **Note:** If you have a problem with a specific version of Open.HD, please check the name of the image you used to burn your SD cards and provide it to us in Telegram so we can help narrow down the cause and find a solution. 
 
