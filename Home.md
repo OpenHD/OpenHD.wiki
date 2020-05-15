@@ -28,11 +28,16 @@ When there are "beta" or releases candidate images available for testing, they w
 
 *******
 
-### QOpenHD
+### [QOpenHD](https://github.com/OpenHD/QOpenHD)
 
 Our new cross-platform FPV and settings app.
 
 [Downloads are available here](https://github.com/OpenHD/QOpenHD/releases) (expand the "assets" arrow if the downloads aren't visible).
+
+* Already installed on your SD card image and runs on your groundpi by setting `ENABLE_QOPENHD=Y`
+* Android and Windows supported
+* IOS is supported as well but most be distributed differently- ask in telegram
+* LInux can be built in QT. Distributions are coming
 
 *******
 
@@ -45,7 +50,7 @@ This is an experimental app for use with ardupilot setups. 6/7 NOTES:
 
 *******
 
-### Android OpenHD RC App
+### Android [OpenHD RC App](https://github.com/OpenHD/Open.HD_AndroidApp)
 * NEW OPEN.HD RC OVER ANDROID HOTSPOT (Un-tethered USB RC App)
 This is a really nice feature for those of you who want to have a large ground station with high-gain antennas while having portability with your joystick RC. Thank You User1321 for putting this program together!
 * [Youtube Demo](https://youtu.be/HPiHXKv284I)
