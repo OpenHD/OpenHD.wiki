@@ -2,16 +2,18 @@ Pay attention to the version number of the wifi adapter, manufacturers often use
 
 Please use this [form](https://docs.google.com/forms/d/e/1FAIpQLSd_03vS1duD0oFZp42enOvZxElc2p3ghEwpEpJphieajb2lJQ/viewform) to submit any WiFi Dongles you may have tested. We will add them to the matrix below!
 
-| Name                     | 2.4 or 5.8 | TX Power | Chip | STBC/LDPC | RC |Notes|       |     
+| Name                     | Band | TX Power | Chip | STBC/LDPC | RC | Need Heatsink | Antennas|    
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ALFA AWUS036ACH          |  5.8g ONLY! |   500mw     | RTL8812AU | X  |  X  | 2 antennas                               
-| ASUS USB-AC56            | 5.8G ONLY!  |   500mw    | RTL8812AU | X  |  X  | 2 antenna   
-| ALFA AWUS036NHA          |2.4g | 280mW  | AR9271 |    | X  | 2.3g capable                                                      
-| Ubiquiti Wifistation     |  2.4g   | >800mW | AR9271 |    | X  | 2.3g capable                           
-| Ubiquiti Wifistation EXT | 2.4g    | >800mW | AR9271 |    | X  | 2.3g capable                           
-| TPLink TL-WN722N V1      |  2.4g   | 60mW   | AR9271 |    | X  | 2.3g capable                           
-| AW-NU138                 |  2.4g   | 50mW   | AR9271 |    | X  | 2.3g capable, needs good cooling       
-| AW-NU137                 |   2.4g  | 70mW   | AR9271 |    | X  | I-PEX antenna connection                 
+| ALFA AWUS036ACH          | 5.8     | 500mw    | RTL8812AU | X  |  X  |   | 2x RP-SMA   |                             
+| ASUS USB-AC56            | 5.8     | 500mw    | RTL8812AU | X  |  X  |   | 2x RP-SMA   |
+| ALFA AWUS036NHA          | 2.3-2.4 | 280mW    | AR9271    |    |  X  |   | 1x RP-SMA   |                                       
+| Ubiquiti Wifistation     | 2.3-2.4 | 800mW+   | AR9271    |    |  X  |   | 1x RP-SMA   |                         
+| Ubiquiti Wifistation EXT | 2.3-2.4 | 800mW+   | AR9271    |    |  X  |   | 1x RP-SMA   |                         
+| TPLink TL-WN722N V1      | 2.3-2.4 | 60mW     | AR9271    |    |  X  |   | 1x RP-SMA   |                         
+| AW-NU138                 | 2.3-2.4 | 50mW     | AR9271    |    |  X  | X | 1x Internal |       
+| AW-NU137                 | 2.3-2.4 | 70mW     | AR9271    |    |  X  |   | 1x u.fl     |    
+| "Taobao Card"            | 5.8     | 500mW    | RTL8812AU | X  |  X  | X | 2x u.fl     |         
+| re3332r0115              | 2.4     | 50mW     | mt7601u   | X  |     |   | 1x u.fl     |
 
 ### **AWUS036NHA**
 This adapter is highly recommended as it is easy to find and works well. Ideal for long range as it will provide around 280mW output power. Ranges of several kilometers have been reported (with directional antennas though).
@@ -43,6 +45,24 @@ This adapter is very small, output power about 50mW. The internal antenna can be
 Very similar to the NU138. Reported power is 70mW. I-PEX antenna connector allows for light weight build.
 * [FCC info](https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=jytSwagyYGHU0hdXERQMgw%3D%3D&fcc_id=TLZ-NU137)
 * [WikiDevi](https://wikidevi.com/wiki/AzureWave_AW-NU137)
+
+### Taobao Card
+
+[Store link](https://a.aliexpress.com/_rIjofM)
+
+This is a generic RTL8812au card sold on Taobao, which is where the name comes from. 
+
+It is a widely used card and known to work well, but it does tend to get hot. Reported power output is 500mW. This card *requires* soldered wiring or the USB connection may disconnect before or even during flight.
+
+It supports 2x u.fl antenna connectors.
+
+### re3332r0115
+
+These are spare parts for an RCA smart television, and contain a Mediatek mt7601u chipset along with a single u.fl connector. They are extremely small, barely larger than a few microSD cards lined up, and only weigh 2.7 grams.
+
+These are not high powered cards and should not require a heatsink, but do not produce anywhere near the power output of some of the other cards.
+
+They do not currently work with the Open.HD RC system but that should be resolved soon (it's a bug not a problem with the card).
 
 ## Finding alternatives
 
