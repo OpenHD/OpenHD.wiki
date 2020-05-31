@@ -58,6 +58,8 @@ It supports 2x u.fl antenna connectors.
 
 ### re3332r0115
 
+![re3332r0115.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Hardware_Supported%20WiFi%20adapters/re3332r0115.jpg)
+
 These are spare parts for an RCA smart television, and contain a Mediatek mt7601u chipset along with a single u.fl connector. They are extremely small, barely larger than a few microSD cards lined up, and only weigh 2.7 grams.
 
 These are not high powered cards and should not require a heatsink, but do not produce anywhere near the power output of some of the other cards.
