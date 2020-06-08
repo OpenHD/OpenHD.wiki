@@ -25,3 +25,21 @@ We will add the results to the camera matrix.
 * Higher FPS is possible in certain cases with some cams 
 * HDMI connection implies the use of an HDMI adapter card and incurs additional latency   
 * Many users report success with HDMI adapter cards and cameras with low latency hdmi out. GoPro and similar are popular and offer perhaps some of the best image quality at the expense of greater size, weight, cost and latency
+
+### Latency considerations
+
+When very low latency is required, every part of the system from glass-to-glass must be carefully chosen and tuned. In some cases a particular combination of SBC+camera sensor may be required.
+
+Generally, there must be an h264/h265 encoder inside the camera board itself, or there must be a CSI connection between the sensor and the SBC to ensure that frames are transferred and encoded as fast as possible.
+
+Some USB 3.0 cameras *might* be capable of ultra-low latency when paired with a suitable SBC with a zero-copy video processing pipeline, but in most cases USB cameras are only suitable when they have an internal h264 encoder.
+
+IP cameras are not specifically designed for low latency, and may of them have latency upwards of 500ms+, but there are specific cameras available for purchase that have reasonable latency closer to 100-200ms.
+
+### Logitech C920
+
+Note that in recent years Logitech has been removing the h264 encoder from all of their webcams, if you buy one new it may not actually have an h264 encoder inside and that would prevent it from being used properly in OpenHD.
+
+### C1 series from Kurokesu
+
+These are exceptionally well made USB h264 cameras built with high quality sensors and a Sonix chip to handle image processing and h264 encoding. Latency is reported to be 90-125ms minimum.
