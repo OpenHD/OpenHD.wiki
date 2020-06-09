@@ -1,13 +1,11 @@
-![OpenHD Logo](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Open.HD%20Logo%20Splashscreen/Plain_OpenHD_Logo.jpg)
+![OpenHD Logo](https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Open.HD%20Logo%20Splashscreen/Plain_OpenHD_Logo.jpg)
 
-## Welcome to the wiki!  
-**Please read through this page and other sub-pages before you start asking questions on the forum.**
-
+## Welcome to the OpenHD Wiki!
 
 **For support and further reading:** 
-* Active RCgroups thread [RCgroups thread](https://www.rcgroups.com/forums/showthread.php?3154184-Open-HD-%28BETA-TESTING%29FPV-Discussion)
+* [OpenHD Forum](https://discuss.openhdfpv.com/)
 * Public [telegram](https://t.me/OpenHD_HDFPV) group for lots of immediate interaction
-* Please document problems on [github](https://github.com/HD-Fpv/Open.HD/issues)
+* Please document problems on [github](https://github.com/OpenHD/Open.HD/issues)
 * Donate to OpenHD via [paypal](https://github.com/OpenHD/Open.HD/wiki/Community-~-Donate-to-Openhd)
 
 **Note:** If you have a problem with a specific version of Open.HD, please check the name of the image you used to burn your SD cards and provide it to us in Telegram so we can help narrow down the cause and find a solution. 
@@ -59,7 +57,7 @@ This is a really nice feature for those of you who want to have a large ground s
 *******
 
 ### Quick Start For the OpenHD Image
-- _**IMPORTANT: Read and follow the [wiring instructions](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Proper-Wiring)**_
+- _**IMPORTANT: Read and follow the [wiring instructions](https://github.com/OpenHD/Open.HD/wiki/Hardware-~-Proper-Wiring)**_
 
 * Download the SD card image and leave it in zip format (do not unzip) 
 
@@ -75,8 +73,8 @@ This is a really nice feature for those of you who want to have a large ground s
 
 * If everything runs as intended, put each SD Card in Windows computer or anything that has a text editor (Tablet, Smartphone),and edit `openhd-settings-1.txt` configuration options. Other options are available `osdconfig.txt`. **NOTE:** it is good practice to have all settings identical in both sd cards
 
-* See under [configuration options](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Basic-configuration-options) and the "Setup Sections" in the sidebar for more info
+* See under [configuration options](https://github.com/OpenHD/Open.HD/wiki/Software-~-Basic-configuration-options) and the "Setup Sections" in the sidebar for more info
 
 *******
 
-![OpenHDSetup.png](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/ProgramFlow/OpenHDSetup.png)
+![OpenHDSetup.png](https://github.com/OpenHD/Open.HD/blob/master/wiki-content/ProgramFlow/OpenHDSetup.png)
