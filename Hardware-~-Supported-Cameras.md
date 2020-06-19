@@ -34,7 +34,7 @@ Generally, there must be an h264/h265 encoder inside the camera board itself, or
 
 Some USB 3.0 cameras *might* be capable of ultra-low latency when paired with a suitable SBC with a zero-copy video processing pipeline, but in most cases USB cameras are only suitable when they have an internal h264 encoder.
 
-IP cameras are not specifically designed for low latency, and may of them have latency upwards of 500ms+, but there are specific cameras available for purchase that have reasonable latency closer to 100-200ms.
+IP cameras are not specifically designed for low latency, and many of them have latency upwards of 500ms+, but there are specific cameras available for purchase that have reasonable latency closer to 100-200ms.
 
 ### Logitech C920
 
