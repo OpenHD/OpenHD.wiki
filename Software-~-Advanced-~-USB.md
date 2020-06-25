@@ -1,9 +1,3 @@
-1. It is possible to start RPi without native camera or with single USB or IP camera.
-2. WiFi hotspot\USB function was re-done and now it is possible to connect to RPi ground with more that one endpoint device to receive video and mavlink.
-3. BandSwitch (20\10\5MHz ath9k only) not blocking anymore switch in case if there no response from air side. It trying to switch BAND during ~4 seconds and if it failed it will try again. But, now it is possible to change band switch position.
-
-___________________________________________________
-
 ### For a single USB camera
 
 Set your air pi to start as an air pi even though no pi camera is connected. Create a file called `air.txt` on the Fat32/OPENHD partition (same folder where `openhd-settings-1.txt` is located)
