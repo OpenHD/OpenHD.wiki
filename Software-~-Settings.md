@@ -154,7 +154,7 @@ Set this to "/dev/serial0" for Pi onboard serial port or  "/dev/ttyUSB0" for USB
 
 ### WIFI_HOTSPOT=
 Set "auto" (recommended) for automatic band and frequency selection. "auto" works with pi 3+ OR other pi with internal 2.4g hotspot IF video is 5.8g. Any other pi hotspot must manually be configured. 
-Set to "Y" to enable Wifi Hotspot in a manual mode. Default SSID is "OpenHD", password is "wifibroadcast". This will forward the received video and telemetry streams to an android device or computer connected to the RX Pi via WiFi. Please note, that you need atleast 120Mhz of space between the hotspot frequency and the video frequency used. "N" for no hotspot
+Set to "Y" to enable Wifi Hotspot in a manual mode. Default SSID is "OpenHD", password is "wifiopenhd". This will forward the received video and telemetry streams to an android device or computer connected to the RX Pi via WiFi. Please note, that you need atleast 120Mhz of space between the hotspot frequency and the video frequency used. "N" for no hotspot
 
 ### HOTSPOT_BAND= / HOTSPOT_CHANNEL=
 wifi hotspot depends on your groundpi capabilty. Set to "a" for 5.8ghz, "g" for 2.4ghz
