@@ -79,8 +79,6 @@ _**Developer's Corner**_
 
 
 ***
-[_**Other Projects / Images**_](https://github.com/OpenHD/Open.HD/wiki/Other-Projects-and-Images)
-
 [_**Links**_](https://github.com/OpenHD/Open.HD/wiki/Links)
 
 
