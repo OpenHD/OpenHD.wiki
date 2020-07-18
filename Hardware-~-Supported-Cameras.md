@@ -20,6 +20,7 @@ We will add the results to the camera matrix.
 | [C1 Micro](https://www.kurokesu.com/shop/cameras/CAMERA_C1_MICRO_M12)|   USB  | AR0330 | 1080p | 30 | €112 | h264, 12g weight |
 | [C1](https://www.kurokesu.com/shop/cameras/CAMUSB1)|   USB  | AR0330 | 1080p | 30 | €100 | h264 |
 | [C1 Pro](https://www.kurokesu.com/shop/cameras/CAMERA_C1_PRO)|   USB  | IMX290 | 1080p | 30 | €139 | h264 |
+| [e-con Hyperyon](https://www.e-consystems.com/usb-cameras/imx290-low-light-usb-camera.asp) | USB  | IMX290 | 1080p | 60 | $99 | h264 |
 
 * Resolutions are maximum, which might not be ideal for performance 
 * Higher FPS is possible in certain cases with some cams 
@@ -43,3 +44,11 @@ Note that in recent years Logitech has been removing the h264 encoder from all o
 ### C1 series from Kurokesu
 
 These are exceptionally well made USB h264 cameras built with high quality sensors and a Sonix chip to handle image processing and h264 encoding. Latency is reported to be 90-125ms minimum.
+
+### e-con Systems Hyperyon
+
+A USB h264 camera with an IMX290 sensor and an onboard ISP tuned for low light, also supports HDR/WDR. Should work with every board supported by Open.HD, including the Nanopi series.
+
+Comes with an M12 lens with 132° FOV. 
+
+There are 2 boards, one with the camera sensor 40 mm x 25 mm, and the other 25 mm x 65 mm board contains the encoder and USB connector, the total weight for everything is 37.5g.
