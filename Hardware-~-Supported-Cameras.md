@@ -60,4 +60,4 @@ An HDMI camera specifically designed for drones, has onboard recording to MicroS
 
 Be aware that some of these cameras have been shipped without HDMI output, however the link above is reported to be the correct HDMI model.
 
-**Note**: to use this camera for Open.HD you need an HDMI-CSI adapter board. Be aware that while the camera itself can do 4k resolution, the Raspberry Pi is not capable of encoding 4k video. However some other boards supported by Open.HD like the Jetson Nano can handle it.
+**Note**: to use this camera for Open.HD you need an [HDMI-CSI adapter board](https://github.com/OpenHD/Open.HD/wiki/AddOns-~-HDMI-in-Cards). Be aware that while the camera itself can do 4k resolution, the Raspberry Pi is not capable of encoding 4k video. However some other boards supported by Open.HD like the Jetson Nano can handle it.
