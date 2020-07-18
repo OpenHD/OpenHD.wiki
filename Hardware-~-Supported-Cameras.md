@@ -20,7 +20,7 @@ We will add the results to the camera matrix.
 | [C1 Micro](https://www.kurokesu.com/shop/cameras/CAMERA_C1_MICRO_M12)|   USB  | AR0330 | 1080p | 30 | €112 | h264, 12g weight |
 | [C1](https://www.kurokesu.com/shop/cameras/CAMUSB1)|   USB  | AR0330 | 1080p | 30 | €100 | h264 |
 | [C1 Pro](https://www.kurokesu.com/shop/cameras/CAMERA_C1_PRO)|   USB  | IMX290 | 1080p | 30 | €139 | h264 |
-| [e-con Hyperyon](https://www.e-consystems.com/usb-cameras/imx290-low-light-usb-camera.asp) | USB  | IMX290 | 1080p | 60 | $99 | h264 |
+| [e-con Hyperyon](https://www.e-consystems.com/usb-cameras/imx290-low-light-usb-camera.asp) | USB  | IMX290 | 1080p | 60 | $99 | h264, WDR/HDR |
 
 * Resolutions are maximum, which might not be ideal for performance 
 * Higher FPS is possible in certain cases with some cams 
