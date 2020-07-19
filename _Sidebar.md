@@ -14,7 +14,7 @@ _**Hardware Setup**_
   * [Cameras](https://github.com/OpenHD/Open.HD/wiki/Hardware-~-Supported-Cameras)
   * [WiFi Adapters](https://github.com/OpenHD/Open.HD/wiki/Hardware-~-Supported-WiFi-adapters)
   * [Displays](https://github.com/OpenHD/Open.HD/wiki/Hardware-~-Supported-Displays) 
-  * [Antennas](https://github.com/v/Open.HD/wiki/Hardware-~-Antennas)
+  * [Antennas](https://github.com/OpenHD/Open.HD/wiki/Hardware-~-Antennas)
   * [Audio](https://github.com/OpenHD/Open.HD/wiki/Hardware-~-Audio)
   
 
