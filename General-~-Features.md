@@ -3,7 +3,7 @@
 
 It should be noted that this project has three parts. The repository here, the image-builder, and the android app.
 
-- Supports Pi A+, Pi1B+, Pi2B, Pi3B, Pi3B+, Pi3A+, Pi Zero, Pi Zero W, Odroid-W, Pi V1 and V2 cam (NOTE: GroundPi needs to be atleast a Pi2)
+- Supports Pi A+, Pi1B+, Pi2B, Pi3B, Pi3B+, Pi3A+, Pi4, Pi Zero, Pi Zero W, Odroid-W, Pi V1 and V2 cam (NOTE: GroundPi needs to be atleast a Pi2)
 - Maximum possible resolutions (depending on cam used):
 1280x720p 60fps
 1296x972p 42fps
