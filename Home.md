@@ -80,7 +80,7 @@ This is a really nice feature for those of you who want to have a large ground s
 
 
 ### Configuration
-* Do not change anything for first tests. The system will start the first time on a frequency in the 2.4GHz band
+* Do not change anything for first tests. The system will start the first time on a frequency correct for the wifi cards you have plugged in
 
 * If everything runs as intended, put each SD Card in Windows computer or anything that has a text editor (Tablet, Smartphone),and edit `openhd-settings-1.txt` configuration options. Other options are available `osdconfig.txt`. **NOTE:** it is good practice to have all settings identical in both sd cards
 
