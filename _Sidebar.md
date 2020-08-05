@@ -3,7 +3,6 @@
 
 _**General**_
   * [Features](https://github.com/OpenHD/Open.HD/wiki/General-~-Features)
-  * [Release Notes](https://github.com/OpenHD/Open.HD/wiki/General-~-Release-notes)
   * [FAQ](https://github.com/OpenHD/Open.HD/wiki/General-~-Faq)
   * [Contributing](https://github.com/OpenHD/Open.HD/wiki/Development-~-Contributing)
 
