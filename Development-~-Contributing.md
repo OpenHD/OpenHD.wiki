@@ -1,3 +1,7 @@
+## Money
+
+Just click the sponsor button up above!
+
 ## Contributing to Open.HD
 
 The Open.HD project uses git to manage the source code used to build Raspberry Pi images, as well as companion apps for desktops and smartphones.
