@@ -64,7 +64,19 @@ This is a really nice feature for those of you who want to have a large ground s
 
 **Note**: Use Etcher for writing SD cards, not the new Raspberry Pi image writer, it has some serious bugs at the moment.
 
-* Insert each SD card into each Raspberry Pi and boot them up.
+* Insert each SD card into each Raspberry Pi.
+
+* Attach a camera to one Pi.
+
+* Plug at least one Wifi Stick into your GroundPi
+
+* Attach a screen to the GroundPi
+
+* Plug one Wifi Stick into your AirPi
+
+* Apply power to both Pi, per the wiki section on proper power 
+
+**Note**: The most common problem is not properly powering your pi or not soldering connections!
 
 
 ### Configuration
