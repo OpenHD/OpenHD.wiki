@@ -29,6 +29,8 @@ Remove `air.txt` file from Fat32/OPENHD partition, if it's there. The `air.txt` 
 Change the `openhd-settings-1.txt` file as follows:
 
     SecondaryCamera=USB
+    IsCamera1Enabled=1
+    IsCamera2Enabled=1
 
 Enable RC control:
 
