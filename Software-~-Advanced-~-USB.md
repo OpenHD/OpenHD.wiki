@@ -22,9 +22,9 @@ For connecting a real camera, you can either use a USB camera with an h264 encod
 
 __________
 
-To test the camera switching system (RPI native camera + virtual USB\IP)
+### Dual cameras and camera switching
 
-Remove "air.txt" file from Fat32/OPENHD partition, if it was created
+Remove `air.txt` file from Fat32/OPENHD partition, if it's there. The `air.txt` file tells the system there is only one USB or IP camera connected, which is not what you want here.
 
 Change the `openhd-settings-1.txt` file as follows:
 
