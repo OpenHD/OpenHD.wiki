@@ -12,15 +12,15 @@ This was done by Bortek, using the Auvidea B102 with a Gopro4 camera.
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/IBBYN1I1YOU/0.jpg)](https://www.youtube.com/watch?v=IBBYN1I1YOU)
 
-### Compatible cameras
+## Camera compatibility
 
 * GoPro4
 * SJcam M10
 
-## Incompatible cameras
+**These cameras do not work!:**
 
-* Samsung NX500 (1080p framerate too high)
-* Canon EOS M (1080i output is not supported by these adapters)
+* Samsung NX500 (1080p60, framerate too high)
+* Canon EOS M (1080i, interlaced output is not supported by these adapters)
 
 ### Settings
 
