@@ -33,33 +33,45 @@ They will be autodetected and do not require special settings, but you should st
 
 You may need to change the resolution/framerate on the camera itself so that it does not exceed the capabilities of the adapter board.
 
-## [DCDZ HDMI CSI-2 adapter](https://www.aliexpress.com/item/4000152180240.html)
+## DCDZ HDMI CSI-2 adapter
 
 ![dcdz-hdmi-csi.jpg](https://github.com/OpenHD/Open.HD/blob/master/wiki-content/AddOns_HDMI%20in%20Cards/dcdz-hdmi-csi.jpg)
+
+AliExpress link: [DCDZ HDMI CSI-2 adapter](https://www.aliexpress.com/item/4000152180240.html)
 
 Very widely used for OpenHD, but only available through AliExpress and Taobao, so those of you in the U.S. or Europe may have trouble getting them quickly. See the similar geekworm board below, those are available on Amazon.
 
 Has a connector for both the pi zero and full size pi models, none of the other cards do.
 
-## [Geekworm HDMI CSI2 adapter](https://www.amazon.com/Geekworm-Raspberry-Supports-1080p25fps-Compatible/dp/B0899L6ZXZ)
+## Geekworm HDMI CSI2 adapter
 
 ![geekworm-hdmi-csi.jpg](https://github.com/OpenHD/Open.HD/blob/master/wiki-content/AddOns_HDMI%20in%20Cards/geekworm-hdmi-csi.jpg)
 
 Available on Amazon in the U.S., and is similar to the DCDZ adapter above.
 
+Amazon store: [Geekworm HDMI CSI2 adapter](https://www.amazon.com/Geekworm-Raspberry-Supports-1080p25fps-Compatible/dp/B0899L6ZXZ)
+
+Geekworm store: [Geekworm HDMI CSI2 adapter](https://geekworm.com/products/raspberry-pi-hdmi-to-csi-2-adapter-board-with-15-pin-ffc-cable)
+
 Has a connector compatible with the full size pi models.
 
-## [Auvidea B102](https://auvidea.eu/product/70502/)
+## Auvidea B102
+
+More info: [Auvidea B102](https://auvidea.eu/product/70502/)
 
 Same basic capabilities as the others, but has a connector compatible with the Pi Zero only.
 
-## [Auvidea B101](https://auvidea.eu/b101-hdmi-to-csi-2-bridge-15-pin-fpc/)
+## Auvidea B101
+
+More info: [Auvidea B101](https://auvidea.eu/b101-hdmi-to-csi-2-bridge-15-pin-fpc/)
 
 Same basic capabilities as the others, has a connector compatible with the full size pi models.
 
 [Technical details](http://www.auvidea.eu/download/manual/B10x_technical_reference_1.3.pdf)
 
-## [Lintest Systems PiCapture HD1](https://lintestsystems.com/products/picapture-hd1)
+## Lintest Systems PiCapture HD1
+
+More info: [Lintest Systems PiCapture HD1](https://lintestsystems.com/products/picapture-hd1)
 
 This is a more complicated (and expensive) card, it supports HDMI just like the others (with the same limitations), but also supports analog component input, though it is unlikely that any camera worth putting on a drone will have component connections (they were common on HDTVs and DVD players at one point).
 
