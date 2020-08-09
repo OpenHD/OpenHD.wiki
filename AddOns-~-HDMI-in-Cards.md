@@ -12,6 +12,16 @@ This was done by Bortek, using the Auvidea B102 with a Gopro4 camera.
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/IBBYN1I1YOU/0.jpg)](https://www.youtube.com/watch?v=IBBYN1I1YOU)
 
+### Compatible cameras
+
+* GoPro4
+* SJcam M10
+
+## Incompatible cameras
+
+* Samsung NX500 (1080p framerate too high)
+* Canon EOS M (1080i output is not supported by these adapters)
+
 ### Settings
 
 They will be autodetected and do not require special settings, but you should still set the resolution and framerate to match your camera in `openhd-settings-1.txt` like this:
