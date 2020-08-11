@@ -56,17 +56,18 @@ This is a really nice feature for those of you who want to have a large ground s
 *******
 
 ### Quick Start For the OpenHD Image
+
 - _**IMPORTANT: Read and follow the [wiring instructions](https://github.com/OpenHD/Open.HD/wiki/Hardware-~-Proper-Wiring)**_
 
-* Download the SD card image and leave it in zip format (do not unzip) 
+* Download the OpenHD image file from the releases page, you want the `.gz` file not the `.zip` file.
 
-* Write it onto two (minimum 4GB) SD cards. One for the AirPi and another for the GroundPi. See instructions on [this page](https://www.raspberrypi.org/documentation/installation/installing-images/) on how to write .img files on SD cards. Pi with the camera connected will act as AirPi, without camera will act as GroundPi. 
+* Write it onto two (minimum 4GB) SD cards. One for the AirPi and another for the GroundPi. 
 
 **Note**: Use Etcher for writing SD cards, not the new Raspberry Pi image writer, it has some serious bugs at the moment.
 
-* Insert each SD card into each Raspberry Pi.
+* Insert each SD card into each Raspberry Pi
 
-* Attach a camera to one Pi.
+* Attach a camera to one Pi
 
 * Plug at least one Wifi Stick into your GroundPi
 
@@ -76,13 +77,13 @@ This is a really nice feature for those of you who want to have a large ground s
 
 * Apply power to both Pi, per the wiki section on proper power 
 
-**Note**: The most common problem is not properly powering your pi or not soldering connections!
-
+**Note**: If you see a blank screen instead of video, double check your wiring, your wifi cards, and your power supply. You may need to solder power to your wifi cards to make them work reliably, or at all (it depends on the card, some require a lot of power).
 
 ### Configuration
-* Do not change anything for first tests. The system will start the first time on a frequency correct for the wifi cards you have plugged in
 
-* If everything runs as intended, put each SD Card in Windows computer or anything that has a text editor (Tablet, Smartphone),and edit `openhd-settings-1.txt` configuration options. Other options are available `osdconfig.txt`. **NOTE:** it is good practice to have all settings identical in both sd cards
+* Do not change any settings until you know the hardware is setup correctly, you do not need to change the frequency it will automatically pick the right default for the kind of wifi cards you are using
+
+* If everything runs as intended, you can use QOpenHD to change the settings (you can run it on Android/iOS/Windows/Mac/Linux, or directly on the ground station if you have a touchscreen or mouse to use). You can also edit the `openhd-settings-1.txt` file if you remove the SD cards from each raspberry pi and connect them to a desktop PC with an SD card reader.
 
 * See under [configuration options](https://github.com/OpenHD/Open.HD/wiki/Software-~-Basic-configuration-options) and the "Setup Sections" in the sidebar for more info
 
