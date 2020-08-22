@@ -1,70 +1,195 @@
-* **What is the minimum hardware I need to try this?** Two Raspberry Pi, two WiFi dongles, one Pi cam (Or CSI-HDMI Adapter, and 2 good quality (preferably Industrial micro SD Cards). Please read the rest of the wiki and do your homework when you make your purchases! Some Pi aren’t compatible, most WiFi dongles won’t work, and you need big enough micro sd cards.
+### What is the minimum hardware I need to try this?
 
-* **What is the lowest latency I can achieve?** 110ms “glass to glass”. Although most setups are in the 125ms range.
+Two Raspberry Pi, two WiFi adapters, one Pi cam (Or CSI-HDMI Adapter), and 2 good quality (preferably Industrial micro SD Cards). Please read the rest of the wiki and do your homework when you make your purchases! Only specific WiFi cards will work due to the unique requirements of the system.
 
-* **What kind of range can I expect?** Depends. Common setups easily achieve 1-3 km. Long range builds have achieved 50 km and more!
-The current record is 75Km on 5.8Ghz with a 30dbi gain panel antenna
+### What is the lowest latency I can achieve?
+
+On a Raspberry Pi, 110ms “glass to glass”. Although most setups are in the 125ms range.
+
+On other boards it can be significantly lower, as low as 40-60ms has been demonstrated with the Jetson Nano and a carefully selected camera.
+
+### What kind of range can I expect?
+
+It depends, 1-3KM is easy to achieve even with low power WiFi cards and the antennas that come with them.
+
+Carefully chosen WiFi cards, antennas, and optionally an antenna tracker should put 20KM+ within reach, and the current record is 75KM on 5.8Ghz frequency with a 30dbi gain panel antenna.
+
 [60Km Flight](https://youtu.be/bcYOgW3WmS4)
 
-* **How long does OpenHD take to regain a lost “connection”?** Instantaneous. 
-OpenHD behaves similarly to analog radio. If the signal is disrupted it will come back almost instantly once the interference is eliminated.
+How long does OpenHD take to regain a lost “connection”?
 
-* **When I lose connection will I see a “blue screen”?** OpenHD does not generate a solid blue screen when interference is encountered. If experiencing a loss of signal you will see progressive artifacts and pixilation, finally the image typically freezes. The telemetry and/or rc link is more robust and will often continue to operate well beyond the loss of the video stream. 
+It depends on the kind of camera you are using, if it is a Raspberry Pi camera and the settings are still left on the defaults, the system should recover from serious interference within 300ms at most, more likely the interference will only partially disrupt the video and you will see momentary noise that will clear up rapidly.
 
-* **What are my OpenHD frequency options so I don’t conflict with my rc transmitter?** 
-Best solution is use WBC for RC-control as well (All-In-One System, AIO). Besides ease of use it will give you maximum range due to lowest possible HF-interference (even if you consider using other frequencies like e.g. UHF). Otherwise OpenHD can run on 2.4ghz(most common) or 5.8ghz depending on your WiFi dongles. Atheros AR9271 Dongles are capable of 2.3ghz, however interference has been reported with 2.4ghz transmitters. You also need to adhere to your local regulations and laws. 2.3ghz is prohibited in most countries.
+### When I lose connection will I see a “blue screen”?
 
-* **What is a Raspberry Pi?**
+OpenHD does not generate a solid blue screen when interference is encountered. If experiencing a loss of signal you will see progressive artifacts and pixilation, finally the image typically freezes. The telemetry and/or RC link is more robust and will often continue to operate well beyond the loss of the video stream. 
+
+### Does OpenHD interfere with my RC transmitter?
+
+You can use 2 different bands, 5.8Ghz for OpenHD, and 2.4Ghz for RC. You can also send RC control through OpenHD itself, and avoid using 2 different transmitters. There are tradeoffs however, control latency may be slightly higher than a dedicated RC system, and there are currently some limitations on the channel count.
+
+### What is a Raspberry Pi?
+
 A computer on a single circuit board. In this case running a derivative of Linux. Don't worry you do not need to know anything about the software side, we have that covered!
 
-* **Do I need a WiFi dongle for video, another for telemetry, and another for rc control?** 
-No. At a minimum one WiFi dongle per pi is all that is needed. You can use more than one transmitter dongle however to achieve what is referred to as diversity.
+### Do I need a WiFi adapters for video, another for telemetry, and another for RC control?
 
-* **Can I run OpenHD on this other board (Orange Pi, Banana Pi, BeagleBoard)?**
-Short answer, No. Several limitations apply: WBC OS is raspian, the AirPi requires a raspivid compatible camera, the AirPi makes use of Broadcom gpu natively outputting h.264, code is optimized for the Pi. NOTE:There is some flexibility on the Ground side.
+No, just one for ground and one for air.
 
-* **Can I use this other WiFi dongle that’s not on the list?**
-Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable of monitor mode and packet injection. Only some chips are capable of this and then must have compatible drivers.
+You can optionally use 2x WiFi adapters on the ground side for "diversity", which improves signal reception.
 
-* **Why can’t I just use the pi onboard WiFi for WBC?** Currently the built-in WiFi does not have the driver support in order to achieve monitor mode and packet injection. The Nexmon project has had limited success but testing has revealed low data injection rates with the Pi.
+### Can I run OpenHD on this other board (Orange Pi, Banana Pi, BeagleBoard)?
 
-* **Why am I getting artifacts in my video?** There are many possibilities. You might be experiencing interference from other WiFi users- find a better frequency or “quieter” location, AirPi and GroundPi are too close together, RC transmitter interference, poor wiring, low amp/voltage power, bought a fake/wrong/faulty WiFi dongle, incorrectly changed a setting, overheating issues, signal blocked by obstacles. For the best experience use more than one WiFi dongle on GroundPi.
+In OpenHD 2.0, no. The system is designed around the Raspberry Pi as it is cheap, widely available, and the video encoder/decoder hardware works properly.
 
-* **Why do I get a low power warning?** Most likely your are using a unsuitable Power Supply that lacks either voltage or amperage or you have deficiencies in your wiring (too thin wire gauge). Please refer to the [Proper Wiring](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Proper-Wiring) and Power Supply (BECs) sections.
+In OpenHD 2.1, several other boards will be supported, however there will be some hardware limitations. Most other boards do not have anywhere near the level of stable software support that the Raspberry Pi benefits from. Most other boards also do not have a CSI camera connector, and even those that do may not have properly working video encoder hardware. On those boards, the only option will be IP/USB cameras that have an internal h264 video encoder.
+
+Note that webcams and other USB video devices that do not have an internal h264 video encoder are not usable with OpenHD, the USB interface is not capable of transferring 720p60 or 1080p30/60 video.
+
+### Which WiFi adapters do I need?
+
+See the wiki: [Supported WiFi Adapters](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-WiFi-adapters)
+
+### Can I use this other WiFi adapter that’s not on the list?
+
+Perhaps, but most likely not. 
+
+Only a few WiFi adapters are able to work the way OpenHD needs them to, which limits the selection of WiFi adapters you can use.
+
+### Why can’t I just use the Raspberry Pi onboard WiFi?
+
+The built-in WiFi chip on the Raspberry Pi does not work the way OpenHD needs it to for video broadcast, however it can still be used for "hotspot" purposes, the you can connect Android and other devices to the ground station over normal WiFi to receive the video signal.
+
+### Why am I seeing noise or interference in the video?
+
+There are many possibilities. 
+
+You might be experiencing interference from normal WiFi devices. If that is the case, try another frequency or change location. In most cases if you are outside in a suitable location for flying, there are not many normal WiFi devices around. 
+
+If you have a long CSI camera cable attached, it may be generating or receiving interference. You can test this by wrapping it in foil or getting a shorter cable. The kind of interference you will see in this case is very specific, it will look like perfectly straight vertical lines.
+
+The AirPi and GroundPi may also be too close together if you are testing on the ground, this can cause the receiving WiFi card to be overloaded.
+
+It is generally necessary to solder power wires and even the USB data wires directly to the WiFi adapters. The Raspberry Pi USB ports are not capable of supplying enough power to cards that require a lot of it, and in some cases the USB connectors can briefly disconnect during flight which may lead to total video loss. if you are still seeing interference or even video freezes, this should be the next thing you address.
+
+### Why do I get a low power warning?
+
+In OpenHD 2.0 you should not be seeing a power warning, however you must still carefully check and wire the WiFi cards correctly to avoid power issues. 
  
-* **How many WiFi dongles can I use?** Maximum of 2 WiFi dongles for the AirPi. For the GroundPi a maximum of 2 Atheros WiFi dongles or 3 RealTek RTL8812AU
+### How many WiFi adapters can I use?
 
-* **Where are you buying this hardware?** All hardware used in this project is readily available standard equipment. It can be found at the common suspects: ebay, Amazon, banggood.com, AliExpress, ... - you name it! The only challenge is to chose components which are compatible with the project so checkout out the [Supported Pi models](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-Pi-models) and [Supported WiFi Adapters](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-WiFi-adapters) section first. 
+2x on the air side, 3x on the ground with a Pi3b+. If you are going to connect this many WiFi adapters you are strongly encouraged to use a Pi4b instead of a Pi3b+ for stability.
 
-* **Is this legal?** OpenHD fully complies with the IEEE 802.11 standard. However some frequencies such as 2.3ghz and high power settings might not be legal in your geographic area. Also some settings changes can be mildly disruptive to other nearby wifi networks. Do your own research before you power on, as we are not responsible for misuse!
+You can use 4x with a Pi4b, but this is overkill.
 
-* **Can someone else watch my video stream?** Yes! This is due to the Broadcast nature (hence the name: WiFi-Broadcast) of the system. You can receive the stream with any GroundPi that is configured to the same frequency as your AirPi. This way you can basically broadcast your signal to an infinite number of viewing devices. The only way to overcome privacy concerns is to use encryption which has not been implemented yet due to possible drawbacks with latency. Maybe it will be added in a later version.
+### Where can I buy the hardware I need for OpenHD?
 
-* **Where did my recorded video go?** See [Ground Recording](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Advanced-~-Ground-Recording) section.
+* eBay
+* Amazon
+* banggood.com
+* AliExpress
+* TaoBao (chinese marketplace)
 
-* **Why is the OSD not on the video recording?** EZ-Wifibroadcast uses multiple/separate screen layers to render video and OSD. This is a necessity to keep latency low. The Raspberry camera directly delivers its output to the hardware H.264 encoder where it is compressed in real time and transmitted to the GroundPi. In parallel telemetry data is send alongside this video information. The GroundPi then decodes the video and renders the OSD on top of the video. Embedding the OSD information would requite additional frame-buffers and re-encoding the enriched video, hence inducing additional lag and latency.
+Raspberry Pi are the easiest to find, and you can use any model, but there is no reason to use the old original Raspberry Pi and it is unlikely to work very well.
 
-* **What is diversity?** A technique to improve the reliability and quality of our WiFi transmission. Multiple antenna and WiFi dongles are used to send and receive signals of slightly different quality which are then combined to get the best result. WBC supports both transmit and receive diversity however in practice most users only add multiple WiFi dongles to the GroundPi. This is perhaps the single biggest improvement you can make for a better experience. Be aware that diversity on digital systems works far more efficiently because digital packet data can be combined whereas analogue diversity just chooses the overall better signal.
+### Is OpenHD legal to use?
 
-* **What is FEC?** Forward error correction. In addition to diversity, FEC improves the reliability of the data received by encoding the video frames using an error correcting method. It works at the expense of bandwidth. More FEC can also influence how quickly a corrupt image can recover, more FEC can increase latency, and decrease quality. FEC is part of a balance between number of data blocks and length.
+OpenHD uses normal WiFi hardware, which is perfectly legal to buy and use.
 
-* **Is latency going to improve in future updates?** Hopefully. There are still some things to be optimized, if you are a developer and interested in lowering latency, please have a look here: [Room for Improvement](https://github.com/HD-Fpv/Open.HD/wiki/Development-~-Room-for-Improvement)
+However, some frequencies such as the 2.3Ghz range, and high power settings, might not be legal in your location.
 
-* **How much transmission power is being output?** This depends heavily from the Wifi adapters used [(see supported WiFi adapters)](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-WiFi-adapters) and [Transmit power settings](https://github.com/HD-Fpv/Open.HD/wiki/Expert-~-Transmit-power-settings) configured in software. Generally speaking this can range from 10mW to several Watt. Most cards are set to maximum power by default.
+OpenHD can be disruptive to nearby WiFi networks due to the continuous broadcast, and some of the things that can be changed in the OpenHD settings file can make this worse.
 
-* **What do these numbers mean on the OSD display?** See the "OSD RSSI and packet display" section in [Telemetry and OSD](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Advanced-~-Telemetry-&-OSD) chapter.
+You are responsible for your use of the system, but please ask us for advice if you are concerned about a particular setting or use case.
 
-* **Which rc protocols are supported?** The AirPi can output MSP (Multiwii), SUMD (Graupner), IBUS (FlySky), or SRXL (Multiplex), and Mavlink. Note that Mavlink is sending RC control override messages directly to the flight controller. Currently this is the most elegant way to have RC control and bi-directional telemetry combined using a single serial port. NOTE: We are referencing the protocol your flight controller understands, your transmitter or joystick will plug into the GroundPi with a usb connection.
+### Can someone else watch my video stream?
 
-* **Which telemetry protocols are supported?** Mavlink V1, FRSKY, and LTM will work with the OSD. Mavlink may have additional support for rc control and full bidirectional telemetry depending on your flight controller. 
+Yes, you can receive the video with any GroundPi that is configured to the same frequency as your AirPi. 
 
-* **What is an AirPi / GroundPi?** Since OpenHD is a bi-directional link both Raspberries (on the aircraft and at the ground) transmit and receive. Therefore at times it can be confusing and misleading to talk about TX (Transmitter) and RX (Receiver). Hence new terms were formed "AirPi" = Raspberry on the aircraft; "GroundPi" = "Raspberry on the Ground. 
+The system is not encrypted in OpenHD 2.0, but encryption is being added.
 
-* **How about Circular vs. Linear polarized antennas?** Circular antennas are known to be very effective in suppressing signal reflections (multipathing) which degrade quality of analogue transmissions a lot. Digital systems are not affected by multipathing though (and often can even make use of it), so circular antennas are not as important like it is the case with analog video systems.
+### Where did my recorded video go?
+
+See the wiki: [Ground Recording](https://github.com/OpenHD/Open.HD/wiki/Software-~-Advanced-~-Ground-Recording)
+
+### Why is the OSD not on the video recording?
+
+In older versions of OpenHD, this was not easily possible due to the way the GPU works in the Raspberry Pi, however it is being added in the new QOpenHD OSD, which can run on the ground station.
+
+### What is diversity?
+
+A way to improve the reliability and quality of video reception. 
+
+If you connect 2 or more WiFi adapters to the GroundPi, whichever adapter is currently receiving the best signal will be used. This is entirely automatic and occurs in realtime, you do not have to change any settings or monitor anything.
+
+Some OpenHD users connect different kinds of antennas to the 2+ WiFi adapters, such as a directional antenna and a normal omnidirectional antenna. This allows for automatic switching from long range to short range, so that you don't have to keep your directional antenna pointed toward the UAV when it is nearby.
+
+### What is FEC/Forward Error Correction?
+
+FEC is a way to add redundancy to the video stream.
+
+Because the latency must be kept to a minimum, there is no opportunity to retransmit parts of the video that were distorted by interference. Instead the system will process the video in a way that allows for some of it to be lost in transmission, without affecting the received video on the GroundPi.
+
+There is a cost to using FEC, the radio bandwidth is a little bit higher (or viewed another way, the maximum video bitrate/quality is a little bit lower). However it is mandatory for safe flight, without it the video would be very easily distorted.
+
+### Is latency going to improve in future updates?
+
+Latency is almost entirely a result of the kind of video encoder and decoder hardware being used on the AirPi and GroundPi.
+
+With the Raspberry Pi, there is a lower limit to the minimum latency that can be achieved. This is generally somewhere between 80-90ms, and that requires a particular configuration.
+
+On other boards, latency as low as 40-60ms is possible with a carefully selected camera and video decode/receive hardware.
+
+### How much transmission power is being output?
+
+This depends on the WiFi adapters in use.
+
+See the wiki: [Supported WiFi adapters](https://github.com/HD-Fpv/Open.HD/wiki/Hardware-~-Supported-WiFi-adapters))
+
+See also: [Transmit power settings](https://github.com/HD-Fpv/Open.HD/wiki/Expert-~-Transmit-power-settings) 
+
+Generally speaking, transmission power can range from 10mW to several watts on some cards. Most cards are set to maximum power by default.
+
+### What do these numbers mean on the OSD display?
+
+See the wiki: [Telemetry and OSD](https://github.com/HD-Fpv/Open.HD/wiki/Software-~-Advanced-~-Telemetry-&-OSD)
+
+### Which RC protocols are supported?
+
+The AirPi can send SUMD/Graupner, IBUS/FlySky, SRXL/Multiplex, and Mavlink to the flight controller board.
+
+If you are using Mavlink for both RC and telemetry you will only need to wire 1 pair of UART wires between the AirPi and the flight controller.
+
+### Which telemetry protocols are supported?
+
+Mavlink, FrSky, LTM, Vector, and a few others will work with the OSD. 
+
+Mavlink supports 2-way communication in OpenHD, which means you can connect a GCS to the ground station and the GCS can change the flight controller settings (for Ardupilot in this case).
+
+### What is an AirPi / GroundPi?
+
+This is a shorter way to refer to which Raspberry Pi is transmitting video and which one is transmitting RC and/or uplink telemetry.
+
+They are configured a bit differently depending on their role, and it is critical for each one to know what it is supposed to be doing. At the moment this is determined by looking for a Raspberry Pi camera or a file called /boot/air.txt, if either are found the system knows it is supposed to act as an AirPi and will configure itself accordingly.
+
+### How about Circular vs. Linear polarized antennas?
+
+Circular antennas are known to be very effective in suppressing signal reflections (multi-pathing), which degrades the quality of analogue transmission. 
+
+Digital systems are not affected by multi-pathing though (and often can take advantage of it). Circular antennas are not as important like they would be with an analog video system.
+
 However, circular antennas still have some advantages compared to linear antennas:
-  - Work independent of angle to each other, almost no polarization losses
-  - Typical transmitter antennas have a lower gain and thus higher opening angle than linear antennas
-  - Less susceptible to signal blocking from nearby solid objects
 
+* They work independent of angle to each other, almost no polarization losses
 
-* **How can I support this project?** Spread the word! WBC is relatively young and unknown, the more users we can attract, the more contributors can potentially work to improve WBC. You can also contribute by suggesting bug fixes, enhancements, perform testing, and get involved right here on github. 
+* Typically circular antennas have a lower gain, and thus higher opening angle than linear antennas
+
+* Less susceptible to signal blocking from nearby solid objects
+
+### How can I support this project?
+
+Use the system! There are a *lot* of different features and settings and possible hardware combinations, it can be very difficult to test everything each time we release an update. As a result, we depend on users to tell use when something is wrong, or whether something should be improved. 
+
+We also frequently need translators who can read/write both english and another language, as the system supports translation in the OSD.
+
+And of course if you have an idea for something you would like to see use add or change, let us know in Github Issues, on the forum, or on Telegram.
