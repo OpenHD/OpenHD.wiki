@@ -1,18 +1,14 @@
 
 ### GROUND PI
-*  Raspberry Pi 3B+ Or Pi 4 (recommended)
-*  Raspberry Pi 3B (Will work but does not have internal dual band hotspot which will reduce functionality).
-*  Raspberry Pi 3A+ (Will work but possible RAM problems after a short while because it only has 500M RAM)
+
+* Raspberry Pi 3b+ Or Pi 4b (recommended)
+* Raspberry Pi 3b (Will work but does not have internal dual band hotspot which will reduce functionality).
+
+**Note:** it is not a good idea to use a Pi Zero or a Pi 3A+ on the ground side, you may get it to work but the resource requirements (particularly GPU memory) on the ground are higher than they are on the air side.
 
 ### AIR PI
-*  Raspberry Pi 3A+, 3B, 3B+, 4 (recommended)
-*  Raspberry Pi Zero W (Or regular Pi Zero... But, they are the same price, so it is recommended to buy the "W" version for possible future air pi interfacing options) will work fine but CPU is pretty much maxed out at 50%-75% so will likely be excluded for any future enhancements....  The Pi zero also seems to be more susceptible to latency especially when the USB RC feature is used.
-*  Raspberry Pi 2B+ is also supported.  
 
-
-## COMING SOON....
-
-* #### Raspberry Pi Compute Module CM3+
-This will be supported soon so that the Stereo Pi or any custom carrier board can be used.
-
-
+* Raspberry Pi 3a+, 3a, 3b+, 4b (any are recommended, 3a+ is the best combination of small size and performance)
+* Raspberry Pi Zero / Zero W (they're mostly the same for this purpose) will work fine but in some cases (Atheros WiFi cards) the CPU is being loaded heavily. You are strongly encouraged to use rtl8812au cards with your Pi Zero. The higher CPU use on the Pi Zero may affect the OpenHD RC system as well, test very carefully before putting anything in the air.
+* Raspberry Pi 2B+ is supported but not recommended, the 3b+ and 4b are superior in every way  
+* Raspberry Pi Compute Module CM3+ (requires a dt-blob.bin file for your carrier board at the moment, ask for help in Telegram)
