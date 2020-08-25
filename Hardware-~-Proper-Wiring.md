@@ -1,29 +1,43 @@
-### Read these instructions carefully and follow them! You'll very likely run into all kinds of strange problems, crashes, unstabilites, packetloss, bad blocks and glitches if you don't!
+### Wiring the system for stability
 
-YOU NEED TO SUPPLY BOTH THE RASPBERRY PI AND THE WIFI CARDS WITH STABLE 5 VOLTS!
+While it may seem like you could just connect the wifi adapter to one of the USB ports, supply power to the raspberry pi and go fly, it's not quite that simple. 
 
-- use short wires
-- use wires with atleast 20AWG gauge (0.5mm²)
-- solder _everything_, _avoid_ any USB cables or plugs (except on the 036NHA)
-- use a quality BEC with atleast 3A
-- consider adding low-ESR electrolytic caps near the wifi cards and Pi
-- do _not_ use USB power banks
-- do _not_ use the micro USB socket for power supply
-- power through the GPIO pins
-- make sure the camera cable is properly seated on both ends
-- secure the camera cable with some tape or a drop of hotglue
-- make sure the Raspberry and wifi cards don't get hot, consider heatsinks
-- Keep the antenna away from the camera and camera cable
-- The Raspberry (and/or maybe the cam and it's cable, needs to be further investigated) seem to affect both 433Mhz,868Mhz LRS and also GPS reception, consider some seperation or shielding of the components
+Some lower power wifi adapter such as the TPLink 722n may work out that way, but others may not. If your wifi adapter needs more power than it is able to draw from the Raspberry Pi USB port, you will see "interference" that isn't really interference, dropped video frames, and potentially sudden video blackout. **That could happen *during flight* if you don't take some simple steps to avoid it**.
 
-![Wiring-Pi0_sm.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Hardware_Propper%20Wiring/Wiring-Pi0_sm.jpg)
-![Wiring-Pi3_sm.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Hardware_Propper%20Wiring/Wiring-Pi3_sm.jpg)
-![Wiring-052nh.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Hardware_Propper%20Wiring/Wiring-052nh.jpg)
-![Wiring-Pi1B.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Hardware_Propper%20Wiring/Wiring-Pi1B.jpg)
+In addition, if the USB connection is briefly moved or subjected to vibration, it may cause the wifi adapter to reset or disconnect from the system, just long enough to completely stop the connection between ground and air.
 
-Example of a groundPi powered through GPIO (+ 5V -> pin 4 / ground -> pin 6) :
+The solution for those kinds of problems is to solder power from a BEC or other 5v power supply, to the wifi adapter(s). 
 
-![groundPi_power_wiring.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Hardware_Propper%20Wiring/Yes21_groundPi_power_wiring.jpg)
+It is also strongly recommended that you solder the USB data lines. On some wifi adapters this is easy because they have ready to use solder pads, or have a mini-USB connector on the adapter (in which case you don't have to solder anything to the adapter itself, just the other end of the cable).
+
+### Some tips to keep in mind
+
+* use short wires
+* use wires with at least 20AWG gauge (0.5mm²)
+* solder *everything*, avoid any USB cables or plugs
+    * An exception is the 036NHA wifi adapter, you should solder the end of the cable that goes to the Pi but the adapter side can be plugged in normally
+* use a quality BEC with at least 3A
+* consider adding low-ESR electrolytic caps near the wifi adapters and the raspberry pi
+* **do not** use USB power banks
+* **do not** use the micro USB connection on the raspberry pi for power
+* **do** power the raspberry pi through the GPIO pins or by soldering power to the underside of the board
+* **do** make sure the camera cable is properly seated on both ends
+    * On the raspberry pi zero, the camera connection is not very secure, especially if you have connected and disconnected it many times
+    * You can secure the camera cable with some tape or a drop of hot glue
+* **do** make sure the raspberry pi and wifi adapters don't get hot
+    * Consider adding small heatsinks, but be sure they will remain firmly attached with strong thermal tape
+* Keep the antenna away from the camera and camera cable
+* If you see straight vertical lines in the video, you may need to use a shorter camera cable or shield it with foil
+* The system can potentially interfere with 433Mhz, 868Mhz LRS, or GPS
+    * If you encounter problems like this, consider separating, shielding or changing some of the components (ask us for help)
+
+![Wiring-Pi0_sm.jpg](https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Hardware_Propper%20Wiring/Wiring-Pi0_sm.jpg)
+![Wiring-Pi3_sm.jpg](https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Hardware_Propper%20Wiring/Wiring-Pi3_sm.jpg)
+![Wiring-052nh.jpg](https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Hardware_Propper%20Wiring/Wiring-052nh.jpg)
+![Wiring-Pi1B.jpg](https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Hardware_Propper%20Wiring/Wiring-Pi1B.jpg)
+
+Example of a raspberry pi powered through the GPIO pins (+ 5V -> pin 4 / ground -> pin 6) :
+
+![groundPi_power_wiring.jpg](https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Hardware_Propper%20Wiring/Yes21_groundPi_power_wiring.jpg)
 
 The 3A BEC can also power a 7" HDMI screen with a micro USB connector.
-
