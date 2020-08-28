@@ -88,6 +88,22 @@ Now we are finished. After saving the parameters to the FC (Save Parameters Butt
 
 **Note:** If you want to learn more specific details about SRx_Parameters consult this [comprehensive MAVlink documentation at ardupilot.org](http://ardupilot.org/copter/docs/parameters.html#sr1-parameters). 
 
+## Failsafe Setup
+The failsafe needs to be set to trigger when the aircraft looses contact with the ground pi. 
+
+Set:  
+`FS_GCS_ENABL=1`  
+
+The following parameters are also suggested when using Ardupilot Plane:
+
+`FS_LONG_ACTN=1`  
+`FS_LONG_TIMEOUT=5`  
+`FS_SHORT_ACTN=1`  
+`FS_SHORT_TIMEOUT=1.5`  
+
+This will cause the plane to circle after it has lost connection with the ground pi for 1.5 seconds, and RTL after 5 seconds.
+
+**Note:** If you want to learn more specific details about Ground Station Failsafe Parameters, consult this [COPTER Failsafe documentation](https://ardupilot.org/copter/docs/gcs-failsafe.html), or this [PLANE Failsafe documentation at ardupilot.org](https://ardupilot.org/plane/docs/apms-failsafe-function.html).
 
 
 
