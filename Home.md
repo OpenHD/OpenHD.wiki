@@ -6,6 +6,7 @@
 * [OpenHD Forum](https://discuss.openhdfpv.com/)
 * Public [telegram](https://t.me/OpenHD_HDFPV) group for lots of immediate interaction
 * Please document problems on [github](https://github.com/OpenHD/Open.HD/issues)
+* First Intro to Open.HD from CurryKitten on [youtube](https://www.youtube.com/playlist?list=PL7WaECFssECJWfTc0vKYTfUdH5y8UgdI9)(2 of x parts availible)
 
 **Note:** If you have a problem with a specific version of Open.HD, please check the name of the image you used to burn your SD cards and provide it to us in Telegram so we can help narrow down the cause and find a solution. 
 
