@@ -1,3 +1,5 @@
+![OpenHD Logo](https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Open.HD%20Logo%20Splashscreen/Plain_OpenHD_Logo.jpg)
+
 [ _**Home**_ ](https://github.com/OpenHD/Open.HD/wiki)
 
 
