@@ -14,6 +14,7 @@ Please use this [form](https://docs.google.com/forms/d/e/1FAIpQLSd_03vS1duD0oFZp
 | AW-NU137                 | 2.3-2.4 | 70mW     | AR9271    |    |  X  |   | 1x u.fl     |    
 | "Taobao Card"            | 5.8     | 500mW    | RTL8812AU | X  |  X  | X | 2x u.fl     |         
 | re3332r0115              | 2.4     | 50mW     | mt7601u   | X  |     |   | 1x u.fl     |
+| ALFA AWUS1900            | 5.8     | 500W     | RTL8814AU | X  |  ?  |   | 4x RP-SMA   |
 
 ### **AWUS036NHA**
 This adapter is highly recommended as it is easy to find and works well. Ideal for long range as it will provide around 280mW output power. Ranges of several kilometers have been reported (with directional antennas though).
