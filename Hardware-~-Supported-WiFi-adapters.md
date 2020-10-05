@@ -1,5 +1,7 @@
 Pay attention to the version number of the wifi adapter, manufacturers often use a completely different chipset with a different version number! We highly recommend at least 2 WiFi cards on the GroundPi. This will enable diversity and give you significant gains!
 
+When choosing between 2.4 and 5.8ghz, know that 2.4 will get better range, but is susceptible to more common sources of interference. 2.4ghz RC transmitters and many common wifi signals will interfere with 2.4ghz OpenHD.  5.8 wifi is less common, for now, and it also conflicts less with most common RC transmitters. For those reasons, most people currently choose 5.8 for OpenHD.
+
 Please use this [form](https://docs.google.com/forms/d/e/1FAIpQLSd_03vS1duD0oFZp42enOvZxElc2p3ghEwpEpJphieajb2lJQ/viewform) to submit any WiFi Dongles you may have tested. We will add them to the matrix below!
 
 | Name                     | Band | TX Power | Chip | STBC/LDPC | RC | Need Heatsink | Antennas|    
@@ -15,6 +17,10 @@ Please use this [form](https://docs.google.com/forms/d/e/1FAIpQLSd_03vS1duD0oFZp
 | "Taobao Card"            | 5.8     | 500mW    | RTL8812AU | X  |  X  | X | 2x u.fl     |         
 | re3332r0115              | 2.4     | 50mW     | mt7601u   | X  |     |   | 1x u.fl     |
 | ALFA AWUS1900            | 5.8     | 500W     | RTL8814AU | X  |  ?  |   | 4x RP-SMA   |
+
+### **ASUS AC56**
+This adapter is currently the most popular for OpenHD. Its small size makes it easy to fit into many builds, it uses 5.8ghz, and it is widely available. The retail price can be high, but it can often be found used or on sale for $30 or less. One antenna is internal, the 2nd is optional, and connects with RP-SMA.
+* [FCC info](https://fccid.io/MSQ-USBAC56)
 
 ### **AWUS036NHA**
 This adapter is highly recommended as it is easy to find and works well. Ideal for long range as it will provide around 280mW output power. Ranges of several kilometers have been reported (with directional antennas though).
