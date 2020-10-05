@@ -21,6 +21,7 @@ Please use this [form](https://docs.google.com/forms/d/e/1FAIpQLSd_03vS1duD0oFZp
 ### **ASUS AC56**
 This adapter is currently the most popular for OpenHD. Its small size makes it easy to fit into many builds, it uses 5.8ghz, and it is widely available. The retail price can be high, but it can often be found used or on sale for $30 or less. One antenna is internal, the 2nd is optional, and connects with RP-SMA.
 * [FCC info](https://fccid.io/MSQ-USBAC56)
+* [WikiDevi](https://deviwiki.com/wiki/ASUS_USB-AC56)
 
 ### **AWUS036NHA**
 This adapter is highly recommended as it is easy to find and works well. Ideal for long range as it will provide around 280mW output power. Ranges of several kilometers have been reported (with directional antennas though).
