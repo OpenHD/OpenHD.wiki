@@ -1,6 +1,6 @@
-Pay attention to the version number of the wifi adapter, manufacturers often use a completely different chipset with a different version number! We highly recommend at least 2 WiFi cards on the GroundPi. This will enable diversity and give you significant gains!
+Pay attention to the version number of the WiFi adapter, manufacturers often use a completely different chipset with a different version number! We highly recommend at least 2 WiFi cards on the GroundPi. This will enable diversity and give you significant gains!
 
-When choosing between 2.4 and 5.8ghz, know that 2.4 will get better range, but is susceptible to more common sources of interference. 2.4ghz RC transmitters and many common wifi signals will interfere with 2.4ghz OpenHD.  5.8 wifi is less common, for now, and it also conflicts less with most common RC transmitters. For those reasons, most people currently choose 5.8 for OpenHD.
+When choosing between 2.4 and 5.8ghz, know that 2.4 will get better range, but is susceptible to more common sources of interference. 2.4ghz RC transmitters and many common WiFi signals will interfere with 2.4ghz OpenHD.  5.8 WiFi is less common, for now, and it also conflicts less with most common RC transmitters. For those reasons, most people currently choose 5.8 for OpenHD.
 
 Please use this [form](https://docs.google.com/forms/d/e/1FAIpQLSd_03vS1duD0oFZp42enOvZxElc2p3ghEwpEpJphieajb2lJQ/viewform) to submit any WiFi Dongles you may have tested. We will add them to the matrix below!
 
