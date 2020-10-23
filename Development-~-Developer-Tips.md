@@ -7,6 +7,7 @@ If you have never worked with a Pi and or the OpenHD image, the code development
 * The airpi frame buffer defaults to output nothing. This can be very confusing when trying to view activity on the airpi by plugging in a monitor. In order to turn on the airpi frame buffer you must set "DEBUG=Y" in the openhd-settings-1.txt
 * Some programs compile upon boot of the pi. OSD is a notable example. This is so that the openhd-settings are converted to a header file and then compiled.
 * The OpenHD Image Builder repository contains important bits of code you might have assumed would be in the open.hd "script" repo. Example of this would be in stage 5 of the image builder and the boot overlay dir which contains almost all of the settings files. 
+* You can find the OpenHD scripts under /usr/local/share/wifibroadcast-scripts
 
 ## Preventing Automatic Restarting of Programs
 * To stop the auto restarting of processes ( like video)
