@@ -34,7 +34,7 @@ Downloads are available [here](https://github.com/OpenHD/QOpenHD/releases) (expa
 
 * Already installed on your SD card image and runs on your groundpi by setting `ENABLE_QOPENHD=Y`
 * Android and Windows supported
-* IOS is supported as well but most be distributed differently- ask in telegram
+* IOS is supported as well but must be distributed differently- ask in telegram
 * LInux can be built in QT. Distributions are coming
 
 *******
