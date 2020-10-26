@@ -42,18 +42,11 @@ Now enable the band switcher:
 
 *Important note: to switch cameras it is NOT necessary to use Atheros cards or to configure `PrimaryCardMAC=`. It will work without it.*
 
-Adjust PWM channel of RC channel that will switch cameras
-
-    Camera1ValueMin=700
-    Camera1ValueMax=1300
-    Camera2ValueMin=1350
-    Camera2ValueMax=1700
-    Camera3ValueMin=1750
-    Camera3ValueMax=2200
-
 Change the RC channel that will switch cameras (optional):
 
     ChannelIPCamera=7
+
+Note: there are other settings that refer to channels for switching other things, ChannelIPCamera is the only one that matters here.
 
 ### Bandwidth switching (5mhz/10mhz/20mhz)
 
