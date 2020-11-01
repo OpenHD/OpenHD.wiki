@@ -192,7 +192,8 @@ Number of seconds wifi scanner is shown. Minimum recommended scanning time is 25
 Set this to "Y" to disable text messages about Display and Wifi card setup etc. to get a more "clean" display
 
 ### FORWARD_STREAM=
-Set this to "raw" to forward a raw h264 stream to 2nd display devices , to "rtp" to forward RTP h264 stream (for FPV_VR,QOpenHD,Tower app and gstreamer etc.).
+Use "rtp" to forward RTP h264 stream (for QOpenHD,FPV_VR,Tower app and gstreamer etc.).Change this to raw if your 2nd display device does not understand 
+rtp (kept for legacy, but you should be able to use 'rtp' pretty much everywhere).
 
 ### VIDEO_UDP_PORT=
 UDP port to send video stream to, default 5600.
