@@ -2,7 +2,7 @@
 
 Set your air pi to start as an air pi even though no pi camera is connected. Create a file called `air.txt` on the Fat32/OPENHD partition (same folder where `openhd-settings-1.txt` is located)
 
-Inside openhd-settings-1.txt change variable from:
+Inside openhd-settings-1.txt change these settings:
 
     SecondaryCamera=No
     IsCamera1Enabled=0
@@ -12,6 +12,10 @@ To
     SecondaryCamera=USB
     IsCamera1Enabled=1
 
+Now enable the band switcher:
+
+    IsBandSwicherEnabled=1
+
 Now turn on the air and ground RPi.
 
 By default inside `openhd-settings-1.txt` there is a preconfigured pipeline for a video test pattern so you do not have to connect a real camera just for testing.
@@ -19,6 +23,18 @@ By default inside `openhd-settings-1.txt` there is a preconfigured pipeline for 
     USBCamera="gst-launch-1.0 videotestsrc... 
 
 For connecting a real camera, you can either use a USB camera with an h264 encoder inside, a FLIR ONE, or an IP camera. You can find a few examples on the camera page.
+
+### For a single IP camera
+
+Follow the instructions above, but use these settings instead:
+
+    SecondaryCamera=IP
+    IsCamera1Enabled=1
+    IsBandSwicherEnabled=1
+
+    IPCameraHiRes="gst-launch-1.0 rtspsrc location=\"rtsp://192.168.0.10:554/user=admin&password=&channel=1&stream=0.sdp\" latency=0 ! udpsink port=5600 host=127.0.0.1"
+
+    IPCameraLowRes="gst-launch-1.0 rtspsrc location=\"rtsp://192.168.0.10:554/user=admin&password=&channel=1&stream=1.sdp\" latency=0 ! udpsink port=5600 host=127.0.0.1"
 
 __________
 
