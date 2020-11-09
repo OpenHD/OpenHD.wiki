@@ -1,6 +1,10 @@
-## Money
+## Donations
 
-Just click the sponsor button up above!
+Donations are handled through [OpenCollective](https://opencollective.com/openhd), a non-profit 501(c)(3) funding host that allows us to avoid centralizing money collection in a single team members personal PayPal account.
+
+You can make a single or monthly donation of any amount.
+
+100% of donations are used for hardware purchases to ensure team members have access to the SBCs, cameras, and radios they need to help work on the project.
 
 ## Contributing to Open.HD
 
