@@ -39,6 +39,8 @@ You generally cannot replace the lens on a thermal camera unless it was specific
 
 ### FLIR One G2
 
+<img src="https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Thermal-Cameras/flir-one-g2.jpeg" alt="flir one g2" width="400"/>
+
 These are designed to connect to a smartphone, there were iOS and Android versions with different connectors. The Android version has a standard Micro USB connector and can be connected to an OpenHD system with a USB OTG cable. 
 
 Many people use these cameras, they are well known and they do work, despite the low resolution and thermal performance.
@@ -63,6 +65,9 @@ These are cheap, but have always had significant issues due to the lens and the 
 
 ### Seek Compact Pro
 
+<img src="https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Thermal-Cameras/seek-compact-pro-compare.jpeg" alt="seek compact pro compared to flir one g2" width="400"/>
+
+
 These are significantly better than the non-pro model, the sensor is 320x240 and has a Chalcogenide lens.
 
 There is still a fair amount of noise in the system, these are better for scenes where there is a big difference/span between the hottest and coldest object in view. When the thermal span is small, the noise in the system can become very obvious.
@@ -77,9 +82,15 @@ These are export controlled items because of the frame rate, you can buy them ea
 
 ### Hti-201
 
-These are basically clones of the Seek Compact Pro
+<img src="https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Thermal-Cameras/hti-201.jpg" alt="Hti-201 Thermal Camera" width="400"/>
+
+These are basically clones of the Seek Compact Pro.
+
+The camera housing has a very awkward shape compared to most other thermal cameras, the side with the sensor and lens has a significant bump.
 
 ### Hti-301
+
+<img src="https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Thermal-Cameras/hti-301.jpg" alt="Hti-301 Thermal Camera" width="400"/>
 
 A very good thermal camera with 384x288 resolution and a fairly large germanium lens and a frame rate of 25hz. They are expensive compared to some others, but the thermal performance is very good.
 
@@ -99,6 +110,10 @@ They are fairly expensive but have Germanium lenses.
 These are export controlled due to the very high frame rate.
 
 **Note**: as of the time this wiki page is being written, I am not aware of anyone having used a Boson with OpenHD, there may be some changes required in software to make them work.
+
+Real world flight video:
+
+<a href="https://www.youtube.com/watch?v=PQGDQzf-Z50"><img src="https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Thermal-Cameras/flir-boson-320-flight.jpg" alt="FLIR Boson 320 flight" width="400"/></a>
 
 ### FLIR Boson 640
 
