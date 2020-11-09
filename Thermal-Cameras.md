@@ -14,7 +14,7 @@ Any poorly performing part of the system can severely degrade the image produced
 
 And keep in mind that a particular thermal camera might be OK for close up electronics work or basic household uses, but could be terrible for drone flight.
 
-## Overview 
+## Camera Overview 
 
 | Name | Lens | Sensor | Resolution | FPS | Price | Notes | 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|     
@@ -29,13 +29,35 @@ And keep in mind that a particular thermal camera might be OK for close up elect
 | FLIR Boson 320 | Germanium | FLIR | 320x240 | 60hz | ~$1500 | High quality, untested |
 | FLIR Boson 640 | Germanium | FLIR | 640x480 | 60hz | ~$3500 | High quality, untested |
 
-### Lenses
+## Flying with a thermal camera
+
+Depending on the reason you want a thermal camera on your drone, you may need to consider what you will actually be able to see with a specific camera/sensor/lens combination.
+
+Very low resolution thermal cameras may allow you to see that a hot object is in a particular area, but you may not be able to tell what it is. At longer range you may not even be able to see that object at all.
+
+Below is an example video of a FLIR Tau 2 thermal camera with different resolutions and lenses that may help you get an idea of what you would be able to see. Note that even a Tau 2 160 is likely to perform better than a FLIR One G2 smartphone imager due to the Germanium lens and the thermal performance that FLIR has designed for in the Tau 2 camera.
+
+#### FLIR Tau 2 and range test
+
+<a href="https://www.youtube.com/watch?v=WXKOqgxwp-c"><img src="https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Thermal-Cameras/flir-tau-2-flight-screenshot.jpg" alt="FLIR Tau 2 flight" width="400"/></a>
+
+#### FLIR Boson 320 flight over a neighborhood
+
+<a href="https://www.youtube.com/watch?v=PQGDQzf-Z50"><img src="https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Thermal-Cameras/flir-boson-320-flight.jpg" alt="FLIR Boson 320 flight" width="400"/></a>
+
+## Lenses
 
 The lens on a thermal camera is not ordinary glass (which does not allow IR wavelengths to pass through). 
 
 Germanium lenses allow for high quality thermal images, but they are expensive. Most cheap/light thermal cameras will use Silicon or Chalcogenide lenses instead.
 
 You generally cannot replace the lens on a thermal camera unless it was specifically designed for it, and even those that are designed to have removable lenses sometimes require very careful handling to avoid causing damage.
+
+## Camera information
+
+Below are some brief descriptions of individual cameras from the table above, please read this info carefully before buying any of them.
+
+In some cases a thermal camera may require a different SBC, a video adapter of some kind, or special software in order for it to work properly.
 
 ### FLIR One G2
 
