@@ -105,7 +105,7 @@ These are significantly better than the non-pro model, the sensor is 320x240 and
 
 There is still a fair amount of noise in the system, these are better for scenes where there is a big difference/span between the hottest and coldest object in view. When the thermal span is small, the noise in the system can become very obvious.
 
-Note that there have been silent changes to these cameras, so you may have one that works more like a FastFrame even though it wasn't marked that way when purchased. They have also made some improvements to the sensor and firmware over time.
+Note that Seek has quietly updated these cameras over time, so you may have one that works more like a FastFrame even though it wasn't marketed that way when purchased. They have also made some improvements to the sensor and firmware over time.
 
 ### Seek Compact Pro FastFrame ([manufacturer](https://www.thermal.com/compact-series.html), [DigiKey](https://www.digikey.com/en/products/detail/seek-thermal/UQ-AAAX/10230124))
 
