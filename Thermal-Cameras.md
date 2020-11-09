@@ -41,11 +41,13 @@ There are Chinese companies such as Hti Instrument that sell directly on AliExpr
 
 ## Flying with a thermal camera
 
-Depending on the reason you want a thermal camera on your drone, you may need to consider what you will actually be able to see with a specific camera/sensor/lens combination.
+You will want to give some consideration to what you will actually be able to *see* with a specific thermal camera in a particular situation.
 
-Very low resolution thermal cameras may allow you to see that a hot object is in a particular area, but you may not be able to tell what it is. At longer range you may not even be able to see that object at all.
+Very low resolution thermal cameras may allow you to see that a hot object is in a particular area, but you may not be able to tell what it is. In some cases like search and rescue, this may be perfectly fine, but in other cases you may need higher thermal resolution.
 
-Below is an example video of a FLIR Tau 2 thermal camera with different resolutions and lenses that may help you get an idea of what you would be able to see. Note that even a Tau 2 160 is likely to perform better than a FLIR One G2 smartphone imager due to the Germanium lens and the thermal performance that FLIR has designed for in the Tau 2 camera.
+Remember we're talking about sensors with very low resolution to begin with, for example a 1280x720 FPV camera has *48x* the resolution of a 160x120 thermal camera. At longer range you may not even be able to see an object at all, even if you can still see it with the main FPV camera.
+
+Another consideration is the thermal "span" of the area in view of the thermal camera, if the ground is the same temperature as the trees, objects and animals (for example they're all around 97F), you will have trouble seeing anything but noise or a flat image with many cameras. In that case you would need to look for a camera with a low NETD rating, and a good sized lens.
 
 #### FLIR Tau 2 and range test
 
