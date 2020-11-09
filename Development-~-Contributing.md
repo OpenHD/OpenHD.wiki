@@ -1,6 +1,6 @@
 ## Donations
 
-Donations are handled through [OpenCollective](https://opencollective.com/openhd), a non-profit 501(c)(3) funding host that allows us to avoid centralizing money collection in a single team members personal PayPal account.
+Donations are handled through [OpenCollective](https://opencollective.com/openhd), a non-profit 501(c)(6) funding host.
 
 You can make a single or monthly donation of any amount.
 
