@@ -101,6 +101,8 @@ Note that you may have trouble getting 25hz video streams out of these when used
 
 ### FLIR Boson 320
 
+<img src="https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Thermal-Cameras/flir-boson-320.jpg" alt="FLIR Boson 320 Thermal Core" width="400"/>
+
 A 320x240@60hz thermal imager "core".
 
 Unlike most of the other cameras these are not designed for a smartphone, they are designed for integration in something like a larger camera system or a drone. You must buy an appropriate connection board to snap on to the back of the camera, some have USB while others have analog. For OpenHD you would want the USB kind.
