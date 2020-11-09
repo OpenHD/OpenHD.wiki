@@ -61,7 +61,7 @@ _**Extensions / AddOns**_
   * [HDMI-in cards](https://github.com/OpenHD/Open.HD/wiki/AddOns-~-HDMI-in-Cards)
   * WebCams
   * Video Switcher
-  * Thermal (FLIR, Seek)
+  * [Thermal Cameras](https://github.com/OpenHD/Open.HD/wiki/Thermal-Cameras)
   * 360° cameras
 
 _**Community-HUB**_
