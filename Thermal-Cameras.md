@@ -18,10 +18,10 @@ And keep in mind that a particular thermal camera might be OK for close up elect
 
 | Name | Lens | Sensor | Resolution | FPS | Price | Notes | 
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|     
-| FLIR One G2 | Silicon | Lepton 3 | 160x120 | 7-9hz | $100-200 | Can be purchased used on eBay |
-| FLIR One G3 | Silicon | Lepton 2 | 80x60 | 7-9hz | $199 | DO NOT BUY, get a G2 if you can |
-| FLIR One G3 Pro | Silicon | Lepton 3 | 160x120 | 7-9hz | $399 | Get a G2 if you can |   
-| Seek Compact | Chalcogenide | Raytheon | 206x156 | 7hz | $120-240 | Worse image than FLIR One G2 |
+| FLIR One G2 | Silicon | FLIR Lepton 3 | 160x120 | 7-9hz | $100-200 | Can be purchased used on eBay |
+| FLIR One G3 | Silicon | FLIR Lepton 2 | 80x60 | 7-9hz | $199 | DO NOT BUY, get a G2 if you can |
+| FLIR One G3 Pro | Silicon | FLIR Lepton 3 | 160x120 | 7-9hz | $399 | Get a G2 if you can |   
+| Seek Compact | Chalcogenide | Raytheon | 206x156 | 7hz | $120-240 | Worse than FLIR One G2 (maybe even G3) |
 | Seek Compact Pro | Chalcogenide | Raytheon | 320x240 | 7hz | $250-499| A bit noisy, get the FastFrame if possible | 
 | Seek Compact Pro FastFrame | Chalcogenide | Raytheon | 320x240 | ~15hz | $430-600 | A bit noisy |
 | Hti-201 | Chalcogenide | Raytheon | 320x240 | 9hz | $200-300| These are Seek Compact Pro clones |
