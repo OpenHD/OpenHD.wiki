@@ -59,6 +59,7 @@ Very similar to the NU138. Reported power is 70mW. I-PEX antenna connector allow
 ![taobaocard.jpg](https://github.com/HD-Fpv/Open.HD/blob/master/wiki-content/Hardware_Supported%20WiFi%20adapters/taobaocard.jpg)
 
 [Store link](https://a.aliexpress.com/_rIjofM)
+[some measurements for the RTL8812AU](https://github.com/OpenHD/Open.HD/wiki/Hardware-~-RTL8812AU-based-Wifi-Cards)
 
 This is a generic RTL8812au card sold on Taobao, which is where the name comes from. 
 
