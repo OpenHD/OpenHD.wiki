@@ -1,7 +1,7 @@
 Using open.HD on a 5.2 or 5.7 GHz band is a good choice for urban / sub-urban environments having a lot of Wifi stuffed int the small 2.4GHz band.
 
 Here are some tests about 2 cards / dongles.
-First test subject **A** was a cheap no-name USB 3.0 wifi dongle with 2 attached RP-SMA connectors and ridiculous large antennas. The second one **B** was a "Taobao Card" bought from AliExpress.
+First test subject **A** was a cheap no-name USB 3.0 wifi dongle (Meross MWA265) with 2 attached RP-SMA connectors and ridiculous large antennas. The second one **B** was a "Taobao Card" bought from AliExpress.
 
 For these tests "openHD-settings-1.conf" was almost default. Relevant exceptions are noticed under "test conditions". LDPC was always enabled - there was no influence to tx power or bandwidth measured.
 
