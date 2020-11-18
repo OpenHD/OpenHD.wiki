@@ -16,6 +16,7 @@ This was done by Bortek, using the Auvidea B102 with a Gopro4 camera.
 
 * GoPro4
 * SJcam M10
+* Hawkeye Firefly 4K Split (~65ms latency on HDMI out, 60ms on analog)
 
 **These cameras do not work!:**
 
