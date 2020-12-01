@@ -20,7 +20,7 @@ And keep in mind that a particular thermal camera might be OK for close up elect
 
 Thermal cameras are highly regulated items, so depending on where you live you may have to pay a higher price for a specific camera, obtain a license of some kind in order to import or possess it, or may not be able to buy one at all.
 
-The frame rate is generally the issue when it comes to regulations, not the resolution. The reason for that restriction comes from the possibility that a thermal camera could be used for as part of a weapon.
+The frame rate is generally the issue when it comes to regulations, not the resolution. The reason for that restriction comes from the possibility that a thermal camera could be used as part of a weapon.
 
 If you live in a country that is part of the Wassenaar agreement, you should be able to buy 30/60hz thermal cameras but the price may be higher if they were imported from the United States.
 
