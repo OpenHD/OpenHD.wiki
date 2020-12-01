@@ -4,6 +4,8 @@ Thermal cameras generally connect via USB, and you do not need to do anything ex
 
 **Note:** This page needs example flight images from each thermal camera, if you have any please get in touch with us so we can add them.
 
+If you're just looking for a quick recommendation (we recommend you still read this entire page), a Flir One G2 is the cheapest option usable for detection of wildlife or wildfire scenarios, and the Hti-301 is virtually impossible to beat on quality without spending upwards of $1,500.
+
 ## A Warning
 
 Thermal cameras are *nothing like normal cameras*! Review the available info about each camera before you make any purchase decisions.
@@ -35,7 +37,7 @@ There are Chinese companies such as Hti Instrument that sell directly on AliExpr
 | Seek Compact Pro | Chalcogenide | Raytheon | 320x240 | 7hz | $250-499| A bit noisy, get the FastFrame if possible | 
 | Seek Compact Pro FastFrame | Chalcogenide | Raytheon | 320x240 | ~15hz | $430-600 | A bit noisy |
 | Hti-201 | Chalcogenide | Raytheon | 320x240 | 9hz | $200-300| These are Seek Compact Pro clones |
-| Hti-301 | Germanium | iRay | 384x288 | 25hz | $760 | High quality but untested |
+| Hti-301 | Germanium | iRay | 384x288 | 25hz | $600-760 | High quality |
 | FLIR Boson 320 | Germanium | FLIR | 320x256 | 9hz/60hz | ~$1500 | High quality, untested |
 | FLIR Boson 640 | Germanium | FLIR | 640x512 | 9hz/60hz | ~$3500 | High quality, untested |
 
@@ -129,12 +131,11 @@ The camera housing has a very awkward shape compared to most other thermal camer
 
 <img src="https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Thermal-Cameras/hti-301.jpg" alt="Hti-301 Thermal Camera" width="400"/>
 
-A very good thermal camera with 384x288 resolution and a fairly large germanium lens and a frame rate of 25hz. They are expensive compared to some others, but the thermal performance is very good.
+These are well tested with OpenHD and are an excellent choice.
+
+384x288 resolution, with a fairly large germanium lens, and a frame rate of 25hz which far exceeds anything else in this price range. They are expensive compared to some others, but the thermal performance is very good, particularly outdoors where everything in view of the camera might be very close in temperature.
 
 These cameras are designed to work like a normal webcam, in that there is no special driver required.
-
-Note that you may have trouble getting 25hz video streams out of these when used with a raspberry pi due to USB limitations.
-
 
 ### FLIR Boson 320 ([manufacturer](https://www.flir.com/products/boson/), [GroupGets](https://store.groupgets.com/collections/frontpage/products/flir-boson-320))
 
