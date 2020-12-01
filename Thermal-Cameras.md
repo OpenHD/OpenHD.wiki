@@ -137,6 +137,10 @@ These are well tested with OpenHD and are an excellent choice.
 
 These cameras are designed to work like a normal webcam, in that there is no special driver required.
 
+Real world flight video:
+
+<a href="https://www.youtube.com/watch?v=YRCv8zNwrg8"><img src="https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Thermal-Cameras/hti-301-flight-screenshot.jpg" alt="Hti-301 flight" width="400"/></a>
+
 ### FLIR Boson 320 ([manufacturer](https://www.flir.com/products/boson/), [GroupGets](https://store.groupgets.com/collections/frontpage/products/flir-boson-320))
 
 <img src="https://github.com/OpenHD/Open.HD/blob/master/wiki-content/Thermal-Cameras/flir-boson-320.jpg" alt="FLIR Boson 320 Thermal Core" width="400"/>
