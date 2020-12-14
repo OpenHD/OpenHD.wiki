@@ -24,7 +24,7 @@ This adapter is currently the most popular for OpenHD. Its small size makes it e
 * [WikiDevi](https://deviwiki.com/wiki/ASUS_USB-AC56)
 
 ### **AWUS036NHA**
-This adapter is highly recommended as it is easy to find and works well. Ideal for long range as it will provide around 280mW output power. Ranges of several kilometers have been reported (with directional antennas though).
+This adapter is highly recommended as it is easy to find and works well. Ideal for long range as it will provide around 280mW output power. Ranges of several kilometers have been reported (with directional antennas though).NOTE: AWUS036NHA is not the same as AWUS036NH
 * [FCC info](https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=G%2Bnb%2FcnfLEByfpIAnz2OrQ%3D%3D&fcc_id=UQ23668)
 * [WikiDevi](https://wikidevi.com/wiki/ALFA_Network_AWUS036NHA)
 
