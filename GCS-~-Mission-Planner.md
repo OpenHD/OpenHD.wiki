@@ -39,6 +39,5 @@ Now, Let's do it:
 4. Now start MP. Upon first start it should notify you that a video-stream was detected and advice you to install a missing Add-on. Please follow the dialog and install the component. After the install MP will automatically restart.
 5. After the restart, your live HD video stream should show in the HUD window.   
     ![MissionPlanner_VideoHUD_03.JPG](https://github.com/OpenHD/Open.HD/blob/master/wiki-content/GCS_Mission%20Planner/MissionPlanner_VideoHUD_03.JPG)
-6. Go ahead and connect the telemetry link by choosing the `TCP` connect option and proceed as described above. 
 
 Have fun! - Fly safe!
