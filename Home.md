@@ -60,25 +60,16 @@ This is a really nice feature for those of you who want to have a large ground s
 
 - _**IMPORTANT: Read and follow the [wiring instructions](https://github.com/OpenHD/Open.HD/wiki/Hardware-~-Proper-Wiring)**_
 
-* Download the OpenHD image file from the releases page, you want the `.gz` file not the `.zip` file.
-
-* Write it onto two (minimum 4GB) SD cards. One for the AirPi and another for the GroundPi. 
-
-**Note**: Use Etcher for writing SD cards, not the new Raspberry Pi image writer, it has some serious bugs at the moment.
-
-* Insert each SD card into each Raspberry Pi
-
-* Attach a camera to one Pi
-
-* Plug at least one Wifi Stick into your GroundPi
-
-* Attach a screen to the GroundPi
-
-* Plug one Wifi Stick into your AirPi
-
-* Apply power to both Pi, per the wiki section on proper power 
-
-**Note**: If you see a blank screen instead of video, double check your wiring, your wifi cards, and your power supply. You may need to solder power to your wifi cards to make them work reliably, or at all (it depends on the card, some require a lot of power).
+1. Download the OpenHD image file from the [releases](https://github.com/OpenHD/Open.HD/releases) page, you want the `img.gz` file not the `.zip` file, nor the Source files.  Most likely you'll want the Buster file (click [here](https://release-openhdfpv.eu-central-1.linodeobjects.com/Open.HD-2.0.8-buster.img.gz) to download directly).
+1. Write it onto two (minimum 4GB) SD cards. One for the AirPi and another for the GroundPi. 
+    1. **Note**: Use Etcher for writing SD cards, not the new Raspberry Pi image writer, it has some serious bugs at the moment.
+1. Insert each SD card into each Raspberry Pi
+1. Attach a camera to one Pi
+1. Plug at least one Wifi Stick into your GroundPi
+1. Attach a screen to the GroundPi
+1. Plug one Wifi Stick into your AirPi
+1. Apply power to both Pi, per the wiki section on proper power 
+    1. **Note**: If you see a blank screen instead of video, double check your wiring, your wifi cards, and your power supply. You may need to solder power to your wifi cards to make them work reliably, or at all (it depends on the card, some require a lot of power).
 
 ### Configuration
 
