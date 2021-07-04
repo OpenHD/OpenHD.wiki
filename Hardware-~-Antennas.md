@@ -15,22 +15,26 @@ https://www.youtube.com/watch?v=T78JRAELjec
 ### Range Calculation 
 A typical question is related to the maximum range, link budget or system range have relation to three main elements: Transmitter power, Antenna gains, and Receiver sensitivity. The next formula can be used to calculate  this:
 
-`R = 10^((Fspl-LM-32.44) - 20 * log10(f)) / 20)`
+`R = 10^((Lfs-LM-32.44) - 20 * log10(f)) / 20)`
 
-`Fspl =  Ptx + Gtx + Grx – Srx `
+`Lfs =  Ptx + Gtx + Grx – Srx `
 
  where,
 * `R = range in Km`
 * `f = frequency used MHz` 
 * `LM = Link Margin dB`
-* `Fspl = free space path loss dB`
+* `Lfs = free space path loss dB`
 * `Gtx = Tx antenna gain dBi`
 * `Grx = Rx antenna gain dBi`
 * `Ptx = Tx power dBm`
 * `Srx = Sensitivity Rx`
+* `Srx = Sensitivity Rx`
 
-| Ground Side antenna / Gain | Air Side antenna / Gain | Frequency GHz | Theoretical range Km *| Notes | 
-|:---:|:---:|:---:|:---:|:---:|  
-| Omini / 5.25dBi | Air Side antenna / Gain | 5.2GHz | Theoretical range | Notes | 
-| Ground Side antenna / Gain | Air Side antenna / Gain | Frequency | Theoretical range | Notes | 
-*Network card receiving sensitivity approx. -94dBm
+| Ground Side antenna / Gain | Air Side antenna / Gain | Frequency GHz | Power TX mW | Theoretical range Km * | Notes |
+|:---:|:---:|:---:|:---:|:---:|:---:|  
+| Maple 5dB Omni  / 5dBi | Maple 5dBi Omni / 5dBi | 5.2GHz | 200 | 2.9 | Excellent upgrade for default antennas | 
+| Patch Direct / 14dBi | Maple 5dBi / 5dBi | 5.2GHz | 200 | 8.2 | Directional antenna with ATT |
+| Plannar Direct / 17dBi | Omni / 5dBi | 5.8GHz | 500 | 16.37 | Directional antenna high range ATT |
+
+*Network card receiving sensitivity approx. -93dBm
+¡Link margin assumed 10 dB
