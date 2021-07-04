@@ -39,6 +39,9 @@ A typical question is related to the maximum range, link budget or system range 
 *Network card receiving sensitivity approx. -93dBm
 ¡Link margin assumed 10 dB
 
+
+***
+
 | Brand | Antenna | Polarization | Frequency GHz | Link |
 |:---:|:---:|:---:|:---:|:---:|  
 under construction
