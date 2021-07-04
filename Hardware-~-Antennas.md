@@ -50,4 +50,4 @@ A typical question is related to the maximum range, link budget or system range 
 
 To understand the impact in range against the transmitter power, the below logarithmic graph shows some calculations using different antenna sets:
 
-
+![range vs power graph](https://github.com/Andres-160/Open.HD/blob/master/wiki-content/Community_Pictures/FPV%20range.png)
