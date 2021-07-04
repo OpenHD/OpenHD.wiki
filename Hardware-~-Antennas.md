@@ -1,4 +1,4 @@
-The antennas are a key component for any radio link solution and the same physis for radio waves are applicable here. The right combination depends on the objectives, like short-range (all-around flight) or long-range flight for more advanced pilots. A good starting point is the default antennas for the wifi cards at the workbench (omnidirectional), once you get confident with the system during a line of sight and short flights, you can move with directional antennas. 
+The antennas are a key component for any radio link solution and the same   for radio waves are applicable here. The right combination depends on the objectives, like short-range (all-around flight) or long-range flight for more advanced pilots. A good starting point is the default antennas for the wifi cards at the workbench (omnidirectional), once you get confident with the system during a line of sight and short flights, you can move with directional antennas. 
 
 As nothing is free, changing your antennas is a trade-off, while omnidirectional antennas give you autonomy to fly around your position, these antennas offer limited range, on the other side directional antennas concentrate the radiated pattern and allow a long-range at the cost of the need of pointing the antennas precisely, in other words, more antenna gains more directional. For the high directive antenna, add components like trackers are recommended to keep always pointing the main antenna pattern lobule to the aircraft.
 
@@ -12,17 +12,25 @@ As nothing is free, changing your antennas is a trade-off, while omnidirectional
 The below link explains how the video quality is impacted under different scenarios.
 https://www.youtube.com/watch?v=T78JRAELjec
 
-| Ground Side antenna / Gain | Air Side antenna / Gain | Frequency | Theoretical range | Notes | 
+### Range Calculation 
+A typical question is related to the maximum range, link budget or system range have relation to three main elements: Transmitter power, Antenna gains, and Receiver sensitivity. The next formula can be used to calculate  this:
+
+`R = 10^((Fspl-LM-32.44) - 20 * log10(f)) / 20)`
+
+`Fspl =  Ptx + Gtx + Grx – Srx `
+
+ where,
+* `R = range in Km`
+* `f = frequency used MHz` 
+* `LM = Link Margin dB`
+* `Fspl = free space path loss dB`
+* `Gtx = Tx antenna gain dBi`
+* `Grx = Rx antenna gain dBi`
+* `Ptx = Tx power dBm`
+* `Srx = Sensitivity Rx`
+
+| Ground Side antenna / Gain | Air Side antenna / Gain | Frequency GHz | Theoretical range Km *| Notes | 
 |:---:|:---:|:---:|:---:|:---:|  
-| Omini / Gain | Air Side antenna / Gain | Frequency | Theoretical range | Notes | 
+| Omini / 5.25dBi | Air Side antenna / Gain | 5.2GHz | Theoretical range | Notes | 
 | Ground Side antenna / Gain | Air Side antenna / Gain | Frequency | Theoretical range | Notes | 
-
-# 2.4 Ghz antennas
-Work-in-progress.
-
-
-# 5.8 Ghz antennas
-
-## - omni directional
-
-## - directional
+*Network card receiving sensitivity approx. -94dBm
