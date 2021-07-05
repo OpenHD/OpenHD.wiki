@@ -7,7 +7,7 @@ As nothing is free, changing your antennas is a trade-off, while omnidirectional
 2. Start simple using Omni antennas, and move with directional ones as you get more experience. 
 3. Make sure you use the same polarization on both sides, Vertical/Vertical, Horizontal/Horizontal. The cross-polarization can work but you will lose 3dB (half of the power).
 4. Lower bands like 2.4GHz can benefit the range, however, in some areas, this band is highly polluted and you may consider 5.8GHz. Try changing also the channels in the selected band. 
-5. When using directional antennas meant to ground side, always aligned with the airside, consider using ATT (automatic antenna tracker). Omnidirectional antennas are always recommended in the Airside.
+5. When using directional antennas (meant for ground side), always aligned with the airside, consider using ATT (automatic antenna tracker). Omnidirectional antennas are always recommended in the Airside.
 
 The below link explains how the video quality is impacted under different scenarios.
 https://www.youtube.com/watch?v=T78JRAELjec
