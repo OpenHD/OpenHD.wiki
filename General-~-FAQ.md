@@ -1,6 +1,6 @@
 ### What is the minimum hardware I need to try this?
 
-Two Raspberry Pi, two WiFi adapters, one Pi cam (Or CSI-HDMI Adapter), and 2 good quality (preferably Industrial micro SD Cards). Please read the rest of the wiki and do your homework when you make your purchases! Only specific WiFi cards will work due to the unique requirements of the system.
+Two Raspberry Pi, two WiFi adapters, one Pi cam (Or CSI-HDMI Adapter), and 2 good quality (preferably Industrial) micro SD Cards. Please read the rest of the wiki and do your homework when you make your purchases! Only specific WiFi cards will work due to the unique requirements of the system.
 
 ### What is the lowest latency I can achieve?
 
