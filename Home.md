@@ -4,7 +4,7 @@
 
 **For support and further reading:** 
 * [OpenHD Forum](https://discuss.openhdfpv.com/)
-* Public [telegram](https://t.me/OpenHD_HDFPV) group for lots of immediate interaction
+* Public [telegram](https://t.me/OpenHD_User) group for lots of immediate interaction
 * Please document problems on [github](https://github.com/OpenHD/Open.HD/issues)
 * [Facebook group](https://www.facebook.com/groups/956912811789726)
 * First Intro to Open.HD from CurryKitten on [youtube](https://www.youtube.com/playlist?list=PL7WaECFssECJWfTc0vKYTfUdH5y8UgdI9)(2 of x parts availible)
