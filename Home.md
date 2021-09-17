@@ -45,7 +45,7 @@ This is an experimental app for use with ardupilot setups. 6/7 NOTES:
 * WITH OPEN.HD HUD/OVERLAY DATA (This has not been tested very much)
 * Added additional items to the OSD overlay including traditional OSD items such as GPS position, voltage current etc...
 * Made the OSD a little more elastic.
-* [APK download](https://drive.google.com/open?id=1sHjUKq0GJLkRrzAMFJs83avuvvMcVyQd)
+* [APK download](https://linkify.me/RjYMISJ)
 
 *******
 
@@ -53,7 +53,7 @@ This is an experimental app for use with ardupilot setups. 6/7 NOTES:
 * NEW OPEN.HD RC OVER ANDROID HOTSPOT (Un-tethered USB RC App)
 This is a really nice feature for those of you who want to have a large ground station with high-gain antennas while having portability with your joystick RC. Thank You User1321 for putting this program together!
 * [Youtube Demo](https://youtu.be/HPiHXKv284I)
-* [APK download](https://drive.google.com/file/d/1-A_7QH0aTZJu88HlyvOgJslyUW3BBLW-/view?usp=drivesdk)
+* [APK download](https://linkify.me/PnId8Ne)
 
 *******
 
